@@ -138,6 +138,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initSectionDragging();
   initTemplateDrawer();
   initEditorTabs();
+  initEditorPro();
   window.addEventListener('resize', debounce(applyZoom, 120));
   window.addEventListener('orientationchange', () => setTimeout(applyZoom, 200));
 });
@@ -233,6 +234,7 @@ function initFromUrl() {
 // ---- Storage ----
 function saveToStorage() {
   try { localStorage.setItem('rf_state', JSON.stringify(state)); } catch (e) { }
+  if (typeof scheduleEditorMeta === 'function') scheduleEditorMeta();
 }
 function loadFromStorage() {
   try {
@@ -1624,7 +1626,7 @@ const CV_SAMPLES = {
     certs: [['Registered Nurse Licence', 'State Board of Nursing'], ['BLS & ACLS', 'American Heart Association']]
   },
   'teacher': {
-    name: ['Daniel', 'Okafor'], title: 'Secondary English Teacher',
+    name: ['Daniel', 'Okafor'], city: ['Leeds', 'UK'], title: 'Secondary English Teacher',
     summary: 'English teacher with eight years in mixed-ability classrooms; raised GCSE pass rates 18 points through structured feedback and reading programmes.',
     exp: [['English Teacher', 'Riverside High School', 'Teach five classes across Years 9–13; designed the department reading curriculum.'],
           ['Teaching Assistant', 'Oak Park Academy', 'Supported SEN learners and ran small-group literacy interventions.']],
@@ -1641,7 +1643,7 @@ const CV_SAMPLES = {
     achievements: [['142% of annual quota', 'Top performer of 28 AEs in 2025.'], ["President's Club ×2", 'Awarded in 2024 and 2025.']]
   },
   'marketing': {
-    name: ['Sofia', 'Marin'], title: 'Growth Marketing Manager',
+    name: ['Sofia', 'Marin'], city: ['Milan', 'Italy'], title: 'Growth Marketing Manager',
     summary: 'Full-funnel marketer who pairs brand instinct with experiment discipline. Grew paid acquisition 3× at a flat CAC.',
     exp: [['Growth Marketing Manager', 'Lumen Apps', 'Own a $1.2M paid budget across Meta, Google and TikTok.'],
           ['Marketing Specialist', 'Fable & Co', 'Launched lifecycle email that drove 22% of revenue.']],
@@ -1650,7 +1652,7 @@ const CV_SAMPLES = {
     projects: [['Spring Relaunch Campaign', 'Paid social, CRM', 'Integrated campaign that lifted trial sign-ups 41% in six weeks.']]
   },
   'data-analyst': {
-    name: ['Priya', 'Nair'], title: 'Data Analyst',
+    name: ['Priya', 'Nair'], city: ['Toronto', 'Canada'], title: 'Data Analyst',
     summary: 'Analyst who turns messy product data into decisions. SQL-first, comfortable owning a dashboard from query to stakeholder review.',
     exp: [['Data Analyst', 'Kite Commerce', 'Built the weekly revenue model used by finance and leadership.'],
           ['Junior Analyst', 'Metric Labs', 'Automated reporting, saving the team ten hours a week.']],
@@ -1659,7 +1661,7 @@ const CV_SAMPLES = {
     projects: [['Churn Prediction Dashboard', 'SQL, Python, Tableau', 'Flagged at-risk accounts two months earlier, saving $400K ARR.']]
   },
   'product-manager': {
-    name: ['Jonas', 'Weber'], title: 'Senior Product Manager',
+    name: ['Jonas', 'Weber'], city: ['Berlin', 'Germany'], title: 'Senior Product Manager',
     summary: 'Product manager for B2B platforms. Ships in small increments, measures everything, and writes the spec people actually read.',
     exp: [['Senior Product Manager', 'Atlas Cloud', 'Lead a 9-person squad on billing and onboarding.'],
           ['Product Manager', 'Shiftly', 'Launched mobile scheduling, now 60% of weekly active use.']],
@@ -1685,7 +1687,7 @@ const CV_SAMPLES = {
     skills: [['Zendesk', 90], ['De-escalation', 92], ['Product Knowledge', 85]]
   },
   'project-manager': {
-    name: ['Omar', 'Haddad'], title: 'Project Manager, PMP',
+    name: ['Omar', 'Haddad'], city: ['Manchester', 'UK'], title: 'Project Manager, PMP',
     summary: 'PMP-certified project manager delivering infrastructure and software programmes up to $8M, on schedule and on budget.',
     exp: [['Project Manager', 'Vertex Engineering', 'Run four concurrent projects with teams of up to 25.'],
           ['Project Coordinator', 'Cobalt Systems', 'Kept 30+ milestones on track across a CRM rollout.']],
@@ -1699,7 +1701,7 @@ const CV_SAMPLES = {
                ['Design System 2.0', 'Case study · Tokens', 'Unified 4 products on one component library.']]
   },
   'engineering': {
-    name: ['Ethan', 'Clarke'], title: 'Mechanical Engineer',
+    name: ['Ethan', 'Clarke'], city: ['London', 'UK'], title: 'Mechanical Engineer',
     summary: 'Chartered mechanical engineer with eight years in product design and manufacturing, from CAD model to production line.',
     exp: [['Mechanical Engineer', 'Kestrel Robotics', 'Designed drive assemblies for a 40,000-unit production run.'],
           ['Graduate Engineer', 'Aston Motors', 'Ran FEA studies that cut bracket weight 18%.']],
@@ -1707,7 +1709,7 @@ const CV_SAMPLES = {
     skills: [['SolidWorks', 92], ['FEA / ANSYS', 85], ['GD&T', 88]]
   },
   'legal': {
-    name: ['Charlotte', 'Avery'], title: 'Corporate Associate',
+    name: ['Charlotte', 'Avery'], city: ['New York', 'USA'], title: 'Corporate Associate',
     summary: 'Corporate associate focused on M&A and venture financings, with deal experience from seed rounds to $400M acquisitions.',
     exp: [['Corporate Associate', 'Whitmore & Lane LLP', 'Drafted and negotiated purchase agreements on 20+ transactions.'],
           ['Judicial Law Clerk', 'Court of Appeals', 'Drafted bench memoranda and opinions for a sitting judge.']],
@@ -1715,7 +1717,7 @@ const CV_SAMPLES = {
     skills: [['M&A', 90], ['Due Diligence', 92], ['Contract Drafting', 90]]
   },
   'hospitality': {
-    name: ['Isabella', 'Conti'], title: 'Front Office Manager',
+    name: ['Isabella', 'Conti'], city: ['Nice', 'France'], title: 'Front Office Manager',
     summary: 'Hospitality manager from five-star hotels, known for calm service recovery and front desks that guests mention in reviews.',
     exp: [['Front Office Manager', 'The Grand Riviera', 'Lead a 22-person team across reception, concierge and reservations.'],
           ['Guest Relations Supervisor', 'Hotel Belvedere', 'Raised review scores from 8.6 to 9.3.']],
@@ -2187,7 +2189,23 @@ function applyThumbnailState(tmpl) {
 
 function applyThumbnailSample(sample) {
   if (!sample) return;
-  if (sample.name) Object.assign(state.personal, { firstName: sample.name[0], lastName: sample.name[1] });
+  if (sample.name) {
+    // Contact details must belong to the sample person, not to the shared designer
+    // sample ("Amelia Brooks ... josephine@email.com, Paris" looked like a mistake).
+    const first = sample.name[0].toLowerCase(), last = sample.name[1].toLowerCase();
+    Object.assign(state.personal, {
+      firstName: sample.name[0], lastName: sample.name[1],
+      email: first + '.' + last + '@email.com',
+      linkedin: 'linkedin.com/in/' + first + last,
+      city: sample.city ? sample.city[0] : 'Chicago',
+      country: sample.city ? sample.city[1] : 'USA'
+    });
+    state.languages = [{ name: 'English', proficiency: 'Native' }, { name: 'Spanish', proficiency: 'Intermediate' }];
+  }
+  // Drop the designer's project and certificate unless the sample brings its own:
+  // a nurse with a "Portfolio Platform, Figma" project is not a credible example.
+  if (!sample.projects) state.visibleSections = state.visibleSections.filter(s => s !== 'projects');
+  if (!sample.certs) state.visibleSections = state.visibleSections.filter(s => s !== 'certifications');
   if (sample.title) state.personal.jobTitle = sample.title;
   if (sample.summary) state.summary = sample.summary;
   if (sample.exp) {
@@ -2372,7 +2390,7 @@ function buildProfessional() {
   ].filter(Boolean);
 
   const profSectionMap = {
-    summary: summarySection,
+    summary: profSummarySection,
     education: profEduSection,
     experience: profExpSection,
     skills: profSkillsSection,
@@ -2420,6 +2438,13 @@ function profSectionWrapper(label, content, extraClass = '') {
       ${content}
     </div>
   `;
+}
+
+// The shared summarySection() uses the generic r-section markup, which this
+// template does not style, so the heading rendered as plain body text.
+function profSummarySection() {
+  if (!state.summary) return '';
+  return profSectionWrapper('Profile', `<div class="prof-item-desc prof-summary">${esc(state.summary)}</div>`, 'prof-no-timeline');
 }
 
 function profExpSection() {
@@ -3396,4 +3421,192 @@ function initReveal() {
   // earlier in the file can never leave the page invisible.
   document.documentElement.classList.add('js-reveal');
   watchLazy(items, (el) => el.classList.add('is-revealed'), '0px 0px -40px 0px');
+}
+
+// ============================================================
+// ---- EDITOR GUIDANCE: save status, resume score, start card ----
+// ============================================================
+// Small, self-contained helpers that make the editor feel finished: people can see
+// their work is saved, know what to fill in next, and can start from a realistic
+// example instead of a blank page. All state still lives in `state`.
+
+const EDITOR_LIST_SECTIONS = ['experience', 'education', 'skills', 'languages', 'projects', 'certifications',
+  'internships', 'activities', 'courses', 'references', 'qualities', 'achievements'];
+
+function plainLength(html) {
+  return String(html || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().length;
+}
+
+function resumeIsEmpty() {
+  const p = state.personal;
+  return !p.firstName && !p.lastName && !state.summary && !state.experience.length && !state.education.length;
+}
+
+// Each check: is it done, how much it is worth, and the advice shown while it is not.
+function resumeChecks() {
+  const p = state.personal;
+  return [
+    [!!(p.firstName && p.lastName), 10, 'Add your <strong>full name</strong>.'],
+    [!!p.jobTitle, 5, 'Add the <strong>job title</strong> you are applying for.'],
+    [!!p.email, 10, 'Add an <strong>email address</strong> so employers can reply.'],
+    [!!p.phone, 5, 'Add a <strong>phone number</strong>.'],
+    [!!(p.city || p.country), 5, 'Add your <strong>city</strong>; many employers filter by location.'],
+    [state.experience.length > 0, 20, 'Add your <strong>most recent job</strong> under Work Experience.'],
+    [state.experience.some(e => plainLength(e.description) >= 60), 10,
+      'Describe a <strong>result</strong> in your latest job, e.g. "cut response time by 30%".'],
+    [plainLength(state.summary) >= 120, 15, 'Write a <strong>2-3 sentence summary</strong> of who you are and what you want.'],
+    [state.education.length > 0, 10, 'Add your <strong>education</strong>.'],
+    [state.skills.length >= 5, 10, 'List at least <strong>5 skills</strong> that match the job advert.']
+  ];
+}
+
+function updateResumeScore() {
+  const box = document.getElementById('ed-score');
+  if (!box) return;
+  const checks = resumeChecks();
+  const score = checks.reduce((sum, [done, pts]) => sum + (done ? pts : 0), 0);
+  const next = checks.find(([done]) => !done);
+  box.dataset.level = score >= 80 ? 'great' : score >= 50 ? 'good' : 'low';
+  box.querySelector('.ed-score-value').textContent = score + '%';
+  box.querySelector('.ed-score-fill').style.width = score + '%';
+  box.querySelector('.ed-score-bar').setAttribute('aria-valuenow', String(score));
+  box.querySelector('.ed-score-tip').innerHTML = next
+    ? 'Next: ' + next[2]
+    : 'Looks complete. Tailor the summary and skills to each job before you send it.';
+}
+
+function updateSectionCounts() {
+  EDITOR_LIST_SECTIONS.forEach(id => {
+    const el = document.getElementById('count-' + id);
+    if (el) el.textContent = (state[id] && state[id].length) ? String(state[id].length) : '';
+  });
+}
+
+let editorMetaTimer = null;
+function scheduleEditorMeta() {
+  const status = document.getElementById('ed-save-status');
+  if (status) {
+    status.classList.add('is-saving');
+    status.querySelector('span').textContent = 'Saving…';
+  }
+  clearTimeout(editorMetaTimer);
+  editorMetaTimer = setTimeout(() => {
+    updateResumeScore();
+    updateSectionCounts();
+    if (status) {
+      status.classList.remove('is-saving');
+      status.querySelector('span').textContent = 'Saved in this browser';
+    }
+    const start = document.getElementById('ed-start');
+    if (start && !resumeIsEmpty()) start.remove();
+  }, 350);
+}
+
+// Fill the form with the same realistic sample the template thumbnails use, keeping
+// the template and colour the person already picked.
+function fillWithExample() {
+  const tmpl = state.template, accent = state.accentColor, accentCustom = state.accentCustom;
+  applyThumbnailState(tmpl);
+  state.template = tmpl;
+  state.accentColor = accent;
+  state.accentCustom = accentCustom;
+  state.photo = null;
+  state.footer = '';
+  // The thumbnail sample is trimmed to fit a small card; give the editor version a
+  // full-length summary and five skills so it shows what a finished resume looks like.
+  if (plainLength(state.summary) < 120) {
+    state.summary = state.summary.replace(/\.?$/, '. ')
+      + 'Known for turning complex requirements into simple, well-tested solutions that teams and customers rely on.';
+  }
+  // Projects and certifications always show in the editor, so sample entries that
+  // do not belong to this person (a nurse's "Figma" project) must be removed, not hidden.
+  EDITOR_LIST_SECTIONS.forEach(id => { if (!state.visibleSections.includes(id)) state[id] = []; });
+  state.hobbies = '';
+  state.signature = { text: '', image: null };
+  state.custom = { title: 'Custom Section', content: '' };
+  const extraSkills = ['Communication', 'Project Planning', 'Stakeholder Management'];
+  while (state.skills.length < 5 && extraSkills.length) state.skills.push({ name: extraSkills.shift(), level: 80 });
+  try { localStorage.setItem('rf_state', JSON.stringify(state)); } catch (e) { }
+  location.reload();
+}
+
+function collapseSection(id, collapse) {
+  const body = document.getElementById('body-' + id);
+  const icon = document.getElementById('collapse-' + id);
+  if (!body) return;
+  body.classList.toggle('hidden', collapse);
+  if (icon) icon.classList.toggle('collapsed', collapse);
+}
+
+function initEditorPro() {
+  const scroll = document.querySelector('.form-scroll');
+  const actions = document.querySelector('.editor-actions');
+  if (!scroll || !actions) return;
+
+  // Save status next to the actions.
+  const status = document.createElement('span');
+  status.className = 'ed-save-status';
+  status.id = 'ed-save-status';
+  status.setAttribute('role', 'status');
+  status.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Saved in this browser</span>';
+  actions.insertBefore(status, actions.firstChild);
+
+  // Resume score.
+  const score = document.createElement('section');
+  score.className = 'ed-score';
+  score.id = 'ed-score';
+  score.setAttribute('aria-label', 'Resume completeness');
+  score.innerHTML = '<div class="ed-score-top"><span class="ed-score-label">Resume score</span><span class="ed-score-value">0%</span></div>'
+    + '<div class="ed-score-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="ed-score-fill"></div></div>'
+    + '<p class="ed-score-tip"></p>';
+  scroll.insertBefore(score, scroll.firstChild);
+
+  // Getting-started card for a blank resume.
+  let dismissed = false;
+  try { dismissed = !!sessionStorage.getItem('re_start_dismissed'); } catch (e) { }
+  if (resumeIsEmpty() && !dismissed) {
+    const start = document.createElement('section');
+    start.className = 'ed-start';
+    start.id = 'ed-start';
+    start.innerHTML = '<h2>Start with an example?</h2>'
+      + '<p>Fill the form with a realistic sample to see how this template looks, then replace it with your own details. Everything stays in your browser.</p>'
+      + '<div class="ed-start-actions">'
+      + '<button type="button" class="ed-btn ed-btn-primary" id="ed-fill-example">Fill with example</button>'
+      + '<button type="button" class="ed-btn ed-btn-ghost" id="ed-start-blank">Start from scratch</button></div>';
+    scroll.insertBefore(start, score);
+    start.querySelector('#ed-fill-example').addEventListener('click', fillWithExample);
+    start.querySelector('#ed-start-blank').addEventListener('click', () => {
+      try { sessionStorage.setItem('re_start_dismissed', '1'); } catch (e) { }
+      start.remove();
+      const first = document.getElementById('firstName');
+      if (first) first.focus();
+    });
+  }
+
+  // Keep the form short: only Personal Details starts open. With an empty resume the
+  // summary and experience stay open too, because those are what people fill next.
+  const openByDefault = resumeIsEmpty() ? ['personal', 'summary', 'experience'] : ['personal'];
+  document.querySelectorAll('.form-section[id^="section-"]').forEach(sec => {
+    const id = sec.id.replace('section-', '');
+    collapseSection(id, !openByDefault.includes(id));
+  });
+
+  // A new entry opens straight away instead of appearing as a closed "Untitled" card.
+  document.addEventListener('click', e => {
+    const btn = e.target.closest('.btn-add');
+    if (!btn) return;
+    setTimeout(() => {
+      const body = btn.closest('.section-body');
+      const cards = body ? body.querySelectorAll('.entry-card') : [];
+      const last = cards[cards.length - 1];
+      if (last && last.classList.contains('collapsed')) {
+        last.click();
+        const input = last.querySelector('input, textarea, [contenteditable="true"]');
+        if (input) input.focus();
+      }
+    }, 0);
+  });
+
+  updateResumeScore();
+  updateSectionCounts();
 }

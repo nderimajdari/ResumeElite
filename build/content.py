@@ -1523,3 +1523,8 @@ from content_roles import ROLE_PAGES   # noqa: E402
 TEMPLATE_PAGES += ROLE_PAGES
 from content_formats import FORMAT_PAGES   # noqa: E402
 TEMPLATE_PAGES += FORMAT_PAGES
+# Guide pages for every remaining catalogue template (trend, creative, professional).
+from content_styles_a import STYLE_PAGES_A   # noqa: E402
+from content_styles_b import STYLE_PAGES_B   # noqa: E402
+from content_styles_c import STYLE_PAGES_C   # noqa: E402
+TEMPLATE_PAGES += STYLE_PAGES_A + STYLE_PAGES_B + STYLE_PAGES_C

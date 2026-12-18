@@ -3131,6 +3131,12 @@ body.landing-page .cta-content p {
   line-height: 1.6;
 }
 
+.tmpl-professional .prof-summary {
+  grid-column: 3;
+  padding-left: 10px;
+  margin: 0;
+}
+
 .tmpl-professional .prof-skills-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;

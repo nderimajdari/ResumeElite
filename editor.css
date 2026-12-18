@@ -1,0 +1,446 @@
+/* ==========================================================================
+   ResumeElite editor: professional light theme
+   Loaded after styles.css on editor.html only. It restyles colour, borders and
+   spacing of the existing editor markup; layout and behaviour stay in
+   styles.css and app.js. Every rule is scoped to body.editor-page so nothing
+   here can leak into the landing pages or the resume templates themselves.
+   ========================================================================== */
+
+body.editor-page {
+  --ed-bg: #f3f5f9;
+  --ed-panel: #ffffff;
+  --ed-subtle: #f8fafc;
+  --ed-border: #e2e8f0;
+  --ed-border-strong: #cbd5e1;
+  --ed-text: #0f172a;
+  --ed-label: #334155;
+  --ed-muted: #64748b;
+  --ed-faint: #94a3b8;
+  --ed-brand: #2563eb;
+  --ed-brand-soft: #eff4ff;
+  --ed-ok: #059669;
+  --ed-radius: 10px;
+  --ed-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 1px 3px rgba(15, 23, 42, 0.06);
+  background: var(--ed-bg);
+  color: var(--ed-text);
+  color-scheme: light;
+}
+
+/* ---------------------------------------------------------------- header */
+body.editor-page .editor-header {
+  background: var(--ed-panel);
+  border-bottom: 1px solid var(--ed-border);
+  box-shadow: none;
+}
+
+body.editor-page .editor-logo .logo-text { color: var(--ed-text); }
+body.editor-page .editor-logo .logo-icon { background: linear-gradient(140deg, #1e3a8a, var(--ed-brand)); }
+
+body.editor-page .toolbar-label,
+body.editor-page .template-toggle-label { color: var(--ed-faint); }
+
+body.editor-page .template-toggle {
+  background: var(--ed-panel);
+  border: 1px solid var(--ed-border);
+  color: var(--ed-text);
+}
+body.editor-page .template-toggle:hover { background: var(--ed-subtle); border-color: var(--ed-border-strong); }
+body.editor-page .template-toggle-icon { color: var(--ed-brand); }
+body.editor-page .template-toggle-current { color: var(--ed-text); }
+body.editor-page .template-toggle-chevron { color: var(--ed-muted); }
+
+body.editor-page .accent-swatch { box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.12) inset; }
+body.editor-page .accent-swatch.is-active,
+body.editor-page .accent-swatch[aria-pressed="true"] {
+  box-shadow: 0 0 0 2px var(--ed-panel), 0 0 0 4px var(--sw, var(--ed-brand));
+}
+body.editor-page .color-picker-group {
+  border: 1px solid var(--ed-border);
+  background: var(--ed-panel);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+body.editor-page .btn-icon-sm {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--ed-muted);
+}
+body.editor-page .btn-icon-sm:hover {
+  background: #fef2f2;
+  border-color: #fecaca;
+  color: #b91c1c;
+}
+
+body.editor-page .btn-primary {
+  background: var(--ed-brand);
+  box-shadow: 0 1px 2px rgba(37, 99, 235, 0.25);
+}
+body.editor-page .btn-primary:hover { background: #1d4ed8; }
+
+/* Save status, injected by app.js next to the actions */
+.ed-save-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: 4px;
+  color: var(--ed-muted);
+  font-size: 0.78rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.ed-save-status svg { color: var(--ed-ok); }
+.ed-save-status.is-saving svg { color: var(--ed-faint); }
+
+/* ------------------------------------------------------- template drawer */
+body.editor-page .template-drawer {
+  background: var(--ed-panel);
+  border: 1px solid var(--ed-border);
+  box-shadow: 0 24px 48px -12px rgba(15, 23, 42, 0.25);
+}
+body.editor-page .template-drawer-head { border-bottom: 1px solid var(--ed-border); background: var(--ed-panel); }
+body.editor-page .template-search {
+  background: var(--ed-subtle);
+  border: 1px solid var(--ed-border);
+  color: var(--ed-muted);
+}
+body.editor-page .template-search input { color: var(--ed-text); background: transparent; }
+body.editor-page .template-drawer-close { color: var(--ed-muted); background: transparent; border-color: var(--ed-border); }
+body.editor-page .tcat {
+  background: var(--ed-panel);
+  border: 1px solid var(--ed-border);
+  color: var(--ed-label);
+}
+body.editor-page .tcat:hover { border-color: var(--ed-border-strong); }
+body.editor-page .tcat.is-active { background: var(--ed-text); border-color: var(--ed-text); color: #fff; }
+body.editor-page .template-grid { background: var(--ed-subtle); }
+body.editor-page .tmpl-btn { background: var(--ed-panel); border: 1px solid var(--ed-border); }
+body.editor-page .tmpl-btn:hover { border-color: var(--ed-border-strong); }
+body.editor-page .tmpl-btn.active,
+body.editor-page .tmpl-btn.is-active { border-color: var(--ed-brand); box-shadow: 0 0 0 2px var(--ed-brand-soft); }
+body.editor-page .tmpl-name { color: var(--ed-label); }
+body.editor-page .template-empty { color: var(--ed-muted); }
+
+/* ------------------------------------------------------------ form panel */
+body.editor-page .form-panel {
+  background: var(--ed-bg);
+  border-right: 1px solid var(--ed-border);
+}
+body.editor-page .form-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ed-border-strong) transparent;
+}
+body.editor-page .form-scroll::-webkit-scrollbar { width: 8px; }
+body.editor-page .form-scroll::-webkit-scrollbar-track { background: transparent; }
+body.editor-page .form-scroll::-webkit-scrollbar-thumb { background: var(--ed-border-strong); border-radius: 8px; }
+
+body.editor-page .form-section {
+  background: var(--ed-panel);
+  border: 1px solid var(--ed-border);
+  border-radius: var(--ed-radius);
+  box-shadow: var(--ed-shadow);
+}
+body.editor-page .section-header {
+  background: var(--ed-panel);
+  border-bottom: 1px solid transparent;
+  border-radius: var(--ed-radius);
+}
+body.editor-page .section-header:hover { background: var(--ed-subtle); }
+body.editor-page .form-section:has(.section-body:not(.hidden)) > .section-header {
+  border-bottom-color: var(--ed-border);
+  border-radius: var(--ed-radius) var(--ed-radius) 0 0;
+}
+body.editor-page .section-header h3 {
+  color: var(--ed-text);
+  font-size: 0.95rem;
+  font-weight: 650;
+  letter-spacing: -0.005em;
+}
+body.editor-page .section-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--ed-brand-soft);
+  color: var(--ed-brand);
+  font-size: 0;
+}
+body.editor-page .section-icon svg { width: 16px; height: 16px; }
+body.editor-page .collapse-icon { color: var(--ed-faint); }
+
+/* Entry counter next to a section title, injected by app.js */
+.ed-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  margin-left: 8px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--ed-subtle);
+  border: 1px solid var(--ed-border);
+  color: var(--ed-muted);
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.ed-count:empty { display: none; }
+
+body.editor-page .section-body { border-top: 0 !important; background: var(--ed-panel); border-radius: 0 0 var(--ed-radius) var(--ed-radius); }
+
+/* Fields */
+body.editor-page .form-group label,
+body.editor-page .label-with-switch > label {
+  color: var(--ed-label);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+body.editor-page .field-switch-text { color: var(--ed-muted); }
+
+/* styles.css sets the old dark fields with !important, so these must too. */
+body.editor-page .form-group input,
+body.editor-page .form-group textarea,
+body.editor-page .form-group select,
+body.editor-page .rt-area {
+  background: var(--ed-panel) !important;
+  border: 1px solid var(--ed-border-strong) !important;
+  color: var(--ed-text) !important;
+  border-radius: 8px !important;
+  padding: 10px 12px !important;
+  font-size: 0.9rem !important;
+  box-shadow: 0 1px 1px rgba(15, 23, 42, 0.03) !important;
+}
+body.editor-page .rt-area { border-radius: 0 0 8px 8px !important; }
+body.editor-page .form-group input::placeholder,
+body.editor-page .form-group textarea::placeholder { color: var(--ed-faint); }
+body.editor-page .form-group input:focus,
+body.editor-page .form-group textarea:focus,
+body.editor-page .form-group select:focus,
+body.editor-page .rt-area:focus {
+  outline: none;
+  border-color: var(--ed-brand) !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15) !important;
+}
+body.editor-page .btn-ai-spark {
+  background: var(--ed-panel) !important;
+  border: 1px solid var(--ed-border-strong) !important;
+  color: var(--ed-label) !important;
+}
+
+body.editor-page .rt-toolbar { background: var(--ed-subtle); border-color: var(--ed-border-strong); }
+body.editor-page .rt-btn { color: var(--ed-label); }
+body.editor-page .rt-btn:hover { background: var(--ed-border); }
+body.editor-page .rt-divider { background: var(--ed-border); }
+
+/* Photo */
+body.editor-page .photo-upload-area {
+  background: var(--ed-subtle);
+  border: 1px dashed var(--ed-border-strong);
+  border-radius: var(--ed-radius);
+}
+body.editor-page .photo-preview { background: var(--ed-border); color: var(--ed-faint); }
+body.editor-page .photo-upload-info p { color: var(--ed-muted); }
+body.editor-page .btn-upload {
+  background: var(--ed-panel);
+  border: 1px solid var(--ed-border-strong);
+  color: var(--ed-text);
+  box-shadow: var(--ed-shadow);
+}
+body.editor-page .btn-upload:hover { border-color: var(--ed-brand); color: var(--ed-brand); }
+body.editor-page .btn-remove-photo { color: #b91c1c; background: transparent; }
+
+/* Switch */
+body.editor-page .switch .slider { background: var(--ed-border-strong); }
+body.editor-page .switch input:checked + .slider { background: var(--ed-brand); }
+
+/* Entry cards */
+body.editor-page .entry-card {
+  background: var(--ed-panel);
+  border: 1px solid var(--ed-border);
+  border-radius: 9px;
+  box-shadow: none;
+}
+body.editor-page .entry-card.collapsed:hover { border-color: var(--ed-border-strong); background: var(--ed-subtle); }
+body.editor-page .entry-card.expanded { border-color: var(--ed-brand); box-shadow: 0 0 0 3px var(--ed-brand-soft); }
+body.editor-page .entry-summary-title { color: var(--ed-text); font-weight: 600; }
+body.editor-page .entry-summary-subtitle { color: var(--ed-muted); }
+body.editor-page .btn-edit-entry { color: var(--ed-faint); background: transparent; }
+body.editor-page .entry-footer { border-top: 1px solid var(--ed-border); }
+body.editor-page .btn-delete-card { color: var(--ed-muted); background: transparent; border-color: var(--ed-border); }
+body.editor-page .btn-delete-card:hover { color: #b91c1c; border-color: #fecaca; background: #fef2f2; }
+body.editor-page .btn-done { background: var(--ed-text); color: #fff; border: 0; }
+body.editor-page .btn-done:hover { background: #1e293b; }
+body.editor-page .entry-card.drag-over { border-color: var(--ed-brand); border-style: dashed; }
+
+body.editor-page .btn-add {
+  background: var(--ed-panel);
+  border: 1px dashed var(--ed-border-strong);
+  color: var(--ed-brand);
+  font-weight: 600;
+}
+body.editor-page .btn-add:hover { background: var(--ed-brand-soft); border-color: var(--ed-brand); }
+
+/* Add section footer + popover */
+body.editor-page .add-section-footer {
+  background: var(--ed-panel);
+  border-top: 1px solid var(--ed-border);
+  box-shadow: 0 -6px 16px -12px rgba(15, 23, 42, 0.2);
+}
+body.editor-page .btn-add-section-toggle {
+  background: var(--ed-panel);
+  border: 1px solid var(--ed-border-strong);
+  color: var(--ed-text);
+  box-shadow: var(--ed-shadow);
+}
+body.editor-page .btn-add-section-toggle:hover { border-color: var(--ed-brand); color: var(--ed-brand); }
+body.editor-page .add-section-popover {
+  background: var(--ed-panel);
+  border: 1px solid var(--ed-border);
+  box-shadow: 0 20px 40px -12px rgba(15, 23, 42, 0.25);
+}
+body.editor-page .popover-title { color: var(--ed-text); }
+body.editor-page .btn-close-popover { color: var(--ed-muted); background: transparent; }
+body.editor-page .btn-popover-item {
+  background: var(--ed-panel);
+  border: 1px solid var(--ed-border);
+  color: var(--ed-label);
+}
+body.editor-page .btn-popover-item:hover { border-color: var(--ed-brand); color: var(--ed-brand); background: var(--ed-brand-soft); }
+body.editor-page .btn-popover-item .item-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  color: var(--ed-brand);
+  font-size: 0;
+}
+body.editor-page .btn-popover-item .item-icon svg { width: 15px; height: 15px; }
+
+/* -------------------------------------------- getting-started card + score */
+.ed-start {
+  margin-bottom: 14px;
+  padding: 16px;
+  border: 1px solid #c7d7fe;
+  border-radius: var(--ed-radius);
+  background: linear-gradient(180deg, #f5f8ff, #ffffff);
+}
+.ed-start h2 { margin: 0 0 4px; color: var(--ed-text); font-size: 0.98rem; font-weight: 700; }
+.ed-start p { margin: 0 0 12px; color: var(--ed-muted); font-size: 0.82rem; line-height: 1.5; }
+.ed-start-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.ed-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ed-btn-primary { background: var(--ed-brand); border: 1px solid var(--ed-brand); color: #fff; }
+.ed-btn-primary:hover { background: #1d4ed8; }
+.ed-btn-ghost { background: var(--ed-panel); border: 1px solid var(--ed-border-strong); color: var(--ed-label); }
+.ed-btn-ghost:hover { border-color: var(--ed-text); }
+
+.ed-score {
+  margin-bottom: 14px;
+  padding: 14px 16px;
+  background: var(--ed-panel);
+  border: 1px solid var(--ed-border);
+  border-radius: var(--ed-radius);
+  box-shadow: var(--ed-shadow);
+}
+.ed-score-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.ed-score-label { color: var(--ed-label); font-size: 0.8rem; font-weight: 600; }
+.ed-score-value { color: var(--ed-text); font-size: 0.95rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.ed-score-bar { height: 6px; margin: 8px 0 8px; border-radius: 6px; background: var(--ed-border); overflow: hidden; }
+.ed-score-fill { height: 100%; width: 0; border-radius: 6px; background: #f59e0b; transition: width 0.3s ease, background 0.3s ease; }
+.ed-score[data-level="good"] .ed-score-fill { background: var(--ed-brand); }
+.ed-score[data-level="great"] .ed-score-fill { background: var(--ed-ok); }
+.ed-score-tip { margin: 0; color: var(--ed-muted); font-size: 0.78rem; line-height: 1.45; }
+.ed-score-tip strong { color: var(--ed-label); font-weight: 600; }
+
+/* ---------------------------------------------------------- preview pane */
+body.editor-page .preview-panel { background: #e8ecf2; }
+body.editor-page .preview-toolbar {
+  background: var(--ed-panel);
+  border-bottom: 1px solid var(--ed-border);
+}
+body.editor-page .preview-label { color: var(--ed-muted); }
+body.editor-page .preview-live-dot { background: var(--ed-ok); box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.15); }
+body.editor-page .zoom-controls {
+  background: var(--ed-panel);
+  border: 1px solid var(--ed-border);
+  color: var(--ed-label);
+}
+body.editor-page .zoom-controls #zoom-level { color: var(--ed-label); }
+body.editor-page .zoom-btn { color: var(--ed-label); background: transparent; }
+body.editor-page .zoom-btn:hover { background: var(--ed-subtle); color: var(--ed-text); }
+body.editor-page .preview-scroll { background: transparent; }
+body.editor-page .resume-page {
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 12px 32px -8px rgba(15, 23, 42, 0.18);
+}
+
+/* ---------------------------------------------------------------- mobile */
+body.editor-page .editor-tabs {
+  background: var(--ed-panel);
+  border-bottom: 1px solid var(--ed-border);
+}
+body.editor-page .editor-tab { color: var(--ed-muted); background: transparent; border-color: var(--ed-border); }
+body.editor-page .editor-tab.is-active { background: var(--ed-text); color: #fff; border-color: var(--ed-text); }
+
+@media (max-width: 900px) {
+  .ed-save-status span { display: none; }
+  body.drawer-open::after { background: rgba(15, 23, 42, 0.45); }
+}
+
+/* Collapsed entry: title and subtitle on the left, edit control on the right.
+   styles.css never gave .entry-summary a layout, so the button wrapped underneath. */
+body.editor-page .entry-card.collapsed { cursor: pointer; padding: 0; }
+body.editor-page .entry-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+}
+body.editor-page .entry-summary-text { min-width: 0; }
+body.editor-page .entry-summary-title {
+  font-size: 0.9rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+body.editor-page .entry-summary-subtitle {
+  margin-top: 2px;
+  font-size: 0.8rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+body.editor-page .btn-edit-entry {
+  flex-shrink: 0;
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--ed-border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+body.editor-page .entry-card.collapsed:hover .btn-edit-entry { color: var(--ed-brand); border-color: var(--ed-brand); }
+
+/* The drawer was centred on the template button, which sits left of centre, so
+   its left third ran off-screen. Centre it on the window instead. */
+@media (min-width: 901px) {
+  body.editor-page .template-drawer {
+    position: fixed;
+    top: 66px;
+    left: 50%;
+  }
+}

@@ -288,7 +288,9 @@ def build_categories():
                     "numberOfItems": len(tpls),
                     "itemListElement": [
                         {"@type": "ListItem", "position": i + 1, "name": t[1],
-                         "url": "%s/editor.html?template=%s" % (S.SITE, t[0])}
+                         # The editor is noindex, so list the indexable guide page.
+                         "url": S.SITE + guide_for(t[0])["path"] if guide_for(t[0])
+                                else "%s/editor.html?template=%s" % (S.SITE, t[0])}
                         for i, t in enumerate(tpls)
                     ],
                 },

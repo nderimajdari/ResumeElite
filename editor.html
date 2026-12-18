@@ -20,7 +20,8 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&family=Roboto:wght@300;400;500;700&family=Lato:wght@300;400;700&family=Merriweather:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap"
         rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=2026-11-10" />
+    <link rel="stylesheet" href="styles.css?v=2026-12-18" />
+    <link rel="stylesheet" href="editor.css?v=2026-12-18" />
   <!-- HEADSCRIPTS:START -->
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -42,7 +43,7 @@
     });
     window.RE_CONFIG = { adsenseClient: '', ga4Id: '' };
   </script>
-  <script defer src="/consent.js?v=2026-11-10"></script>
+  <script defer src="/consent.js?v=2026-12-18"></script>
   <!-- HEADSCRIPTS:END -->
 </head>
 
@@ -243,7 +244,7 @@
                 <div class="form-section" id="section-personal">
                     <div class="section-header" onclick="toggleSection('personal')">
                         <div class="section-header-left">
-                            <span class="section-icon">👤</span>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></span>
                             <h3>Personal Details</h3>
                         </div>
                         <span class="collapse-icon" id="collapse-personal">▾</span>
@@ -367,7 +368,7 @@
                 <div class="form-section" id="section-summary">
                     <div class="section-header" onclick="toggleSection('summary')">
                         <div class="section-header-left">
-                            <span class="section-icon">📝</span>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
                             <h3>Professional Summary</h3>
                         </div>
                         <span class="collapse-icon" id="collapse-summary">▾</span>
@@ -386,8 +387,8 @@
                 <div class="form-section" id="section-experience">
                     <div class="section-header" onclick="toggleSection('experience')">
                         <div class="section-header-left">
-                            <span class="section-icon">💼</span>
-                            <h3>Work Experience</h3>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2M3 13h18"/></svg></span>
+                            <h3>Work Experience</h3><span class="ed-count" id="count-experience"></span>
                         </div>
                         <span class="collapse-icon" id="collapse-experience">▾</span>
                     </div>
@@ -401,8 +402,8 @@
                 <div class="form-section" id="section-education">
                     <div class="section-header" onclick="toggleSection('education')">
                         <div class="section-header-left">
-                            <span class="section-icon">🎓</span>
-                            <h3>Education</h3>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span>
+                            <h3>Education</h3><span class="ed-count" id="count-education"></span>
                         </div>
                         <span class="collapse-icon" id="collapse-education">▾</span>
                     </div>
@@ -416,8 +417,8 @@
                 <div class="form-section" id="section-skills">
                     <div class="section-header" onclick="toggleSection('skills')">
                         <div class="section-header-left">
-                            <span class="section-icon">⚡</span>
-                            <h3>Skills</h3>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span>
+                            <h3>Skills</h3><span class="ed-count" id="count-skills"></span>
                         </div>
                         <span class="collapse-icon" id="collapse-skills">▾</span>
                     </div>
@@ -431,8 +432,8 @@
                 <div class="form-section" id="section-languages">
                     <div class="section-header" onclick="toggleSection('languages')">
                         <div class="section-header-left">
-                            <span class="section-icon">🌍</span>
-                            <h3>Languages</h3>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span>
+                            <h3>Languages</h3><span class="ed-count" id="count-languages"></span>
                         </div>
                         <span class="collapse-icon" id="collapse-languages">▾</span>
                     </div>
@@ -446,8 +447,8 @@
                 <div class="form-section" id="section-projects">
                     <div class="section-header" onclick="toggleSection('projects')">
                         <div class="section-header-left">
-                            <span class="section-icon">🚀</span>
-                            <h3>Projects</h3>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></span>
+                            <h3>Projects</h3><span class="ed-count" id="count-projects"></span>
                         </div>
                         <span class="collapse-icon" id="collapse-projects">▾</span>
                     </div>
@@ -461,8 +462,8 @@
                 <div class="form-section" id="section-certifications">
                     <div class="section-header" onclick="toggleSection('certifications')">
                         <div class="section-header-left">
-                            <span class="section-icon">🏆</span>
-                            <h3>Certifications</h3>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></span>
+                            <h3>Certifications</h3><span class="ed-count" id="count-certifications"></span>
                         </div>
                         <span class="collapse-icon" id="collapse-certifications">▾</span>
                     </div>
@@ -476,8 +477,8 @@
                 <div class="form-section hidden" id="section-internships">
                     <div class="section-header" onclick="toggleSection('internships')">
                         <div class="section-header-left">
-                            <span class="section-icon">💼</span>
-                            <h3>Internships</h3>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg></span>
+                            <h3>Internships</h3><span class="ed-count" id="count-internships"></span>
                         </div>
                         <span class="collapse-icon" id="collapse-internships">▾</span>
                     </div>
@@ -491,8 +492,8 @@
                 <div class="form-section hidden" id="section-activities">
                     <div class="section-header" onclick="toggleSection('activities')">
                         <div class="section-header-left">
-                            <span class="section-icon">🎖️</span>
-                            <h3>Extracurricular Activities</h3>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4M4 4h12l-2 4 2 4H4"/></svg></span>
+                            <h3>Extracurricular Activities</h3><span class="ed-count" id="count-activities"></span>
                         </div>
                         <span class="collapse-icon" id="collapse-activities">▾</span>
                     </div>
@@ -506,7 +507,7 @@
                 <div class="form-section hidden" id="section-hobbies">
                     <div class="section-header" onclick="toggleSection('hobbies')">
                         <div class="section-header-left">
-                            <span class="section-icon">🎨</span>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.5-7 10-7 10z"/></svg></span>
                             <h3>Hobbies</h3>
                         </div>
                         <span class="collapse-icon" id="collapse-hobbies">▾</span>
@@ -523,8 +524,8 @@
                 <div class="form-section hidden" id="section-courses">
                     <div class="section-header" onclick="toggleSection('courses')">
                         <div class="section-header-left">
-                            <span class="section-icon">📚</span>
-                            <h3>Courses</h3>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 19a2 2 0 002 2h13"/></svg></span>
+                            <h3>Courses</h3><span class="ed-count" id="count-courses"></span>
                         </div>
                         <span class="collapse-icon" id="collapse-courses">▾</span>
                     </div>
@@ -538,8 +539,8 @@
                 <div class="form-section hidden" id="section-references">
                     <div class="section-header" onclick="toggleSection('references')">
                         <div class="section-header-left">
-                            <span class="section-icon">👤</span>
-                            <h3>References</h3>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-6 6.5-6s6.5 2.5 6.5 6M16 4.5a3.5 3.5 0 010 7M18 14c2 .7 3.5 2.6 3.5 6"/></svg></span>
+                            <h3>References</h3><span class="ed-count" id="count-references"></span>
                         </div>
                         <span class="collapse-icon" id="collapse-references">▾</span>
                     </div>
@@ -553,8 +554,8 @@
                 <div class="form-section hidden" id="section-qualities">
                     <div class="section-header" onclick="toggleSection('qualities')">
                         <div class="section-header-left">
-                            <span class="section-icon">✨</span>
-                            <h3>Qualities</h3>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></svg></span>
+                            <h3>Qualities</h3><span class="ed-count" id="count-qualities"></span>
                         </div>
                         <span class="collapse-icon" id="collapse-qualities">▾</span>
                     </div>
@@ -568,8 +569,8 @@
                 <div class="form-section hidden" id="section-achievements">
                     <div class="section-header" onclick="toggleSection('achievements')">
                         <div class="section-header-left">
-                            <span class="section-icon">🏆</span>
-                            <h3>Achievements</h3>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0zM7 6H4v1a3 3 0 003 3M17 6h3v1a3 3 0 01-3 3"/></svg></span>
+                            <h3>Achievements</h3><span class="ed-count" id="count-achievements"></span>
                         </div>
                         <span class="collapse-icon" id="collapse-achievements">▾</span>
                     </div>
@@ -583,7 +584,7 @@
                 <div class="form-section hidden" id="section-signature">
                     <div class="section-header" onclick="toggleSection('signature')">
                         <div class="section-header-left">
-                            <span class="section-icon">✍️</span>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg></span>
                             <h3>Signature</h3>
                         </div>
                         <span class="collapse-icon" id="collapse-signature">▾</span>
@@ -600,7 +601,7 @@
                 <div class="form-section hidden" id="section-footer">
                     <div class="section-header" onclick="toggleSection('footer')">
                         <div class="section-header-left">
-                            <span class="section-icon">📑</span>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 16h18"/></svg></span>
                             <h3>Footer</h3>
                         </div>
                         <span class="collapse-icon" id="collapse-footer">▾</span>
@@ -617,7 +618,7 @@
                 <div class="form-section hidden" id="section-custom">
                     <div class="section-header" onclick="toggleSection('custom')">
                         <div class="section-header-left">
-                            <span class="section-icon">➕</span>
+                            <span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 8v8M8 12h8"/></svg></span>
                             <h3>Custom Section</h3>
                         </div>
                         <span class="collapse-icon" id="collapse-custom">▾</span>
@@ -649,34 +650,34 @@
                     </div>
                     <div class="popover-grid">
                         <button class="btn-popover-item" onclick="toggleVisibleSection('internships')">
-                            <span class="item-icon">💼</span> Internships
+                            <span class="item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg></span> Internships
                         </button>
                         <button class="btn-popover-item" onclick="toggleVisibleSection('activities')">
-                            <span class="item-icon">🎖️</span> Activities
+                            <span class="item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4M4 4h12l-2 4 2 4H4"/></svg></span> Activities
                         </button>
                         <button class="btn-popover-item" onclick="toggleVisibleSection('hobbies')">
-                            <span class="item-icon">🎨</span> Hobbies
+                            <span class="item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.5-7 10-7 10z"/></svg></span> Hobbies
                         </button>
                         <button class="btn-popover-item" onclick="toggleVisibleSection('courses')">
-                            <span class="item-icon">📚</span> Courses
+                            <span class="item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 19a2 2 0 002 2h13"/></svg></span> Courses
                         </button>
                         <button class="btn-popover-item" onclick="toggleVisibleSection('references')">
-                            <span class="item-icon">👤</span> References
+                            <span class="item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-6 6.5-6s6.5 2.5 6.5 6M16 4.5a3.5 3.5 0 010 7M18 14c2 .7 3.5 2.6 3.5 6"/></svg></span> References
                         </button>
                         <button class="btn-popover-item" onclick="toggleVisibleSection('qualities')">
-                            <span class="item-icon">✨</span> Qualities
+                            <span class="item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></svg></span> Qualities
                         </button>
                         <button class="btn-popover-item" onclick="toggleVisibleSection('achievements')">
-                            <span class="item-icon">🏆</span> Achievements
+                            <span class="item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0zM7 6H4v1a3 3 0 003 3M17 6h3v1a3 3 0 01-3 3"/></svg></span> Achievements
                         </button>
                         <button class="btn-popover-item" onclick="toggleVisibleSection('signature')">
-                            <span class="item-icon">✍️</span> Signature
+                            <span class="item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg></span> Signature
                         </button>
                         <button class="btn-popover-item" onclick="toggleVisibleSection('footer')">
-                            <span class="item-icon">📑</span> Footer
+                            <span class="item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 16h18"/></svg></span> Footer
                         </button>
                         <button class="btn-popover-item" onclick="toggleVisibleSection('custom')">
-                            <span class="item-icon">➕</span> Custom
+                            <span class="item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 8v8M8 12h8"/></svg></span> Custom
                         </button>
                     </div>
                 </div>
@@ -715,7 +716,7 @@
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
-    <script defer src="app.js?v=2026-11-10"></script>
+    <script defer src="app.js?v=2026-12-18"></script>
 </body>
 
 </html>
