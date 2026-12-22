@@ -20,8 +20,8 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&family=Roboto:wght@300;400;500;700&family=Lato:wght@300;400;700&family=Merriweather:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap"
         rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=2026-12-18" />
-    <link rel="stylesheet" href="editor.css?v=2026-12-18" />
+    <link rel="stylesheet" href="styles.css?v=2026-12-22" />
+    <link rel="stylesheet" href="editor.css?v=2026-12-22" />
   <!-- HEADSCRIPTS:START -->
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -43,7 +43,7 @@
     });
     window.RE_CONFIG = { adsenseClient: '', ga4Id: '' };
   </script>
-  <script defer src="/consent.js?v=2026-12-18"></script>
+  <script defer src="/consent.js?v=2026-12-22"></script>
   <!-- HEADSCRIPTS:END -->
 </head>
 
@@ -324,8 +324,9 @@
                         </div>
 
                         <!-- Optional Personal Fields -->
-                        <div id="extra-personal-fields">
-                            <div class="form-row hidden" id="row-dob-pob">
+                        <details class="ed-more" id="extra-personal-fields">
+                            <summary>Date of birth, nationality, licence and more</summary>
+                            <div class="form-row" id="row-dob-pob">
                                 <div class="form-group">
                                     <label>Date of Birth</label>
                                     <input type="text" id="dob" placeholder="Jan 01, 1990" data-field="dob" />
@@ -335,7 +336,7 @@
                                     <input type="text" id="pob" placeholder="Place of Birth" data-field="pob" />
                                 </div>
                             </div>
-                            <div class="form-row hidden" id="row-license-gender">
+                            <div class="form-row" id="row-license-gender">
                                 <div class="form-group">
                                     <label>Driver's License</label>
                                     <input type="text" id="driverLicense" placeholder="Category B" data-field="driverLicense" />
@@ -345,7 +346,7 @@
                                     <input type="text" id="gender" placeholder="Male" data-field="gender" />
                                 </div>
                             </div>
-                            <div class="form-row hidden" id="row-nat-civil">
+                            <div class="form-row" id="row-nat-civil">
                                 <div class="form-group">
                                     <label>Nationality</label>
                                     <input type="text" id="nationality" placeholder="Nationality" data-field="nationality" />
@@ -355,11 +356,11 @@
                                     <input type="text" id="civilStatus" placeholder="Single" data-field="civilStatus" />
                                 </div>
                             </div>
-                            <div class="form-group hidden" id="row-custom">
+                            <div class="form-group" id="row-custom">
                                 <label>Custom Field</label>
                                 <input type="text" id="customField" placeholder="Military Service, etc." data-field="customField" />
                             </div>
-                        </div>
+                        </details>
 
                     </div>
                 </div>
@@ -690,7 +691,7 @@
             <div class="preview-toolbar">
                 <span class="preview-label">
                     <span class="preview-live-dot" aria-hidden="true"></span>
-                    Live preview
+                    <span id="preview-label-text">Live preview</span>
                 </span>
                 <div class="zoom-controls">
                     <button class="zoom-btn" type="button" onclick="zoomOut()" title="Zoom out" aria-label="Zoom out">&minus;</button>
@@ -716,7 +717,7 @@
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
-    <script defer src="app.js?v=2026-12-18"></script>
+    <script defer src="app.js?v=2026-12-22"></script>
 </body>
 
 </html>

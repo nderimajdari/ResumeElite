@@ -1135,13 +1135,17 @@ function renderPreview() {
   const preview = document.getElementById('resume-preview');
   if (!preview) return;
   const tmpl = state.template;
+  const isSample = resumeIsBlank();
   const accent = effectiveAccent(tmpl);
   const accentLight = hexToRgba(accent, 0.12);
   preview.style.setProperty('--resume-accent', accent);
   preview.style.setProperty('--resume-accent-light', accentLight);
   syncAccentInputs();
 
-  const html = buildTemplateHtml(tmpl);
+  const html = isSample ? buildSamplePreviewHtml(tmpl) : buildTemplateHtml(tmpl);
+  preview.dataset.sample = isSample ? '1' : '';
+  const label = document.getElementById('preview-label-text');
+  if (label) label.textContent = isSample ? 'Example preview' : 'Live preview';
 
   preview.className = `resume-page ${templateRootClass(tmpl)}`;
   preview.innerHTML = html;
@@ -2970,6 +2974,8 @@ function bindDownloadBtn() {
   const btn = document.getElementById('download-btn');
   if (!btn) return;
   btn.addEventListener('click', async () => {
+    // Nothing typed yet: the page on screen is the example person, not the visitor.
+    if (resumeIsBlank()) { askForDetails(); return; }
     let fn = 'Resume.pdf';
     if (state.personal.firstName || state.personal.lastName) {
       fn = `${state.personal.firstName || ''}_${state.personal.lastName || ''}_ResumeElite`.replace(/_+/g, '_').trim() + '.pdf';
@@ -3437,9 +3443,37 @@ function plainLength(html) {
   return String(html || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().length;
 }
 
-function resumeIsEmpty() {
-  const p = state.personal;
-  return !p.firstName && !p.lastName && !state.summary && !state.experience.length && !state.education.length;
+// True until the visitor has entered anything at all.
+function resumeIsBlank() {
+  return !Object.values(state.personal).some(v => typeof v === 'string' && v.trim())
+    && !state.photo && !plainLength(state.summary) && !plainLength(state.hobbies)
+    && !plainLength(state.custom && state.custom.content)
+    && !(state.signature && (state.signature.text || state.signature.image))
+    && !EDITOR_LIST_SECTIONS.some(id => state[id] && state[id].length);
+}
+
+// A blank sheet says nothing about the template, so show the template's sample person
+// until the visitor types. The sample is only borrowed for rendering, never saved.
+function buildSamplePreviewHtml(tmpl) {
+  const original = snapshotThumbnailState();
+  try {
+    applyThumbnailState(tmpl);
+    return buildTemplateHtml(tmpl);
+  } finally {
+    restoreThumbnailState(original, tmpl);
+  }
+}
+
+function askForDetails() {
+  setEditorView('edit');
+  collapseSection('personal', false);
+  const start = document.getElementById('ed-start');
+  if (start) {
+    start.classList.add('is-asking');
+    start.querySelector('p').textContent = 'Add your details before downloading. The preview is only an example.';
+  }
+  const first = document.getElementById('firstName');
+  if (first) first.focus();
 }
 
 // Each check: is it done, how much it is worth, and the advice shown while it is not.
@@ -3467,7 +3501,7 @@ function updateResumeScore() {
   const score = checks.reduce((sum, [done, pts]) => sum + (done ? pts : 0), 0);
   const next = checks.find(([done]) => !done);
   box.dataset.level = score >= 80 ? 'great' : score >= 50 ? 'good' : 'low';
-  box.querySelector('.ed-score-value').textContent = score + '%';
+  box.querySelector('.ed-score-value').textContent = score + '% complete';
   box.querySelector('.ed-score-fill').style.width = score + '%';
   box.querySelector('.ed-score-bar').setAttribute('aria-valuenow', String(score));
   box.querySelector('.ed-score-tip').innerHTML = next
@@ -3498,7 +3532,7 @@ function scheduleEditorMeta() {
       status.querySelector('span').textContent = 'Saved in this browser';
     }
     const start = document.getElementById('ed-start');
-    if (start && !resumeIsEmpty()) start.remove();
+    if (start && !resumeIsBlank()) start.remove();
   }, 350);
 }
 
@@ -3556,40 +3590,30 @@ function initEditorPro() {
   score.className = 'ed-score';
   score.id = 'ed-score';
   score.setAttribute('aria-label', 'Resume completeness');
-  score.innerHTML = '<div class="ed-score-top"><span class="ed-score-label">Resume score</span><span class="ed-score-value">0%</span></div>'
-    + '<div class="ed-score-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="ed-score-fill"></div></div>'
-    + '<p class="ed-score-tip"></p>';
+  score.innerHTML = '<div class="ed-score-top"><p class="ed-score-tip"></p><span class="ed-score-value">0%</span></div>'
+    + '<div class="ed-score-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="ed-score-fill"></div></div>';
   scroll.insertBefore(score, scroll.firstChild);
 
-  // Getting-started card for a blank resume.
-  let dismissed = false;
-  try { dismissed = !!sessionStorage.getItem('re_start_dismissed'); } catch (e) { }
-  if (resumeIsEmpty() && !dismissed) {
+  // Blank resume: explain the example in the preview and offer to edit it.
+  if (resumeIsBlank()) {
     const start = document.createElement('section');
     start.className = 'ed-start';
     start.id = 'ed-start';
-    start.innerHTML = '<h2>Start with an example?</h2>'
-      + '<p>Fill the form with a realistic sample to see how this template looks, then replace it with your own details. Everything stays in your browser.</p>'
-      + '<div class="ed-start-actions">'
-      + '<button type="button" class="ed-btn ed-btn-primary" id="ed-fill-example">Fill with example</button>'
-      + '<button type="button" class="ed-btn ed-btn-ghost" id="ed-start-blank">Start from scratch</button></div>';
+    start.innerHTML = '<p>The preview shows an example. Start typing to make it yours.</p>'
+      + '<button type="button" class="ed-btn" id="ed-fill-example">Edit the example</button>';
     scroll.insertBefore(start, score);
     start.querySelector('#ed-fill-example').addEventListener('click', fillWithExample);
-    start.querySelector('#ed-start-blank').addEventListener('click', () => {
-      try { sessionStorage.setItem('re_start_dismissed', '1'); } catch (e) { }
-      start.remove();
-      const first = document.getElementById('firstName');
-      if (first) first.focus();
-    });
   }
 
-  // Keep the form short: only Personal Details starts open. With an empty resume the
-  // summary and experience stay open too, because those are what people fill next.
-  const openByDefault = resumeIsEmpty() ? ['personal', 'summary', 'experience'] : ['personal'];
+  // Keep the form short: only Personal Details starts open.
   document.querySelectorAll('.form-section[id^="section-"]').forEach(sec => {
     const id = sec.id.replace('section-', '');
-    collapseSection(id, !openByDefault.includes(id));
+    collapseSection(id, id !== 'personal');
   });
+
+  // Someone who already filled in an optional personal field should see it.
+  const more = document.getElementById('extra-personal-fields');
+  if (more) more.open = Array.from(more.querySelectorAll('input')).some(i => i.value.trim());
 
   // A new entry opens straight away instead of appearing as a closed "Untitled" card.
   document.addEventListener('click', e => {

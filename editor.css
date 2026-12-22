@@ -1,8 +1,6 @@
 /* ==========================================================================
-   ResumeElite editor: professional light theme
-   Loaded after styles.css on editor.html only. It restyles colour, borders and
-   spacing of the existing editor markup; layout and behaviour stay in
-   styles.css and app.js. Every rule is scoped to body.editor-page so nothing
+   ResumeElite editor: light theme and form layout
+   Loaded after styles.css on editor.html only; behaviour stays in app.js. Every rule is scoped to body.editor-page so nothing
    here can leak into the landing pages or the resume templates themselves.
    ========================================================================== */
 
@@ -44,22 +42,36 @@ body.editor-page .template-toggle {
   border: 1px solid var(--ed-border);
   color: var(--ed-text);
 }
-body.editor-page .template-toggle:hover { background: var(--ed-subtle); border-color: var(--ed-border-strong); }
+body.editor-page .template-toggle:hover,
+body.editor-page .template-toolbar-group:not(.is-collapsed) .template-toggle { background: var(--ed-subtle); border-color: var(--ed-border-strong); }
 body.editor-page .template-toggle-icon { color: var(--ed-brand); }
 body.editor-page .template-toggle-current { color: var(--ed-text); }
 body.editor-page .template-toggle-chevron { color: var(--ed-muted); }
+body.editor-page .template-toolbar-group.is-collapsed .template-toggle-chevron { transform: none; }
 
 body.editor-page .accent-swatch { box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.12) inset; }
 body.editor-page .accent-swatch.is-active,
 body.editor-page .accent-swatch[aria-pressed="true"] {
   box-shadow: 0 0 0 2px var(--ed-panel), 0 0 0 4px var(--sw, var(--ed-brand));
 }
+/* The native colour input drew its own box inside the circle. Let the label be the
+   circle and keep the input as an invisible click target over it. */
 body.editor-page .color-picker-group {
-  border: 1px solid var(--ed-border);
-  background: var(--ed-panel);
-  border-radius: 999px;
-  overflow: hidden;
+  position: relative;
+  width: 22px;
+  height: 22px;
+  border: 0;
+  border-radius: 50%;
+  background: conic-gradient(#ef4444, #f59e0b, #22c55e, #06b6d4, #6366f1, #d946ef, #ef4444);
 }
+body.editor-page .color-picker-group input[type="color"] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+body.editor-page .color-picker-group:focus-within { outline: 2px solid var(--ed-brand); outline-offset: 2px; }
 
 body.editor-page .btn-icon-sm {
   background: transparent;
@@ -121,249 +133,330 @@ body.editor-page .tmpl-btn.is-active { border-color: var(--ed-brand); box-shadow
 body.editor-page .tmpl-name { color: var(--ed-label); }
 body.editor-page .template-empty { color: var(--ed-muted); }
 
-/* ------------------------------------------------------------ form panel */
+/* ------------------------------------------------------------ form panel
+   One continuous white sheet. Sections are rows separated by a hairline, not
+   cards on a grey background, so fields get the full panel width. */
 body.editor-page .form-panel {
-  background: var(--ed-bg);
+  width: clamp(400px, 38vw, 540px);
+  background: var(--ed-panel);
   border-right: 1px solid var(--ed-border);
 }
 body.editor-page .form-scroll {
+  padding: 0;
   scrollbar-width: thin;
   scrollbar-color: var(--ed-border-strong) transparent;
 }
-body.editor-page .form-scroll::-webkit-scrollbar { width: 8px; }
-body.editor-page .form-scroll::-webkit-scrollbar-track { background: transparent; }
-body.editor-page .form-scroll::-webkit-scrollbar-thumb { background: var(--ed-border-strong); border-radius: 8px; }
 
 body.editor-page .form-section {
-  background: var(--ed-panel);
-  border: 1px solid var(--ed-border);
-  border-radius: var(--ed-radius);
-  box-shadow: var(--ed-shadow);
+  margin: 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--ed-border);
+  border-radius: 0;
+  box-shadow: none;
 }
+body.editor-page .form-section.section-drag-over { border-top: 2px solid var(--ed-brand); }
 body.editor-page .section-header {
-  background: var(--ed-panel);
-  border-bottom: 1px solid transparent;
-  border-radius: var(--ed-radius);
+  min-height: 56px;
+  padding: 0 24px;
+  background: transparent;
+  border: 0;
 }
 body.editor-page .section-header:hover { background: var(--ed-subtle); }
-body.editor-page .form-section:has(.section-body:not(.hidden)) > .section-header {
-  border-bottom-color: var(--ed-border);
-  border-radius: var(--ed-radius) var(--ed-radius) 0 0;
-}
 body.editor-page .section-header h3 {
   color: var(--ed-text);
   font-size: 0.95rem;
-  font-weight: 650;
-  letter-spacing: -0.005em;
+  font-weight: 600;
 }
 body.editor-page .section-icon {
   display: inline-grid;
   place-items: center;
-  width: 30px;
-  height: 30px;
-  border-radius: 8px;
-  background: var(--ed-brand-soft);
-  color: var(--ed-brand);
+  color: var(--ed-muted);
   font-size: 0;
 }
-body.editor-page .section-icon svg { width: 16px; height: 16px; }
-body.editor-page .collapse-icon { color: var(--ed-faint); }
+body.editor-page .section-icon svg { width: 18px; height: 18px; }
 
-/* Entry counter next to a section title, injected by app.js */
-.ed-count {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 20px;
+/* The markup uses a text triangle; draw a proper chevron instead. */
+body.editor-page .collapse-icon {
+  display: grid;
+  place-items: center;
+  width: 20px;
   height: 20px;
-  margin-left: 8px;
-  padding: 0 6px;
-  border-radius: 999px;
-  background: var(--ed-subtle);
-  border: 1px solid var(--ed-border);
-  color: var(--ed-muted);
-  font-size: 0.7rem;
-  font-weight: 600;
+  font-size: 0;
 }
+body.editor-page .collapse-icon::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid var(--ed-muted);
+  border-width: 0 1.75px 1.75px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.ed-count { margin-left: 8px; color: var(--ed-muted); font-size: 0.82rem; font-weight: 500; }
 .ed-count:empty { display: none; }
 
-body.editor-page .section-body { border-top: 0 !important; background: var(--ed-panel); border-radius: 0 0 var(--ed-radius) var(--ed-radius); }
+body.editor-page .section-body {
+  padding: 4px 24px 24px;
+  border: 0;
+  background: transparent;
+}
 
-/* Fields */
+/* Fields. Rows and groups both had a bottom margin, which doubled every gap. */
+body.editor-page .form-row { gap: 12px; margin: 0; }
+body.editor-page .form-group { gap: 0; margin: 0 0 14px; }
+body.editor-page .section-body > .form-group:last-child { margin-bottom: 0; }
 body.editor-page .form-group label,
 body.editor-page .label-with-switch > label {
+  margin-bottom: 6px;
   color: var(--ed-label);
-  font-size: 0.78rem;
-  font-weight: 600;
+  font-size: 0.8rem;
+  font-weight: 500;
   letter-spacing: 0;
-  text-transform: none;
 }
-body.editor-page .field-switch-text { color: var(--ed-muted); }
+body.editor-page .label-with-switch { margin-bottom: 6px; }
+body.editor-page .label-with-switch label,
+body.editor-page .present-toggle label { margin: 0; }
+body.editor-page .field-switch-text,
+body.editor-page .present-toggle { color: var(--ed-muted); font-size: 0.78rem; font-weight: 500; }
 
 /* styles.css sets the old dark fields with !important, so these must too. */
-body.editor-page .form-group input,
+body.editor-page .form-group input:not([type="checkbox"]),
 body.editor-page .form-group textarea,
 body.editor-page .form-group select,
 body.editor-page .rt-area {
-  background: var(--ed-panel) !important;
+  min-height: 40px;
+  padding: 9px 12px !important;
+  background-color: var(--ed-panel) !important;
   border: 1px solid var(--ed-border-strong) !important;
-  color: var(--ed-text) !important;
   border-radius: 8px !important;
-  padding: 10px 12px !important;
+  box-shadow: none !important;
+  color: var(--ed-text) !important;
   font-size: 0.9rem !important;
-  box-shadow: 0 1px 1px rgba(15, 23, 42, 0.03) !important;
+  text-overflow: ellipsis;
 }
-body.editor-page .rt-area { border-radius: 0 0 8px 8px !important; }
+body.editor-page .form-group textarea { min-height: 104px; line-height: 1.5; }
+body.editor-page .rt-area { min-height: 104px; border-radius: 0 0 8px 8px !important; }
 body.editor-page .form-group input::placeholder,
 body.editor-page .form-group textarea::placeholder { color: var(--ed-faint); }
-body.editor-page .form-group input:focus,
+body.editor-page .form-group input:not([type="checkbox"]):hover,
+body.editor-page .form-group textarea:hover,
+body.editor-page .form-group select:hover { border-color: var(--ed-faint) !important; }
+body.editor-page .form-group input:not([type="checkbox"]):focus,
 body.editor-page .form-group textarea:focus,
 body.editor-page .form-group select:focus,
 body.editor-page .rt-area:focus {
   outline: none;
   border-color: var(--ed-brand) !important;
-  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15) !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14) !important;
 }
+body.editor-page .date-select-row { gap: 8px; margin-top: 0; }
+body.editor-page .date-select-row select {
+  background-image: url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L5 5L9 1' stroke='%2364748B' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+  background-position: right 12px center !important;
+  background-repeat: no-repeat !important;
+}
+
+body.editor-page .rt-toolbar {
+  padding: 4px 6px;
+  gap: 2px;
+  background: var(--ed-subtle);
+  border-color: var(--ed-border-strong);
+  border-radius: 8px 8px 0 0;
+}
+body.editor-page .rt-btn { width: 30px; height: 30px; color: var(--ed-label); }
+body.editor-page .rt-btn:hover { background: var(--ed-border); color: var(--ed-text); }
+body.editor-page .rt-divider { background: var(--ed-border-strong); }
 body.editor-page .btn-ai-spark {
   background: var(--ed-panel) !important;
   border: 1px solid var(--ed-border-strong) !important;
   color: var(--ed-label) !important;
 }
 
-body.editor-page .rt-toolbar { background: var(--ed-subtle); border-color: var(--ed-border-strong); }
-body.editor-page .rt-btn { color: var(--ed-label); }
-body.editor-page .rt-btn:hover { background: var(--ed-border); }
-body.editor-page .rt-divider { background: var(--ed-border); }
+/* Rarely needed personal fields, closed until asked for */
+.ed-more { margin-top: 2px; }
+.ed-more > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  color: var(--ed-brand);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.ed-more > summary::-webkit-details-marker { display: none; }
+.ed-more > summary::before { content: "+"; font-size: 1.05rem; line-height: 1; }
+.ed-more[open] > summary::before { content: "\2212"; }
+.ed-more[open] > summary { margin-bottom: 10px; }
+.ed-more > summary:focus-visible { outline: 2px solid var(--ed-brand); outline-offset: 3px; border-radius: 4px; }
 
 /* Photo */
 body.editor-page .photo-upload-area {
-  background: var(--ed-subtle);
-  border: 1px dashed var(--ed-border-strong);
-  border-radius: var(--ed-radius);
+  gap: 14px;
+  margin-bottom: 18px;
+  padding: 0;
+  background: none;
+  border: 0;
 }
-body.editor-page .photo-preview { background: var(--ed-border); color: var(--ed-faint); }
-body.editor-page .photo-upload-info p { color: var(--ed-muted); }
+body.editor-page .photo-preview { width: 56px; height: 56px; background: #eef2f7; color: var(--ed-faint); }
+body.editor-page .photo-preview > svg { width: 26px; height: 26px; }
+body.editor-page .photo-upload-info p { color: var(--ed-muted); font-size: 0.75rem; }
 body.editor-page .btn-upload {
+  padding: 6px 12px;
   background: var(--ed-panel);
   border: 1px solid var(--ed-border-strong);
+  border-radius: 8px;
   color: var(--ed-text);
-  box-shadow: var(--ed-shadow);
 }
-body.editor-page .btn-upload:hover { border-color: var(--ed-brand); color: var(--ed-brand); }
-body.editor-page .btn-remove-photo { color: #b91c1c; background: transparent; }
+body.editor-page .btn-upload:hover { background: var(--ed-subtle); border-color: var(--ed-faint); }
+body.editor-page .btn-remove-photo { color: #b91c1c; background: transparent; border-color: transparent; }
 
 /* Switch */
 body.editor-page .switch .slider { background: var(--ed-border-strong); }
 body.editor-page .switch input:checked + .slider { background: var(--ed-brand); }
+body.editor-page .switch input:focus-visible + .slider { outline: 2px solid var(--ed-brand); outline-offset: 2px; }
 
-/* Entry cards */
+/* Entries */
 body.editor-page .entry-card {
+  margin-bottom: 8px;
   background: var(--ed-panel);
   border: 1px solid var(--ed-border);
-  border-radius: 9px;
+  border-radius: 8px;
   box-shadow: none;
 }
+body.editor-page .entry-card.collapsed { padding: 0; cursor: pointer; }
 body.editor-page .entry-card.collapsed:hover { border-color: var(--ed-border-strong); background: var(--ed-subtle); }
-body.editor-page .entry-card.expanded { border-color: var(--ed-brand); box-shadow: 0 0 0 3px var(--ed-brand-soft); }
-body.editor-page .entry-summary-title { color: var(--ed-text); font-weight: 600; }
-body.editor-page .entry-summary-subtitle { color: var(--ed-muted); }
-body.editor-page .btn-edit-entry { color: var(--ed-faint); background: transparent; }
-body.editor-page .entry-footer { border-top: 1px solid var(--ed-border); }
-body.editor-page .btn-delete-card { color: var(--ed-muted); background: transparent; border-color: var(--ed-border); }
-body.editor-page .btn-delete-card:hover { color: #b91c1c; border-color: #fecaca; background: #fef2f2; }
-body.editor-page .btn-done { background: var(--ed-text); color: #fff; border: 0; }
-body.editor-page .btn-done:hover { background: #1e293b; }
-body.editor-page .entry-card.drag-over { border-color: var(--ed-brand); border-style: dashed; }
+body.editor-page .entry-card.expanded { border: 1px solid var(--ed-border-strong); }
+body.editor-page .entry-card.drag-over { border-color: var(--ed-brand); }
+body.editor-page .entry-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 10px 10px 14px;
+}
+body.editor-page .entry-summary-text { min-width: 0; }
+body.editor-page .entry-summary-title,
+body.editor-page .entry-summary-subtitle { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+body.editor-page .entry-summary-title { margin: 0; color: var(--ed-text); font-size: 0.9rem; font-weight: 600; }
+body.editor-page .entry-summary-subtitle { margin-top: 1px; color: var(--ed-muted); font-size: 0.8rem; }
+body.editor-page .btn-edit-entry {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  background: transparent;
+  color: var(--ed-muted);
+  cursor: pointer;
+}
+body.editor-page .entry-card.collapsed:hover .btn-edit-entry { color: var(--ed-brand); }
+body.editor-page .entry-form { padding: 16px; }
+body.editor-page .entry-footer {
+  justify-content: space-between;
+  margin-top: 4px;
+  padding-top: 14px;
+  border-top: 1px solid var(--ed-border);
+}
+body.editor-page .btn-delete-card { width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: var(--ed-muted); }
+body.editor-page .btn-delete-card:hover { background: #fef2f2; color: #b91c1c; }
+body.editor-page .btn-done { height: 36px; padding: 0 16px; border-radius: 8px; background: var(--ed-text); color: #fff; font-size: 0.85rem; font-weight: 600; }
+body.editor-page .btn-done:hover { background: #1e293b; transform: none; box-shadow: none; }
 
 body.editor-page .btn-add {
-  background: var(--ed-panel);
-  border: 1px dashed var(--ed-border-strong);
-  color: var(--ed-brand);
+  height: 40px;
+  margin-top: 8px;
+  padding: 0 14px;
+  background: var(--ed-brand-soft);
+  border: 0;
+  border-radius: 8px;
+  color: #1d4ed8;
+  font-size: 0.87rem;
   font-weight: 600;
 }
-body.editor-page .btn-add:hover { background: var(--ed-brand-soft); border-color: var(--ed-brand); }
+body.editor-page .btn-add:hover { background: #dfe9ff; color: #1d4ed8; }
 
 /* Add section footer + popover */
 body.editor-page .add-section-footer {
+  padding: 12px 24px;
   background: var(--ed-panel);
   border-top: 1px solid var(--ed-border);
-  box-shadow: 0 -6px 16px -12px rgba(15, 23, 42, 0.2);
 }
 body.editor-page .btn-add-section-toggle {
+  height: 42px;
+  padding: 0 14px;
   background: var(--ed-panel);
   border: 1px solid var(--ed-border-strong);
+  border-radius: 8px;
+  box-shadow: none;
   color: var(--ed-text);
-  box-shadow: var(--ed-shadow);
+  font-size: 0.88rem;
+  font-weight: 600;
 }
-body.editor-page .btn-add-section-toggle:hover { border-color: var(--ed-brand); color: var(--ed-brand); }
+body.editor-page .btn-add-section-toggle:hover { background: var(--ed-subtle); transform: none; box-shadow: none; }
 body.editor-page .add-section-popover {
   background: var(--ed-panel);
   border: 1px solid var(--ed-border);
+  border-radius: 12px;
   box-shadow: 0 20px 40px -12px rgba(15, 23, 42, 0.25);
 }
 body.editor-page .popover-title { color: var(--ed-text); }
 body.editor-page .btn-close-popover { color: var(--ed-muted); background: transparent; }
-body.editor-page .btn-popover-item {
-  background: var(--ed-panel);
-  border: 1px solid var(--ed-border);
-  color: var(--ed-label);
-}
-body.editor-page .btn-popover-item:hover { border-color: var(--ed-brand); color: var(--ed-brand); background: var(--ed-brand-soft); }
-body.editor-page .btn-popover-item .item-icon {
-  display: inline-grid;
-  place-items: center;
-  width: 22px;
-  height: 22px;
-  color: var(--ed-brand);
-  font-size: 0;
-}
-body.editor-page .btn-popover-item .item-icon svg { width: 15px; height: 15px; }
+body.editor-page .btn-popover-item { background: var(--ed-panel); border: 1px solid var(--ed-border); color: var(--ed-label); }
+body.editor-page .btn-popover-item:hover { border-color: var(--ed-brand); background: var(--ed-brand-soft); color: #1d4ed8; }
+body.editor-page .btn-popover-item .item-icon { display: inline-grid; place-items: center; width: 22px; height: 22px; color: var(--ed-muted); font-size: 0; }
+body.editor-page .btn-popover-item .item-icon svg { width: 16px; height: 16px; }
 
-/* -------------------------------------------- getting-started card + score */
+/* ------------------------------------------------- score strip + example note */
+.ed-score { padding: 16px 24px 14px; border-bottom: 1px solid var(--ed-border); }
+.ed-score-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; font-size: 0.82rem; }
+.ed-score-tip { margin: 0; color: var(--ed-muted); line-height: 1.4; }
+.ed-score-tip strong { color: var(--ed-text); font-weight: 600; }
+.ed-score-value { flex-shrink: 0; color: var(--ed-text); font-weight: 600; font-variant-numeric: tabular-nums; }
+.ed-score-bar { height: 4px; margin-top: 10px; border-radius: 4px; background: var(--ed-border); overflow: hidden; }
+.ed-score-fill { width: 0; height: 100%; border-radius: 4px; background: var(--ed-brand); transition: width 0.3s ease; }
+.ed-score[data-level="great"] .ed-score-fill { background: var(--ed-ok); }
+
 .ed-start {
-  margin-bottom: 14px;
-  padding: 16px;
-  border: 1px solid #c7d7fe;
-  border-radius: var(--ed-radius);
-  background: linear-gradient(180deg, #f5f8ff, #ffffff);
-}
-.ed-start h2 { margin: 0 0 4px; color: var(--ed-text); font-size: 0.98rem; font-weight: 700; }
-.ed-start p { margin: 0 0 12px; color: var(--ed-muted); font-size: 0.82rem; line-height: 1.5; }
-.ed-start-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.ed-btn {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 6px;
-  height: 34px;
-  padding: 0 12px;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 24px;
+  background: var(--ed-brand-soft);
+  border-bottom: 1px solid #dbe6fe;
+}
+.ed-start p { margin: 0; color: var(--ed-label); font-size: 0.84rem; line-height: 1.45; }
+.ed-btn {
+  flex-shrink: 0;
+  height: 36px;
+  padding: 0 14px;
+  border: 0;
   border-radius: 8px;
+  background: var(--ed-brand);
+  color: #fff;
   font: inherit;
-  font-size: 0.82rem;
+  font-size: 0.84rem;
   font-weight: 600;
+  white-space: nowrap;
   cursor: pointer;
 }
-.ed-btn-primary { background: var(--ed-brand); border: 1px solid var(--ed-brand); color: #fff; }
-.ed-btn-primary:hover { background: #1d4ed8; }
-.ed-btn-ghost { background: var(--ed-panel); border: 1px solid var(--ed-border-strong); color: var(--ed-label); }
-.ed-btn-ghost:hover { border-color: var(--ed-text); }
+.ed-btn:hover { background: #1d4ed8; }
+.ed-start.is-asking { background: #fff7ed; border-color: #fed7aa; }
 
-.ed-score {
-  margin-bottom: 14px;
-  padding: 14px 16px;
-  background: var(--ed-panel);
-  border: 1px solid var(--ed-border);
-  border-radius: var(--ed-radius);
-  box-shadow: var(--ed-shadow);
+@media (max-width: 900px) {
+  body.editor-page .form-panel { width: 100%; }
+  body.editor-page .section-header,
+  .ed-score, .ed-start { padding-left: 16px; padding-right: 16px; }
+  body.editor-page .section-body { padding: 4px 16px 20px; }
+  body.editor-page .add-section-footer { padding: 10px 16px; }
+  /* iOS zooms the page when a focused field is under 16px. */
+  body.editor-page .form-group input:not([type="checkbox"]),
+  body.editor-page .form-group textarea,
+  body.editor-page .form-group select,
+  body.editor-page .rt-area { font-size: 16px !important; }
 }
-.ed-score-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
-.ed-score-label { color: var(--ed-label); font-size: 0.8rem; font-weight: 600; }
-.ed-score-value { color: var(--ed-text); font-size: 0.95rem; font-weight: 700; font-variant-numeric: tabular-nums; }
-.ed-score-bar { height: 6px; margin: 8px 0 8px; border-radius: 6px; background: var(--ed-border); overflow: hidden; }
-.ed-score-fill { height: 100%; width: 0; border-radius: 6px; background: #f59e0b; transition: width 0.3s ease, background 0.3s ease; }
-.ed-score[data-level="good"] .ed-score-fill { background: var(--ed-brand); }
-.ed-score[data-level="great"] .ed-score-fill { background: var(--ed-ok); }
-.ed-score-tip { margin: 0; color: var(--ed-muted); font-size: 0.78rem; line-height: 1.45; }
-.ed-score-tip strong { color: var(--ed-label); font-weight: 600; }
 
 /* ---------------------------------------------------------- preview pane */
 body.editor-page .preview-panel { background: #e8ecf2; }
@@ -381,7 +474,14 @@ body.editor-page .zoom-controls {
 body.editor-page .zoom-controls #zoom-level { color: var(--ed-label); }
 body.editor-page .zoom-btn { color: var(--ed-label); background: transparent; }
 body.editor-page .zoom-btn:hover { background: var(--ed-subtle); color: var(--ed-text); }
-body.editor-page .preview-scroll { background: transparent; }
+/* applyZoom() fits the page to clientWidth - 48px, so the side padding must be exactly
+   24px or a horizontal scrollbar appears at 100%. */
+body.editor-page .preview-scroll {
+  padding: 24px;
+  background: transparent;
+  scrollbar-width: thin;
+  scrollbar-color: #b6c0ce transparent;
+}
 body.editor-page .resume-page {
   box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 12px 32px -8px rgba(15, 23, 42, 0.18);
 }
@@ -399,42 +499,6 @@ body.editor-page .editor-tab.is-active { background: var(--ed-text); color: #fff
   body.drawer-open::after { background: rgba(15, 23, 42, 0.45); }
 }
 
-/* Collapsed entry: title and subtitle on the left, edit control on the right.
-   styles.css never gave .entry-summary a layout, so the button wrapped underneath. */
-body.editor-page .entry-card.collapsed { cursor: pointer; padding: 0; }
-body.editor-page .entry-summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 12px 14px;
-}
-body.editor-page .entry-summary-text { min-width: 0; }
-body.editor-page .entry-summary-title {
-  font-size: 0.9rem;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-body.editor-page .entry-summary-subtitle {
-  margin-top: 2px;
-  font-size: 0.8rem;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-body.editor-page .btn-edit-entry {
-  flex-shrink: 0;
-  display: inline-grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  border: 1px solid var(--ed-border);
-  border-radius: 8px;
-  cursor: pointer;
-}
-body.editor-page .entry-card.collapsed:hover .btn-edit-entry { color: var(--ed-brand); border-color: var(--ed-brand); }
-
 /* The drawer was centred on the template button, which sits left of centre, so
    its left third ran off-screen. Centre it on the window instead. */
 @media (min-width: 901px) {
@@ -443,4 +507,15 @@ body.editor-page .entry-card.collapsed:hover .btn-edit-entry { color: var(--ed-b
     top: 66px;
     left: 50%;
   }
+}
+
+@media (max-width: 900px) {
+  body.editor-page .preview-scroll { padding: 12px; }
+}
+
+/* The drawer lives inside the header, whose own z-index (50) trapped it under the
+   page backdrop (80): on phones the picker was blurred and could not be tapped. */
+@media (max-width: 900px) {
+  body.editor-page.drawer-open .editor-header { z-index: 90; }
+  body.editor-page.drawer-open .add-section-footer { z-index: 1; }
 }
