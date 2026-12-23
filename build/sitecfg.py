@@ -9,7 +9,7 @@ markers that build.py rewrites, so there is a single source of truth.
 
 SITE = "https://resume-elite.com"
 NAME = "ResumeElite"
-ASSET_V = "v=2026-12-23"
+ASSET_V = "v=2026-12-23b"
 # Build date: used as <lastmod> in the sitemap and in the RSS feed.
 TODAY = "2026-12-23"
 YEAR = "2026"

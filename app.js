@@ -122,12 +122,12 @@ function updateSectionOrder() {
 
 // ---- Init ----
 document.addEventListener('DOMContentLoaded', () => {
-  ensureCvFonts();
   if (!document.getElementById('resume-preview')) {
     // Landing page
     initLanding();
     return;
   }
+  ensureCvFonts();
   loadFromStorage();
   initFromUrl();
   bindTemplateButtons();
@@ -2054,9 +2054,9 @@ const CV_FONT_FAMILIES = [
 ];
 
 // Templates use a wider range of typefaces than the site chrome, so the families
-// are requested once, from script, on any page that renders a resume. Inter and
-// Playfair Display are left out on purpose: every page already loads them, and a
-// second declaration with other weights changes how Professional renders.
+// are requested once, from script, on any page that renders a resume. Inter is
+// left out on purpose: styles.css already declares it from /fonts/, and a second
+// declaration with other weights changes how Professional renders.
 function ensureCvFonts() {
   if (document.getElementById('cv-fonts')) return;
   const link = document.createElement('link');
@@ -2064,6 +2064,24 @@ function ensureCvFonts() {
   link.rel = 'stylesheet';
   link.href = `https://fonts.googleapis.com/css2?${CV_FONT_FAMILIES.map(f => `family=${f}`).join('&')}&display=swap`;
   document.head.appendChild(link);
+}
+
+// The template styles are a separate file so that they do not hold up first paint on
+// pages that only show pre-rendered images. The editor links it in its <head>.
+let resumeCssReady = null;
+function ensureResumeCss() {
+  if (!resumeCssReady) {
+    resumeCssReady = new Promise(resolve => {
+      if (document.querySelector('link[rel="stylesheet"][href*="resume.css"]')) { resolve(); return; }
+      const site = document.querySelector('link[rel="stylesheet"][href*="styles.css"]');
+      const link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = site ? site.href.replace('styles.css', 'resume.css') : '/resume.css';
+      link.onload = link.onerror = () => resolve();
+      document.head.appendChild(link);
+    });
+  }
+  return resumeCssReady;
 }
 
 function renderTemplateThumbnails() {
@@ -3303,12 +3321,15 @@ function paintLiveThumb(el) {
     return;
   }
   el.dataset.thumbPainted = '1';
-  try {
-    el.innerHTML = thumbnailPageHtml(tmpl, buildTemplateThumbnailHtml(tmpl));
-    setThumbScale(el);
-  } catch (err) {
-    el.classList.add('thumb-failed');
-  }
+  ensureCvFonts();
+  ensureResumeCss().then(() => {
+    try {
+      el.innerHTML = thumbnailPageHtml(tmpl, buildTemplateThumbnailHtml(tmpl));
+      setThumbScale(el);
+    } catch (err) {
+      el.classList.add('thumb-failed');
+    }
+  });
 }
 
 // IntersectionObserver only reports a *change* in intersection state. A fast

@@ -87,10 +87,7 @@ def head(title, description, url, *, schema=None, image=None, image_alt=None, ex
   <meta name="twitter:description" content="%(desc)s" />
   <meta name="twitter:image" content="%(image)s" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" />
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/styles.css?%(v)s" />
 %(scripts)s%(schema)s%(extra)s
 </head>

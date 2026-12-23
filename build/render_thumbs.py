@@ -51,6 +51,7 @@ def render(lang, only):
         ids = page.evaluate("getTemplateIds()")
         page.goto(base + prefix + "/ats-resume-templates/")
         page.wait_for_function("typeof buildTemplateThumbnailHtml === 'function'")
+        page.evaluate("ensureCvFonts(); ensureResumeCss()")
         if only:
             ids = [i for i in ids if i in only]
         page.evaluate("""() => {
