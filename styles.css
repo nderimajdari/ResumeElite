@@ -9710,3 +9710,56 @@ body.lp .lp-final-card .lp-final-note { margin: 18px auto 0; font-size: .9rem; c
 .template-preview.thumb-img-failed > img.thumb-static { display: none; }
 .template-name > a { color: inherit; text-decoration: none; }
 .template-name > a:hover, .template-name > a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---- Language switcher (nav, footer, editor header) ---- */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: 6px;
+  padding: 3px;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  border-radius: 9px;
+  background: #fff;
+}
+
+.lang-switch a,
+body.landing-page .nav-links .lang-switch a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  padding: 5px 7px;
+  border-radius: 6px;
+  color: #52607a;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.lang-switch a:hover,
+body.landing-page .nav-links .lang-switch a:hover { background: rgba(15, 23, 42, 0.06); color: #0f172a; }
+
+.lang-switch a[aria-current="true"],
+body.landing-page .nav-links .lang-switch a[aria-current="true"] { background: #0f172a; color: #fff; }
+
+.lang-switch.lang-full { margin-left: 0; }
+.lang-switch.lang-full a { padding: 6px 11px; font-size: 0.8rem; letter-spacing: 0; }
+
+/* Between phone and full desktop the nav has no room for longer translated labels. */
+@media (min-width: 901px) and (max-width: 1120px) {
+  body.landing-page .nav-links a { padding-inline: 8px; font-size: 0.87rem; }
+}
+
+@media (max-width: 900px) {
+  body.landing-page .nav-links .lang-switch { align-self: flex-start; margin: 10px 0 0; }
+  body.landing-page .nav-links .lang-switch a { min-width: 48px; min-height: 40px; font-size: 0.85rem; }
+  .lang-switch.lang-full a { min-height: 40px; }
+  body.editor-page .lang-switch { display: none; }
+}
+
+/* Title Case is an English habit: "Përvoja E Punës" is wrong. */
+html:lang(sq) .tmpl-professional .prof-section-label,
+html:lang(it) .tmpl-professional .prof-section-label { text-transform: none; }

@@ -1,0 +1,1548 @@
+= Resume Builder Editor | ResumeElite
+Editori i CV-së | ResumeElite
+
+= Build your resume with 80 templates, live preview, drag-and-drop sections and instant PDF download. No signup required.
+Krijo CV-në me 80 shabllone, pamje të drejtpërdrejtë, seksione që zhvendosen me zvarritje dhe shkarkim të menjëhershëm në PDF. Pa regjistrim.
+
+= ResumeElite Resume Editor
+Editori i CV-së në ResumeElite
+
+= 80 templates, live preview and instant PDF export.
+80 shabllone, pamje e drejtpërdrejtë dhe eksportim i menjëhershëm në PDF.
+
+= Template
+Shablloni
+
+= Choose a resume template
+Zgjidh një shabllon CV-je
+
+= Search templates…
+Kërko shabllone…
+
+= Search templates
+Kërko shabllone
+
+= Close template picker
+Mbyll zgjedhësin e shablloneve
+
+= All
+Të gjitha
+
+= No templates match that search.
+Asnjë shabllon nuk përputhet me kërkimin.
+
+= Accent
+Ngjyra
+
+= Accent colour presets
+Ngjyra të gatshme
+
+= Blue
+Blu
+
+= Blue accent
+Ngjyrë blu
+
+= Teal
+Gurkali
+
+= Teal accent
+Ngjyrë gurkali
+
+= Violet
+Vjollcë
+
+= Violet accent
+Ngjyrë vjollcë
+
+= Coral
+Koral
+
+= Coral accent
+Ngjyrë korali
+
+= Gold
+Ar
+
+= Gold accent
+Ngjyrë ari
+
+= Ink
+Bojë shkrimi
+
+= Ink accent
+Ngjyrë boje shkrimi
+
+= Custom accent colour
+Ngjyrë sipas dëshirës
+
+= Clear all data
+Fshi të gjitha të dhënat
+
+= Clear
+Pastro
+
+= Download PDF
+Shkarko PDF
+
+= Editor view
+Pamja e editorit
+
+= Edit
+Ndrysho
+
+= Preview
+Pamja
+
+= Resume builder editor
+Editori i CV-së
+
+= Personal Details
+Të dhënat personale
+
+= Upload Photo
+Ngarko foto
+
+= Remove
+Hiq
+
+= JPG, PNG – Max 2MB
+JPG, PNG – deri në 2 MB
+
+= First Name *
+Emri *
+
+= John
+Arben
+
+= Last Name *
+Mbiemri *
+
+= Doe
+Hoxha
+
+= Job Title / Position
+Titulli i punës / pozicioni
+
+= Show the job title on the resume
+Shfaq titullin e punës në CV
+
+= Show on resume
+Shfaq në CV
+
+= Senior Software Engineer
+Inxhinier softueri
+
+= Email
+Email
+
+= Phone
+Telefoni
+
+= City
+Qyteti
+
+= New York
+Tiranë
+
+= Country
+Shteti
+
+= USA
+Shqipëri
+
+= LinkedIn URL
+Lidhja e LinkedIn
+
+= linkedin.com/in/johndoe
+linkedin.com/in/arbenhoxha
+
+= Website / Portfolio
+Faqja / portofoli
+
+= johndoe.com
+arbenhoxha.com
+
+= Date of birth, nationality, licence and more
+Datëlindja, shtetësia, patenta dhe të tjera
+
+= Date of Birth
+Data e lindjes
+
+= Jan 01, 1990
+01 janar 1990
+
+= Place of Birth
+Vendi i lindjes
+
+= Driver's License
+Leja e drejtimit
+
+= Category B
+Kategoria B
+
+= Male
+Mashkull
+
+= Civil Status
+Gjendja civile
+
+= Single
+Beqar/e
+
+= Custom Field
+Fushë e lirë
+
+= Military Service, etc.
+Shërbimi ushtarak etj.
+
+= Professional Summary
+Përmbledhja profesionale
+
+= A results-driven professional with 5+ years of experience in...
+Profesionist i orientuar nga rezultatet, me mbi 5 vjet përvojë në...
+
+= Work Experience
+Përvoja e punës
+
+= + Add Experience
++ Shto përvojë
+
+= + Add Education
++ Shto arsim
+
+= + Add Skill
++ Shto aftësi
+
+= + Add Language
++ Shto gjuhë
+
+= + Add Project
++ Shto projekt
+
+= Certifications
+Certifikimet
+
+= + Add Certification
++ Shto certifikim
+
+= Internships
+Praktikat
+
+= + Add Internship
++ Shto praktikë
+
+= Extracurricular Activities
+Aktivitetet jashtëshkollore
+
+= + Add Activity
++ Shto aktivitet
+
+= Hobbies
+Hobet
+
+= Traveling, Reading, Coding...
+Udhëtime, lexim, programim...
+
+= Courses
+Kurset
+
+= + Add Course
++ Shto kurs
+
+= References
+Referencat
+
+= + Add Reference
++ Shto referencë
+
+= Qualities
+Cilësitë
+
+= + Add Quality
++ Shto cilësi
+
+= Achievements
+Arritjet
+
+= + Add Achievement
++ Shto arritje
+
+= Signature
+Nënshkrimi
+
+= Signature Text
+Teksti i nënshkrimit
+
+= Footer
+Fundi i faqes
+
+= Footer Text
+Teksti në fund të faqes
+
+= Page 1 of 1
+Faqja 1 nga 1
+
+= Custom Section
+Seksion i lirë
+
+= Section Title
+Titulli i seksionit
+
+= Content
+Përmbajtja
+
+= Enter details...
+Shkruaj hollësitë...
+
+= + Add Section
++ Shto seksion
+
+= Add more sections
+Shto seksione të tjera
+
+= Activities
+Aktivitetet
+
+= Custom
+I lirë
+
+= Live preview
+Pamje e drejtpërdrejtë
+
+= Zoom out
+Zvogëlo
+
+= Zoom in
+Zmadho
+
+= Fit to width
+Përshtat me gjerësinë
+
+= Fit
+Përshtat
+
+= Free Resume Builder: 80 ATS CV Templates for 2026 | ResumeElite
+Krijo CV online falas: 80 shabllone CV për 2026 | ResumeElite
+
+= Build a resume that gets interviews, free. 80 modern and ATS-friendly CV templates, including Bento, Notion-style and job-specific designs. Live preview, instant PDF, no signup, no watermark.
+Krijo falas një CV që të sjell intervista. 80 shabllone moderne dhe miqësore me ATS, përfshirë dizajne sipas profesionit. Pamje e drejtpërdrejtë, PDF i menjëhershëm, pa regjistrim dhe pa logo mbi CV.
+
+= Free Resume Builder — 80 Modern & ATS-Friendly Templates
+Krijo CV online falas — 80 shabllone moderne dhe miqësore me ATS
+
+= 80 resume templates for 2026, live preview and instant PDF export. Free, no signup, no watermark.
+80 shabllone CV-je për 2026, pamje e drejtpërdrejtë dhe PDF i menjëhershëm. Falas, pa regjistrim, pa logo mbi CV.
+
+= The ResumeElite resume builder editor with a live resume preview
+Editori i CV-së ResumeElite me pamje të drejtpërdrejtë
+
+= 80 resume templates, live preview and instant PDF export. Free, no signup, no watermark.
+80 shabllone CV-je, pamje e drejtpërdrejtë dhe PDF i menjëhershëm. Falas, pa regjistrim, pa logo mbi CV.
+
+= ResumeElite
+ResumeElite
+
+= Free online resume builder with ATS-friendly CV templates and instant PDF export.
+Mjet falas për krijimin e CV-së online, me shabllone miqësore me ATS dhe eksportim të menjëhershëm në PDF.
+
+= ResumeElite Resume Builder
+Krijuesi i CV-së ResumeElite
+
+= Create ATS-friendly resumes with 80 templates, live preview, section reordering and PDF export.
+Krijo CV miqësore me ATS me 80 shabllone, pamje të drejtpërdrejtë, renditje seksionesh dhe eksportim në PDF.
+
+= 80 resume templates, including 15 job-specific designs
+80 shabllone CV-je, përfshirë 15 dizajne sipas profesionit
+
+= Live preview while you type
+Pamje e drejtpërdrejtë ndërsa shkruan
+
+= ATS-friendly plain-text layouts
+Shabllone me tekst të thjeshtë, miqësore me ATS
+
+= Custom accent colours and photo support
+Ngjyra sipas dëshirës dhe mundësi për foto
+
+= Drag-and-drop section reordering
+Renditje e seksioneve me zvarritje
+
+= Instant PDF download with clickable links
+Shkarkim i menjëhershëm në PDF me lidhje të klikueshme
+
+= Local auto-save, no account required
+Ruajtje automatike në pajisjen tënde, pa llogari
+
+= Is ResumeElite really free?
+A është ResumeElite vërtet falas?
+
+= Yes. Every one of the 80 templates, all editor features and PDF export are free. There is no signup, no trial, no watermark and no paywall before download.
+Po. Të 80 shabllonet, të gjitha mundësitë e editorit dhe eksportimi në PDF janë falas. Nuk ka regjistrim, periudhë prove, logo mbi CV apo pagesë para shkarkimit.
+
+= Are the resume templates ATS-friendly?
+A janë shabllonet miqësore me ATS?
+
+= Templates in the ATS category, including Simple, Docs Style, ATS Friendly, Harvard Style, Chronological, Accountant and Legal, use a single readable text flow, standard section headings and no text inside images, so applicant tracking systems can parse them. Designed templates with sidebars still export real selectable text, but the plain layouts parse most reliably.
+Shabllonet e kategorisë ATS, si I thjeshtë, Stil dokumenti, Miqësor me ATS, Stil Harvard, Kronologjik, Kontabilist dhe Jurist, kanë një rrjedhë të vetme teksti, tituj standardë dhe asnjë tekst brenda figurave, prandaj sistemet e përzgjedhjes i lexojnë pa vështirësi. Edhe shabllonet me kolonë anësore eksportojnë tekst të vërtetë, por ato të thjeshtat lexohen më saktë.
+
+= Is there a template for my job?
+A ka shabllon për profesionin tim?
+
+= Do I need to create an account?
+A duhet të hap llogari?
+
+= No account is needed. Your resume is stored locally in your own browser using localStorage, so nothing is uploaded to a server and you can come back later to keep editing on the same device.
+Nuk duhet llogari. CV-ja ruhet vetëm në shfletuesin tënd përmes localStorage, pra asgjë nuk ngarkohet në server dhe mund të kthehesh më vonë për të vazhduar në të njëjtën pajisje.
+
+= Can I switch templates without losing my content?
+A mund ta ndryshoj shabllonin pa humbur përmbajtjen?
+
+= Yes. Your content is stored separately from the design, so you can switch between all 80 templates at any point and every section, date and bullet carries across instantly.
+Po. Përmbajtja ruhet veçmas nga dizajni, ndaj mund të kalosh në çdo moment mes të 80 shablloneve dhe çdo seksion, datë e pikë vjen menjëherë me ty.
+
+= How long should my resume be?
+Sa e gjatë duhet të jetë CV-ja?
+
+= One page for early-career and most industry roles, two pages once you have several relevant roles to show, and longer only for academic CVs and federal applications. The editor shows page breaks live, and the Compact and Consulting templates are built to fit dense histories on a single page.
+Një faqe në fillim të karrierës dhe për shumicën e punëve, dy faqe kur ke disa role të rëndësishme, dhe më gjatë vetëm për CV akademike ose aplikime federale në SHBA. Editori i tregon ndarjet e faqeve menjëherë, ndërsa shabllonet Kompakt dhe Konsulencë janë bërë për përvoja të gjata në një faqe.
+
+= Does the PDF keep my links clickable?
+A mbeten lidhjet të klikueshme në PDF?
+
+= Yes. Email addresses, phone numbers, LinkedIn profiles, portfolio websites and project URLs stay as live clickable links in the exported PDF.
+Po. Emaili, telefoni, profili në LinkedIn, faqja personale dhe lidhjet e projekteve mbeten të klikueshme në PDF.
+
+= Can I add a photo to my resume?
+A mund të vendos foto në CV?
+
+= Yes, and many templates have a dedicated photo slot. Photos are common in Europe and much of Asia but are usually left off resumes in the US, UK and Canada, so check the convention for the country you are applying to.
+Po, shumë shabllone kanë vend për foto. Fotoja është e zakonshme në Evropë dhe në një pjesë të madhe të Azisë, por zakonisht nuk vendoset në SHBA, Mbretërinë e Bashkuar dhe Kanada, ndaj shiko zakonin e vendit ku aplikon.
+
+= ResumeElite resume blog
+Blogu i ResumeElite për CV
+
+= Skip to main content
+Kalo te përmbajtja kryesore
+
+= ResumeElite home
+Kryefaqja e ResumeElite
+
+= RE
+RE
+
+= Main navigation
+Menuja kryesore
+
+= Language
+Gjuha
+
+= Templates
+Shabllonet
+
+= Collections
+Koleksionet
+
+= Blog
+Blogu
+
+= Guide
+Udhëzues
+
+= FAQ
+Pyetje
+
+= Open Builder
+Krijo CV
+
+= Toggle navigation menu
+Hap ose mbyll menunë
+
+= New
+I ri
+
+= 30 templates for 2026: Bento, Glass, Notion & job-specific
+30 shabllone për 2026: Bento, Glass, Notion dhe sipas profesionit
+
+= The free resume builder that makes you look <1>hired.</1>
+Krijo falas CV-në që të bën të dukesh <1>gati për punë.</1>
+
+= Pick one of <1>80 designer-made templates</1>, type into a live preview and download a polished PDF in minutes. No account, no watermark, and no surprise paywall at the download button.
+Zgjidh një nga <1>80 shabllonet profesionale</1>, shkruaj dhe shiko rezultatin menjëherë, pastaj shkarko një PDF të rregullt për pak minuta. Pa llogari, pa logo mbi CV dhe pa pagesa të papritura kur ta shkarkosh.
+
+= Create my resume — free
+Krijo CV-në time — falas
+
+= Browse 80 templates
+Shiko 80 shabllonet
+
+= No signup
+Pa regjistrim
+
+= No watermark
+Pa logo mbi CV
+
+= ATS-friendly
+Miqësore me ATS
+
+= Stays in your browser
+Mbetet në shfletuesin tënd
+
+= Template preview carousel
+Galeri me pamje shabllonesh
+
+= Bento
+Bento
+
+= Glass
+Glass
+
+= Nurse
+Infermier/e
+
+= Notion Style
+Stil Notion
+
+= Sales
+Shitje
+
+= Midnight
+Midnight
+
+= Gazette
+Gazetë
+
+= Profile
+Profil
+
+= PDF ready
+PDF gati
+
+= clickable links
+lidhje të klikueshme
+
+= 1-click restyle
+Stil i ri me 1 klik
+
+= content stays put
+përmbajtja mbetet
+
+= Same content, new look:
+E njëjta përmbajtje, pamje e re:
+
+= Docs Style
+Stil dokumenti
+
+= Simple
+I thjeshtë
+
+= Pastel
+Pastel
+
+= Retro
+Retro
+
+= Gradient
+Gradient
+
+= Bauhaus
+Bauhaus
+
+= Zen
+Zen
+
+= Blueprint
+Blueprint
+
+= Teacher
+Mësues/e
+
+= Data Analyst
+Analist të dhënash
+
+= Product Manager
+Menaxher produkti
+
+= Legal
+Jurist
+
+= ResumeElite at a glance
+ResumeElite me pak fjalë
+
+= Cost to download
+Kostoja e shkarkimit
+
+= Accounts needed
+Llogari të nevojshme
+
+= Job-specific designs
+Dizajne sipas profesionit
+
+= Made for your job
+Për profesionin tënd
+
+= What job are you going for?
+Për çfarë pune po aplikon?
+
+= Each of these templates names and orders its sections the way that field reads them, and comes with a short writing guide.
+Secili prej këtyre shablloneve i emërton dhe i rendit seksionet ashtu si i lexojnë në atë fushë, dhe ka një udhëzues të shkurtër për shkrimin.
+
+= Marketing
+Marketing
+
+= Software Engineer
+Inxhinier softueri
+
+= Accountant
+Kontabilist
+
+= Customer Service
+Shërbimi ndaj klientit
+
+= Project Manager
+Menaxher projektesh
+
+= UX Designer
+Dizajner UX
+
+= Engineer
+Inxhinier
+
+= Lawyer
+Avokat
+
+= Hospitality
+Hoteleri
+
+= Admin Assistant
+Asistent administrativ
+
+= First job
+Puna e parë
+
+= Just added
+Sapo u shtuan
+
+= The 2026 collection
+Koleksioni 2026
+
+= Fifteen new looks built on this year's design trends: bento grids, glass, dark mode, editorial type and the familiar shared-doc resume.
+Pesëmbëdhjetë pamje të reja sipas prirjeve të këtij viti: rrjeta bento, xham, pamje e errët, tipografi reviste dhe CV-ja e njohur në stil dokumenti.
+
+= Scroll templates left
+Lëviz shabllonet majtas
+
+= Scroll templates right
+Lëviz shabllonet djathtas
+
+= New templates, scroll sideways
+Shabllonet e reja, lëviz anash
+
+= Every section in its own tile
+Çdo seksion në kutinë e vet
+
+= Frosted cards on night blue
+Karta të brymta mbi blu nate
+
+= Tidy workspace-page look
+Pamje e pastër si faqe pune
+
+= The shared-doc classic, ATS-safe
+Klasikja në stil dokumenti, e sigurt për ATS
+
+= Nothing extra, nothing to break
+Asgjë e tepërt, asgjë që prishet
+
+= Full dark-mode resume
+CV krejtësisht e errët
+
+= Soft, friendly, still serious
+E butë, miqësore, por serioze
+
+= Colour-wash sidebar
+Kolonë anësore me ngjyra të shkrira
+
+= Cover banner and cards
+Kopertinë dhe karta
+
+= Your career as front-page news
+Karriera jote si lajm i faqes së parë
+
+= Primary shapes, heavy rules
+Forma bazë, vija të trasha
+
+= One red sun, lots of air
+Një diell i kuq, shumë hapësirë
+
+= Seventies stripes, cream paper
+Vija të viteve '70, letër krem
+
+= Drafting grid for engineers
+Rrjetë teknike për inxhinierë
+
+= Two Column
+Dy kolona
+
+= The classic, done properly
+Klasikja, e bërë siç duhet
+
+= How it works
+Si funksionon
+
+= Blank page to PDF in three steps
+Nga faqja bosh te PDF-ja në tre hapa
+
+= Pick a template
+Zgjidh një shabllon
+
+= Start from your job, your style or an ATS-safe layout. You can change your mind at any point.
+Nisu nga profesioni, stili ose një shabllon i sigurt për ATS. Mund të ndryshosh mendje në çdo kohë.
+
+= Fill it in, watch it update
+Plotësoje dhe shihe si ndryshon
+
+= Type into simple forms and see the real A4 page change as you go, page breaks included.
+Shkruaj në fusha të thjeshta dhe shiko faqen e vërtetë A4 që ndryshon menjëherë, bashkë me ndarjet e faqeve.
+
+= Download the PDF
+Shkarko PDF-në
+
+= A clean PDF with selectable text and clickable links. Free, every time, no watermark.
+PDF i pastër me tekst që mund të zgjidhet dhe lidhje të klikueshme. Falas çdo herë, pa logo mbi CV.
+
+= Start step one now
+Fillo hapin e parë tani
+
+= All templates
+Të gjitha shabllonet
+
+= 80 resume templates that already look finished
+80 shabllone CV-je që duken të përfunduara që në fillim
+
+= Every preview is the real template rendering live, not a picture. Filter by job or style, open one, and switch whenever you like without losing a word.
+Çdo pamje është shablloni i vërtetë, jo një vizatim. Filtro sipas profesionit ose stilit, hap një dhe ndryshoje kur të duash pa humbur asnjë fjalë.
+
+= Filter templates by category
+Filtro shabllonet sipas kategorisë
+
+= Trending 2026
+Në trend 2026
+
+= By job
+Sipas profesionit
+
+= Professional
+Profesional
+
+= ATS / Plain
+ATS / i thjeshtë
+
+= Creative
+Kreativ
+
+= Tech
+Teknologji
+
+= Academic
+Akademik
+
+= Search: nurse, simple, dark…
+Kërko: infermier, i thjeshtë, i errët…
+
+= Search resume templates
+Kërko shabllone CV-je
+
+= <1>80</1> templates
+<1>80</1> shabllone
+
+= Editor's pick
+Zgjedhja jonë
+
+= Two-column layout with a timeline spine and photo header — the all-round favourite for corporate applications.
+Dy kolona me vijë kohore dhe kokë me foto: i preferuari i gjithanshëm për aplikime në kompani.
+
+= Use this template
+Përdor këtë shabllon
+
+= Bento-grid resume: every section in its own rounded tile, with a dark name card. The look of 2026 product sites.
+CV në rrjetë bento: çdo seksion në kutinë e vet të rrumbullakosur, me kartë të errët për emrin. Pamja e faqeve të produkteve të 2026-s.
+
+= Glassmorphism on a night-blue page: frosted cards, a soft colour glow and bright accents.
+Pamje xhami mbi një faqe blu nate: karta të brymta, një shkëlqim i lehtë dhe thekse të ndezura.
+
+= Reads like a tidy workspace page: callout summary, property-style contacts and colourful tag chips.
+Lexohet si një faqe pune e rregullt: përmbledhje në kuti, kontakte si veti dhe etiketa me ngjyra.
+
+= The clean shared-document resume everyone recognises: serif name, coral labels, one plain column.
+CV-ja e pastër në stil dokumenti që e njohin të gjithë: emër me serife, tituj në koral, një kolonë e thjeshtë.
+
+= A genuinely simple resume: centred name, hairline rules, one column. Nothing to distract, nothing to break.
+Një CV vërtet e thjeshtë: emri në qendër, vija të holla, një kolonë. Asgjë që shpërqendron, asgjë që prishet.
+
+= Soft peach-to-lilac header, pill headings and a lilac side card. Friendly without looking young.
+Kokë e butë nga pjeshka në jargavan, tituj në formë pilule dhe kartë anësore. Miqësore pa u dukur fëminore.
+
+= Full dark-mode resume with a glowing accent and a deep side rail. Stands out in any inbox.
+CV krejtësisht e errët me theks ndriçues dhe kolonë anësore të thellë. Bie në sy në çdo kuti postare.
+
+= Seventies stripes, cream paper and Fraunces italics. Warm, characterful and still easy to read.
+Vija të viteve '70, letër krem dhe shkronja të pjerrëta Fraunces. E ngrohtë, me karakter dhe e lehtë për t'u lexuar.
+
+= A colour-wash sidebar that carries your name and photo, with a clean white main column.
+Kolonë anësore me ngjyra të shkrira për emrin dhe foton, me kolonë kryesore të bardhë e të pastër.
+
+= The classic two-column resume done properly: centred nameplate, ruled columns, square markers.
+CV-ja klasike me dy kolona, e bërë siç duhet: emri në qendër, kolona me vija dhe shenja katrore.
+
+= Primary-colour shapes, heavy black rules and stacked uppercase type. Design-school confident.
+Forma në ngjyra bazë, vija të trasha të zeza dhe shkronja të mëdha të shtresuara. Vetëbesim shkolle dizajni.
+
+= Japanese-minimal: one red sun, wide margins and quiet serif type. Calm and very senior.
+Minimalizëm japonez: një diell i kuq, anë të gjera dhe shkronja të qeta me serife. E qetë dhe shumë serioze.
+
+= Broadsheet masthead, ruled columns and a drop cap. Your career as front-page news.
+Kokë gazete, kolona me vija dhe shkronjë e madhe nistore. Karriera jote si lajm i faqes së parë.
+
+= Drafting-grid header, mono labels and numbered sections for engineers and technical roles.
+Kokë me rrjetë teknike, etiketa mono dhe seksione të numëruara për inxhinierë dhe role teknike.
+
+= Social-profile layout: cover banner, overlapping photo and card sections everyone already knows how to read.
+Pamje si profil rrjeti social: kopertinë, foto mbi të dhe seksione në karta që të gjithë dinë t'i lexojnë.
+
+= Healthcare
+Shëndetësi
+
+= Nursing resume with a clinical teal rail: licences and clinical skills up front, experience named the way hospitals expect.
+CV infermierie me kolonë anësore gurkali: licencat dhe aftësitë klinike në krye, përvoja e emërtuar si e presin spitalet.
+
+= Education
+Arsimi
+
+= Chalkboard header and highlighter headings, with sections for teaching experience, licensure and classroom skills.
+Kokë si dërrasë e zezë dhe tituj të theksuar, me seksione për përvojën në mësimdhënie, licencimin dhe aftësitë në klasë.
+
+= Numbers first: a Key Wins block of KPI cards sits above experience, under a dark growth-arrow header.
+Numrat në fillim: një bllok me sukseset kryesore qëndron mbi përvojën, nën një kokë të errët me shigjetë rritjeje.
+
+= Brand-voice headings, campaign cards with a hard accent shadow, and a tinted skills rail.
+Tituj me zërin e markës, karta fushatash me hije të fortë dhe kolonë aftësish me ngjyrë.
+
+= Data
+Të dhëna
+
+= Dark data rail with skill bars, chart-mark headings and analytics projects ahead of experience.
+Kolonë e errët me shirita aftësish, tituj me shenjë grafiku dhe projekte analitike para përvojës.
+
+= Product
+Produkt
+
+= Product Impact metric cards, a timeline of roles and a role pill under your name.
+Karta me ndikimin në produkt, vijë kohore e roleve dhe etiketë e rolit nën emër.
+
+= Finance
+Financa
+
+= Ledger-style section rows, tabular dates and a double rule. Conservative, exact and ATS-safe.
+Rreshta si libër llogarish, data të rreshtuara dhe vijë e dyfishtë. E përmbajtur, e saktë dhe e sigurt për ATS.
+
+= Support
+Mbështetje
+
+= Chat-bubble headings and a warm rail for service skills, soft skills and languages.
+Tituj si flluska bisede dhe kolonë e ngrohtë për aftësitë në shërbim, aftësitë personale dhe gjuhët.
+
+= PMP
+PMP
+
+= A phase bar under the header, Gantt-style date tags and room for PMP and PRINCE2 certifications.
+Shirit fazash nën kokë, data në stil Gantt dhe vend për certifikime PMP e PRINCE2.
+
+= Design
+Dizajn
+
+= A design-tool frame around your name and case-study cards ahead of experience.
+Kornizë si program dizajni rreth emrit dhe karta studimesh rasti para përvojës.
+
+= Engineering
+Inxhinieri
+
+= Safety-yellow title label, hazard-stripe headings and a dark rail for technical skills.
+Etiketë titulli në të verdhë sigurie, tituj me vija paralajmëruese dhe kolonë e errët për aftësitë teknike.
+
+= Law
+Drejtësi
+
+= Garamond, a centred caption and employer-first entries: the conventions law firms read for.
+Garamond, kokë në qendër dhe punëdhënësi i pari: rregullat që presin studiot ligjore.
+
+= Hotels
+Hotele
+
+= Hotel-menu elegance: italic serif name, a sand side rail and guest-service skills.
+Eleganca e një menuje hoteli: emër i pjerrët me serife, kolonë anësore ngjyrë rëre dhe aftësi në pritjen e mysafirëve.
+
+= Entry Level
+Fillestar
+
+= For a first job: education, internships and projects lead, with numbered section badges.
+Për punën e parë: arsimi, praktikat dhe projektet dalin në krye, me seksione të numëruara.
+
+= Office
+Zyrë
+
+= Folder-tab header and a checkbox skills grid for executive and administrative assistants.
+Kokë si dosje dhe aftësi në kutiza për asistentë ekzekutivë dhe administrativë.
+
+= Aurora
+Aurora
+
+= Gradient mesh masthead with a glass side rail. Built for design, marketing and product roles.
+Kokë me ngjyra të përziera dhe kolonë anësore xhami. Për role në dizajn, marketing dhe produkt.
+
+= Spectrum
+Spectrum
+
+= Colour-spine layout with gradient section rules and a soft card rail for skills.
+Shirit ngjyrash anash, vija me gradient mes seksioneve dhe kartë e butë për aftësitë.
+
+= Impact
+Impact
+
+= Recruiter-first layout: oversized role titles, heavy accent bars and a highlighted summary block.
+Mendoi për rekrutuesin: tituj roli të mëdhenj, shirita të trashë dhe përmbledhje e theksuar.
+
+= Metro
+Metro
+
+= Diagonal two-tone header with ribbon section titles — confident and easy to scan.
+Kokë diagonale me dy ngjyra dhe tituj si shirit: e sigurt në vetvete dhe e lehtë për t'u parë shpejt.
+
+= Terminal
+Terminal
+
+= Dark IDE aesthetic in monospace with a code-comment section style. Made for developers.
+Pamje e errët si editor kodi, shkronja mono dhe tituj si komente kodi. Për programues.
+
+= Brutalist
+Brutalist
+
+= Neo-brutalist blocks, thick rules and hard offset shadows for portfolios that need to stand out.
+Blloqe neo-brutaliste, vija të trasha dhe hije të forta për portofole që duan të bien në sy.
+
+= Swiss
+Zviceran
+
+= International Typographic Style: numbered sections, hairline rules and a huge uppercase name.
+Stili tipografik ndërkombëtar: seksione të numëruara, vija të holla dhe emër i madh me shkronja kapitale.
+
+= Vogue
+Vogue
+
+= Editorial fashion masthead with a two-column body and drop-cap profile.
+Kokë reviste mode me trup në dy kolona dhe profil me shkronjë të madhe nistore.
+
+= Luxe
+Luxe
+
+= Ivory and gold minimal serif with wide letter-spacing for senior and luxury-sector roles.
+Minimal me serife në fildish dhe ar, me hapësirë mes shkronjave, për role të larta dhe sektorin e luksit.
+
+= Atelier
+Atelier
+
+= Vertical name spine with an asymmetric editorial content column and small-caps section labels.
+Emri vertikal anash, kolonë asimetrike si në revistë dhe etiketa seksionesh me kapitale të vogla.
+
+= Elite Flagship
+Elite Flagship
+
+= Top 1%
+Top 1%
+
+= Ultra-premium asymmetric layout with a dark gold-accented header band and sidebar.
+Dizajn asimetrik shumë i kuruar, me kokë të errët me thekse ari dhe kolonë anësore.
+
+= Modern Executive
+Drejtues modern
+
+= C-Suite
+Drejtues i lartë
+
+= Premium C-suite columns with a divided contact grid and a quiet, authoritative tone.
+Kolona të kuruara për drejtues të lartë, me rrjetë kontaktesh dhe ton të qetë e autoritar.
+
+= Infographic
+Infografik
+
+= Visual
+Vizual
+
+= Dual-column premium grid with a tinted sidebar for visual, data-led profiles.
+Rrjetë me dy kolona dhe anë me ngjyrë për profile vizuale dhe me të dhëna.
+
+= Classic
+Klasik
+
+= Free
+Falas
+
+= Clean single-column structure with a photo header. Safe, readable and ATS-friendly.
+Strukturë e pastër me një kolonë dhe kokë me foto. E sigurt, e lexueshme dhe miqësore me ATS.
+
+= Modern
+Modern
+
+= Popular
+I kërkuar
+
+= Sidebar layout with strong hierarchy — the most-used modern CV structure.
+Kolonë anësore dhe hierarki e qartë: struktura moderne më e përdorur e CV-së.
+
+= Colour-blocked header with playful section markers for creative and agency roles.
+Kokë me blloqe ngjyrash dhe shenja lozonjare për role kreative dhe agjenci.
+
+= Minimal
+Minimal
+
+= Type-only layout with generous whitespace and no decoration. Parses perfectly.
+Vetëm shkronja, shumë hapësirë dhe asnjë zbukurim. Lexohet pa gabime nga sistemet.
+
+= Executive
+Drejtues
+
+= Serif nameplate with a two-column body for senior management applications.
+Emër me serife dhe trup në dy kolona për aplikime në drejtim të lartë.
+
+= Two-column technical layout that puts your stack and projects up front.
+Dy kolona teknike që i nxjerrin në krye teknologjitë dhe projektet.
+
+= Skills-forward engineering layout with a tinted sidebar for tooling and certifications.
+Aftësitë në plan të parë, me kolonë me ngjyrë për mjetet dhe certifikimet.
+
+= QA Engineer
+Inxhinier QA
+
+= Quality-assurance layout with room for test tooling, frameworks and coverage detail.
+Për sigurimin e cilësisë, me vend për mjete testimi, korniza pune dhe mbulim testesh.
+
+= Elegant
+Elegant
+
+= Thin serif headings with hairline rules — understated and refined.
+Tituj të hollë me serife dhe vija të imta: i përmbajtur dhe i rafinuar.
+
+= Bold
+I guximshëm
+
+= High-contrast filled header with solid icons for confident, senior profiles.
+Kokë e mbushur me kontrast të lartë dhe ikona të plota për profile me përvojë.
+
+= Startup
+Startup
+
+= Fast-scan layout for founders and early-stage teams, projects before history.
+Për lexim të shpejtë: themelues dhe ekipe të reja, projektet para historikut.
+
+= Corporate
+Korporativ
+
+= Conservative structure with a ruled header for banking, legal and insurance.
+Strukturë e përmbajtur me kokë të ndarë me vijë, për banka, drejtësi dhe sigurime.
+
+= Modern Dark
+I errët modern
+
+= Premium
+Premium
+
+= Dark-panel header with solid icons and a bright accent for standout digital roles.
+Kokë e errët me ikona të plota dhe theks të ndezur për role digjitale.
+
+= Classic Blue
+Klasik blu
+
+= Traditional structure with a blue accent band — familiar and dependable.
+Strukturë tradicionale me shirit blu: e njohur dhe e besueshme.
+
+= Minimal Formal
+Minimal formal
+
+= Formal minimal layout with an optional photo and a tightly ruled section grid.
+Minimal dhe formal, me foto sipas dëshirës dhe seksione të ndara qartë me vija.
+
+= Traditional Serif
+Tradicional me serife
+
+= Book-typography serif CV for academia, law and public institutions.
+CV me tipografi libri për akademi, drejtësi dhe institucione publike.
+
+= Europass
+Europass
+
+= Europass-style structured CV with labelled personal-detail rows for EU applications.
+CV e strukturuar në stil Europass, me të dhëna personale me etiketa, për aplikime në BE.
+
+= Modern Right
+Modern djathtas
+
+= Right-hand dark sidebar with icon contact rows and a wide main column.
+Kolonë e errët djathtas me ikona kontakti dhe kolonë kryesore e gjerë.
+
+= Nordic
+Nordik
+
+= Scandinavian layout: hairline boxed section blocks in two columns on warm paper.
+Stil skandinav: seksione në kuti me vija të holla, në dy kolona mbi letër të ngrohtë.
+
+= Timeline
+Vijë kohore
+
+= Connected timeline spine that makes career progression obvious at a glance.
+Vijë kohore e lidhur që e tregon ecjen në karrierë me një shikim.
+
+= Mono
+Mono
+
+= Typewriter monospace on warm paper with a dashed rule — distinctive but still plain-text safe.
+Shkronja makine shkrimi mbi letër të ngrohtë me vijë të ndërprerë: e veçantë, por e sigurt si tekst.
+
+= Compact
+Kompakt
+
+= High-density single page for long careers that must still fit one sheet.
+Një faqe e dendur për karriera të gjata që duhet të nxënë në një fletë.
+
+= Portfolio
+Portofol
+
+= Deep navy sidebar with a rounded avatar for portfolio-led creative applications.
+Kolonë anësore blu e thellë me foto të rrumbullakët për aplikime kreative me portofol.
+
+= Graduate
+I diplomuar
+
+= Education-first academic layout with a double-rule header for new graduates.
+Akademik, me arsimin në krye dhe vijë të dyfishtë, për të sapodiplomuar.
+
+= Student
+Student
+
+= Rounded-card layout with colour-coded sections that foregrounds coursework and projects.
+Karta të rrumbullakosura me ngjyra që nxjerrin në pah lëndët dhe projektet.
+
+= Freelancer
+Freelancer
+
+= Warm light studio sheet with a right service rail for independent contractors.
+Fletë e ngrohtë me kolonë shërbimesh djathtas për profesionistë të pavarur.
+
+= Clean Sidebar
+Kolonë e pastër
+
+= Quiet grey right sidebar with a large name block and roomy main column.
+Kolonë gri e qetë djathtas, emër i madh dhe kolonë kryesore e gjerë.
+
+= Editorial
+Editorial
+
+= Magazine layout with a rotated section label and a wide serif nameplate.
+Pamje reviste me etiketë të rrotulluar dhe emër të gjerë me serife.
+
+= ATS Friendly
+Miqësor me ATS
+
+= ATS
+ATS
+
+= Strict monochrome, single column, no graphics. Built to pass applicant tracking systems.
+Bardhezi, një kolonë, pa grafika. E ndërtuar për të kaluar sistemet e përzgjedhjes.
+
+= LaTeX Style
+Stil LaTeX
+
+= Crisp Times-set academic layout that reads like a LaTeX CV class.
+Pamje akademike me Times që ngjan me një CV në LaTeX.
+
+= Harvard Style
+Stil Harvard
+
+= Centred Garamond header with a double rule — the Ivy League finance standard.
+Kokë në qendër me Garamond dhe vijë të dyfishtë: standardi i financës në universitetet elitare.
+
+= Federal Style
+Stil federal
+
+= Government
+Shtetëror
+
+= Boxed government layout with an explicit personal-details block for federal applications.
+Pamje qeveritare në kuti me bllok të qartë të dhënash personale për aplikime federale në SHBA.
+
+= Functional
+Funksional
+
+= Skills-First
+Aftësitë të parat
+
+= Skills-first functional CV for career changers and gaps in employment history.
+CV funksionale me aftësitë në krye për ndryshim karriere dhe boshllëqe në punësim.
+
+= Chronological
+Kronologjik
+
+= Trending
+Në trend
+
+= Reverse-chronological layout with a dotted connector on every entry.
+Renditje nga më e reja te më e vjetra, me lidhëse me pika për çdo punë.
+
+= Consulting
+Konsulencë
+
+= McKinsey
+McKinsey
+
+= High-density consulting format with a burgundy rule and right-aligned contact stack.
+Format i dendur konsulence me vijë bordo dhe kontakte të rreshtuara djathtas.
+
+= Academic CV
+CV akademike
+
+= Scholar
+Studiues
+
+= Spacious research CV with hanging-indent entries for publications and grants.
+CV kërkimore e gjerë, me rreshtim të varur për botime dhe grante.
+
+= No templates match that search. Try “nurse”, “simple” or “dark”.
+Asnjë shabllon nuk përputhet. Provo “infermier”, “i thjeshtë” ose “i errët”.
+
+= No catch
+Pa kurthe
+
+= Finish the resume. Keep the PDF. Pay nothing.
+Përfundo CV-në. Mbaje PDF-në. Mos paguaj asgjë.
+
+= Plenty of resume builders let you write for twenty minutes and then ask for a subscription at the download button. ResumeElite does not: every template and every download is free.
+Shumë faqe të lënë të shkruash njëzet minuta dhe pastaj të kërkojnë abonim te butoni i shkarkimit. ResumeElite jo: çdo shabllon dhe çdo shkarkim është falas.
+
+= Build mine free
+Krijo timen falas
+
+= Feature
+Veçoria
+
+= Many builders
+Shumë faqe të tjera
+
+= PDF download
+Shkarkimi në PDF
+
+= Free, unlimited
+Falas, pa kufi
+
+= Paid plan
+Me pagesë
+
+= Account
+Llogaria
+
+= Not needed
+Nuk duhet
+
+= Required
+E detyrueshme
+
+= Watermark
+Logo mbi CV
+
+= Never
+Asnjëherë
+
+= On free tier
+Në versionin falas
+
+= All 80 unlocked
+Të 80 të hapura
+
+= Best ones locked
+Më të mirat të kyçura
+
+= Your data
+Të dhënat e tua
+
+= On their servers
+Në serverët e tyre
+
+= Cancel a subscription
+Anulimi i abonimit
+
+= Nothing to cancel
+S'ka çfarë të anulosh
+
+= Read the small print
+Lexo shkronjat e vogla
+
+= Why it feels better
+Pse është më mirë
+
+= Everything you need. Nothing you have to fight.
+Gjithçka që të duhet. Asgjë që të pengon.
+
+= Live preview, real page breaks
+Pamje e drejtpërdrejtë, ndarje të vërteta faqesh
+
+= The A4 page updates as you type, so you see exactly what a recruiter will see, including where page two begins.
+Faqja A4 ndryshon ndërsa shkruan, kështu sheh saktësisht atë që do të shohë rekrutuesi, edhe ku nis faqja e dytë.
+
+= Led a 6-person team that cut onboarding time <1>34%</1><2></2>
+Drejtova një ekip prej 6 vetash që uli kohën e trajnimit me <1>34%</1><2></2>
+
+= Switch design, keep every word
+Ndrysho dizajnin, mbaj çdo fjalë
+
+= Content and design are separate. Try ten templates in a minute.
+Përmbajtja dhe dizajni janë të ndara. Provo dhjetë shabllone për një minutë.
+
+= ATS-friendly options
+Shabllone miqësore me ATS
+
+= Single-column layouts with standard headings for portal uploads.
+Një kolonë dhe tituj standardë për ngarkim në portale punësimi.
+
+= Clickable PDF
+PDF i klikueshëm
+
+= Email, phone, LinkedIn and portfolio links stay live.
+Emaili, telefoni, LinkedIn dhe portofoli mbeten lidhje aktive.
+
+= Drag-and-drop sections
+Seksione që zhvendosen
+
+= Reorder, hide or add internships, projects, courses and more.
+Rendit, fshih ose shto praktika, projekte, kurse e të tjera.
+
+= Private by design
+Privatësi që në ndërtim
+
+= Your resume is saved in your own browser. Nothing is uploaded, and there is no account to hack or delete.
+CV-ja ruhet në shfletuesin tënd. Asgjë nuk ngarkohet dhe nuk ka llogari që mund të vidhet ose të duhet fshirë.
+
+= Browse by the kind of application
+Shfleto sipas llojit të aplikimit
+
+= Each collection explains what that format is for, what breaks it, and which layouts fit.
+Çdo koleksion shpjegon për çfarë shërben formati, çfarë e prish dhe cilat shabllone i përshtaten.
+
+= ATS resume templates
+Shabllone CV-je për ATS
+
+= Single column, standard headings, nothing a parser can misread.
+Një kolonë, tituj standardë, asgjë që sistemi mund ta lexojë gabim.
+
+= Professional templates
+Shabllone profesionale
+
+= Corporate, finance, legal and management. Restrained and considered.
+Kompani, financa, drejtësi dhe menaxhim. Të përmbajtura dhe të menduara.
+
+= Modern CV templates
+Shabllone moderne CV-je
+
+= The 2026 set: soft gradients, editorial grids, big tight type.
+Koleksioni 2026: gradientë të butë, rrjeta reviste, shkronja të mëdha.
+
+= Creative templates
+Shabllone kreative
+
+= For designers, writers and freelancers, where taste is assessed.
+Për dizajnerë, shkrimtarë dhe të pavarur, ku vlerësohet edhe shija.
+
+= Developer templates
+Shabllone për programues
+
+= Stack and projects up front, including a dark terminal layout.
+Teknologjitë dhe projektet në krye, përfshirë një pamje të errët terminali.
+
+= Academic CV templates
+Shabllone CV-je akademike
+
+= Publication lists, Europass structure, education-first layouts.
+Lista botimesh, strukturë Europass, pamje me arsimin në krye.
+
+= Resume guide
+Udhëzues për CV
+
+= How to write a resume that passes ATS and still reads well
+Si të shkruash një CV që kalon ATS dhe lexohet me ëndje
+
+= Most applications are read twice: once by parsing software, once by a person with about seven seconds to spare. These are the choices that matter for both.
+Shumica e aplikimeve lexohen dy herë: një herë nga programi dhe një herë nga një njeri që ka rreth shtatë sekonda. Këto janë zgjedhjet që vlejnë për të dy.
+
+= 1. Pick the layout your reader expects
+1. Zgjidh pamjen që pret lexuesi
+
+= An applicant tracking system reads your resume as a stream of text. Single-column layouts with standard headings parse most reliably, which is why <1>Simple</1>, <2>Docs Style</2> and <3>ATS Friendly</3> keep decoration to a minimum. Designed layouts still export real text, so use them when a person screens first.
+Sistemi i përzgjedhjes e lexon CV-në si një rrjedhë teksti. Pamjet me një kolonë dhe tituj standardë lexohen më saktë, ndaj <1>I thjeshtë</1>, <2>Stil dokumenti</2> dhe <3>Miqësor me ATS</3> e mbajnë zbukurimin në minimum. Edhe shabllonet me dizajn eksportojnë tekst të vërtetë, ndaj përdori kur CV-në e lexon së pari një njeri.
+
+= 2. Lead every bullet with the result
+2. Nise çdo pikë me rezultatin
+
+= Replace duties with outcomes. “Responsible for onboarding” becomes “Cut onboarding drop-off 34% by rebuilding the first-run flow”. Three to five bullets per role is enough; older roles need one or two.
+Zëvendëso detyrat me rezultate. “Përgjegjës për nisjen e përdoruesve” bëhet “Ula braktisjen në hapat e parë me 34% duke rindërtuar procesin”. Tri deri në pesë pika për çdo punë mjaftojnë; punët e vjetra duan një ose dy.
+
+= 3. Mirror the job posting's vocabulary
+3. Përdor fjalët e shpalljes
+
+= Parsers and recruiters both match on keywords. If the posting says “stakeholder management”, use that phrase rather than a synonym, and spell out acronyms once. Keep your skills section to genuine, current skills.
+Si sistemet, ashtu edhe rekrutuesit kërkojnë fjalë kyçe. Nëse shpallja thotë “menaxhim i palëve të interesit”, përdor atë shprehje dhe jo një sinonim, dhe shkruaji shkurtesat një herë të plota. Te aftësitë mbaj vetëm ato që i ke vërtet sot.
+
+= 4. Respect the one-page rule until you can't
+4. Rri te një faqe sa të mundesh
+
+= One page for students and early-career applicants, two once you have several relevant roles. <1>Compact</1> and <2>Consulting</2> are built for dense histories that must still fit one sheet.
+Një faqe për studentë dhe fillestarë, dy kur ke disa role të rëndësishme. <1>Kompakt</1> dhe <2>Konsulencë</2> janë bërë për përvoja të dendura që duhet të nxënë në një fletë.
+
+= 5. Get the contact block right
+5. Rregullo mirë kontaktet
+
+= Name, city and country, phone with country code, a professional email and a LinkedIn URL. A photo is expected across much of Europe and Asia and usually left off in the US, UK and Canada.
+Emri, qyteti dhe shteti, telefoni me prefiks, një email profesional dhe LinkedIn. Fotoja pritet në një pjesë të madhe të Evropës dhe Azisë, ndërsa zakonisht lihet jashtë në SHBA, Mbretërinë e Bashkuar dhe Kanada.
+
+= 6. Export as PDF, not a screenshot
+6. Eksporto si PDF, jo si foto ekrani
+
+= PDF preserves your layout and keeps the text selectable so parsers can read it. Name the file clearly — <1>firstname-lastname-resume.pdf</1> — because that is what a recruiter sees in their inbox.
+PDF-ja e ruan pamjen dhe teksti mbetet i lexueshëm nga sistemet. Emërtoje skedarin qartë — <1>emri-mbiemri-cv.pdf</1> — sepse këtë sheh rekrutuesi në kutinë postare.
+
+= From the blog
+Nga blogu
+
+= Read the guide, then build it
+Lexo udhëzuesin, pastaj krijo CV-në
+
+= Resume writing
+Shkrimi i CV-së
+
+= How to write a resume in 2026
+Si të shkruash një CV në 2026
+
+= The whole process in order, with the decisions that change the outcome and the ones that do not.
+I gjithë procesi me radhë, me vendimet që e ndryshojnë rezultatin dhe ato që nuk e ndryshojnë.
+
+= ATS and screening
+ATS dhe përzgjedhja
+
+= How ATS software actually reads your resume
+Si e lexon vërtet programi ATS CV-në tënde
+
+= What really breaks a parse, what is superstition, and the twenty-second test that catches nearly everything.
+Çfarë e prish vërtet leximin, çfarë është bestytni dhe testi njëzetsekondësh që kap pothuajse gjithçka.
+
+= Early career
+Fillimi i karrierës
+
+= Writing a resume with no experience
+Si të shkruash CV pa përvojë pune
+
+= You have more material than you think. It is usually described too vaguely to count.
+Ke më shumë për të thënë sesa mendon. Zakonisht vetëm përshkruhet tepër në mënyrë të përgjithshme.
+
+= Professional summary examples that are not filler
+Shembuj përmbledhjesh profesionale pa fjalë boshe
+
+= Before-and-after summaries for graduates, career changers, engineers and returners.
+Përmbledhje para dhe pas për të diplomuar, ndryshim karriere, inxhinierë dhe rikthim në punë.
+
+= 180 resume action verbs, grouped
+180 folje veprimi për CV, të grupuara
+
+= Grouped by what they signal, plus the sentence structure that makes them work.
+Të grupuara sipas asaj që tregojnë, bashkë me ndërtimin e fjalisë që i bën të funksionojnë.
+
+= 17 resume mistakes, and the fix for each
+17 gabime në CV dhe si të rregullohen
+
+= Ordered by damage done, not by how often the internet mentions them.
+Të renditura sipas dëmit që bëjnë, jo sipas sa shpesh përmenden në internet.
+
+= All guides
+Të gjithë udhëzuesit
+
+= Advertisement
+Reklamë
+
+= Questions, answered
+Pyetje dhe përgjigje
+
+= There are 15 job-specific templates: <1>nurse</1>, <2>teacher</2>, <3>sales</3>, <4>marketing</4>, <5>data analyst</5>, <6>product manager</6>, <7>accountant</7>, <8>customer service</8>, <9>project manager</9>, <10>UX designer</10>, <11>engineering</11>, <12>legal</12>, <13>hospitality</13>, <14>entry level</14> and <15>administrative assistant</15>. Each one names and orders its sections the way that field expects, and has its own writing guide.
+Ka 15 shabllone sipas profesionit: <1>infermier</1>, <2>mësues</2>, <3>shitje</3>, <4>marketing</4>, <5>analist të dhënash</5>, <6>menaxher produkti</6>, <7>kontabilist</7>, <8>shërbim ndaj klientit</8>, <9>menaxher projektesh</9>, <10>dizajner UX</10>, <11>inxhinieri</11>, <12>jurist</12>, <13>hoteleri</13>, <14>fillestar</14> dhe <15>asistent administrativ</15>. Secili i emërton dhe i rendit seksionet si i pret ajo fushë, dhe ka udhëzuesin e vet.
+
+= Your next job starts with a better first page.
+Puna jote e ardhshme nis me një faqe të parë më të mirë.
+
+= Choose a template, fill it in while the preview updates, and download a PDF you are proud to send. Free, today, in one sitting.
+Zgjidh një shabllon, plotësoje ndërsa pamja ndryshon dhe shkarko një PDF që e dërgon me krenari. Falas, sot, me një të ulur.
+
+= No signup · No watermark · 80 templates
+Pa regjistrim · Pa logo mbi CV · 80 shabllone
+
+= Create professional, ATS-friendly resumes in minutes with 80 clean, modern templates. Free, private, and no signup required.
+Krijo CV profesionale dhe miqësore me ATS për pak minuta me 80 shabllone të pastra e moderne. Falas, private dhe pa regjistrim.
+
+= Browse templates
+Shfleto shabllonet
+
+= Developer resume templates
+CV për programues
+
+= Learn
+Mëso
+
+= Resume blog
+Blogu për CV
+
+= How to write a resume
+Si të shkruash një CV
+
+= How ATS software works
+Si funksionon programi ATS
+
+= Resume with no experience
+CV pa përvojë pune
+
+= Professional summary examples
+Shembuj përmbledhjesh profesionale
+
+= Resume action verbs
+Folje veprimi për CV
+
+= Site
+Faqja
+
+= About us
+Rreth nesh
+
+= Contact us
+Na kontakto
+
+= Privacy policy
+Politika e privatësisë
+
+= Cookie policy
+Politika e cookie-ve
+
+= Terms of service
+Kushtet e përdorimit
+
+= Disclaimer
+Mohim përgjegjësie
+
+= © 2026 ResumeElite. All rights reserved.
+© 2026 ResumeElite. Të gjitha të drejtat e rezervuara.
+
+= Your resume data never leaves your browser.
+Të dhënat e CV-së nuk dalin kurrë nga shfletuesi yt.
+
+= Cookie settings
+Cilësimet e cookie-ve
+

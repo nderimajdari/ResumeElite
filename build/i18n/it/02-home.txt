@@ -1,0 +1,1548 @@
+= Resume Builder Editor | ResumeElite
+Editor del CV | ResumeElite
+
+= Build your resume with 80 templates, live preview, drag-and-drop sections and instant PDF download. No signup required.
+Crea il tuo CV con 80 modelli, anteprima dal vivo, sezioni trascinabili e download immediato in PDF. Senza registrazione.
+
+= ResumeElite Resume Editor
+Editor del CV ResumeElite
+
+= 80 templates, live preview and instant PDF export.
+80 modelli, anteprima dal vivo ed esportazione immediata in PDF.
+
+= Template
+Modello
+
+= Choose a resume template
+Scegli un modello di CV
+
+= Search templates…
+Cerca modelli…
+
+= Search templates
+Cerca modelli
+
+= Close template picker
+Chiudi la scelta del modello
+
+= All
+Tutti
+
+= No templates match that search.
+Nessun modello corrisponde alla ricerca.
+
+= Accent
+Colore
+
+= Accent colour presets
+Colori predefiniti
+
+= Blue
+Blu
+
+= Blue accent
+Colore blu
+
+= Teal
+Verde acqua
+
+= Teal accent
+Colore verde acqua
+
+= Violet
+Viola
+
+= Violet accent
+Colore viola
+
+= Coral
+Corallo
+
+= Coral accent
+Colore corallo
+
+= Gold
+Oro
+
+= Gold accent
+Colore oro
+
+= Ink
+Inchiostro
+
+= Ink accent
+Colore inchiostro
+
+= Custom accent colour
+Colore personalizzato
+
+= Clear all data
+Cancella tutti i dati
+
+= Clear
+Cancella
+
+= Download PDF
+Scarica PDF
+
+= Editor view
+Vista dell'editor
+
+= Edit
+Modifica
+
+= Preview
+Anteprima
+
+= Resume builder editor
+Editor del curriculum
+
+= Personal Details
+Dati personali
+
+= Upload Photo
+Carica foto
+
+= Remove
+Rimuovi
+
+= JPG, PNG – Max 2MB
+JPG, PNG – max 2 MB
+
+= First Name *
+Nome *
+
+= John
+Mario
+
+= Last Name *
+Cognome *
+
+= Doe
+Rossi
+
+= Job Title / Position
+Professione / posizione
+
+= Show the job title on the resume
+Mostra la professione nel CV
+
+= Show on resume
+Mostra nel CV
+
+= Senior Software Engineer
+Sviluppatore software senior
+
+= Email
+Email
+
+= Phone
+Telefono
+
+= City
+Città
+
+= New York
+Milano
+
+= Country
+Paese
+
+= USA
+Italia
+
+= LinkedIn URL
+Link LinkedIn
+
+= linkedin.com/in/johndoe
+linkedin.com/in/mariorossi
+
+= Website / Portfolio
+Sito web / portfolio
+
+= johndoe.com
+mariorossi.it
+
+= Date of birth, nationality, licence and more
+Data di nascita, nazionalità, patente e altro
+
+= Date of Birth
+Data di nascita
+
+= Jan 01, 1990
+01 gen 1990
+
+= Place of Birth
+Luogo di nascita
+
+= Driver's License
+Patente di guida
+
+= Category B
+Categoria B
+
+= Male
+Maschio
+
+= Civil Status
+Stato civile
+
+= Single
+Celibe/nubile
+
+= Custom Field
+Campo libero
+
+= Military Service, etc.
+Categorie protette, ecc.
+
+= Professional Summary
+Profilo professionale
+
+= A results-driven professional with 5+ years of experience in...
+Professionista orientato ai risultati con oltre 5 anni di esperienza in...
+
+= Work Experience
+Esperienze lavorative
+
+= + Add Experience
++ Aggiungi esperienza
+
+= + Add Education
++ Aggiungi formazione
+
+= + Add Skill
++ Aggiungi competenza
+
+= + Add Language
++ Aggiungi lingua
+
+= + Add Project
++ Aggiungi progetto
+
+= Certifications
+Certificazioni
+
+= + Add Certification
++ Aggiungi certificazione
+
+= Internships
+Stage e tirocini
+
+= + Add Internship
++ Aggiungi stage
+
+= Extracurricular Activities
+Attività extracurricolari
+
+= + Add Activity
++ Aggiungi attività
+
+= Hobbies
+Hobby
+
+= Traveling, Reading, Coding...
+Viaggi, lettura, programmazione...
+
+= Courses
+Corsi
+
+= + Add Course
++ Aggiungi corso
+
+= References
+Referenze
+
+= + Add Reference
++ Aggiungi referenza
+
+= Qualities
+Qualità
+
+= + Add Quality
++ Aggiungi qualità
+
+= Achievements
+Risultati
+
+= + Add Achievement
++ Aggiungi risultato
+
+= Signature
+Firma
+
+= Signature Text
+Testo della firma
+
+= Footer
+Piè di pagina
+
+= Footer Text
+Testo del piè di pagina
+
+= Page 1 of 1
+Pagina 1 di 1
+
+= Custom Section
+Sezione personalizzata
+
+= Section Title
+Titolo della sezione
+
+= Content
+Contenuto
+
+= Enter details...
+Inserisci i dettagli...
+
+= + Add Section
++ Aggiungi sezione
+
+= Add more sections
+Aggiungi altre sezioni
+
+= Activities
+Attività
+
+= Custom
+Personalizzata
+
+= Live preview
+Anteprima dal vivo
+
+= Zoom out
+Riduci
+
+= Zoom in
+Ingrandisci
+
+= Fit to width
+Adatta alla larghezza
+
+= Fit
+Adatta
+
+= Free Resume Builder: 80 ATS CV Templates for 2026 | ResumeElite
+Crea CV gratis online: 80 modelli di curriculum 2026 | ResumeElite
+
+= Build a resume that gets interviews, free. 80 modern and ATS-friendly CV templates, including Bento, Notion-style and job-specific designs. Live preview, instant PDF, no signup, no watermark.
+Crea gratis un curriculum che porta colloqui. 80 modelli di CV moderni e compatibili con gli ATS, anche per professione. Anteprima dal vivo, PDF immediato, senza registrazione né filigrana.
+
+= Free Resume Builder — 80 Modern & ATS-Friendly Templates
+Crea CV gratis — 80 modelli moderni e compatibili con gli ATS
+
+= 80 resume templates for 2026, live preview and instant PDF export. Free, no signup, no watermark.
+80 modelli di CV per il 2026, anteprima dal vivo e PDF immediato. Gratis, senza registrazione, senza filigrana.
+
+= The ResumeElite resume builder editor with a live resume preview
+L'editor di CV ResumeElite con l'anteprima dal vivo del curriculum
+
+= 80 resume templates, live preview and instant PDF export. Free, no signup, no watermark.
+80 modelli di CV, anteprima dal vivo e PDF immediato. Gratis, senza registrazione, senza filigrana.
+
+= ResumeElite
+ResumeElite
+
+= Free online resume builder with ATS-friendly CV templates and instant PDF export.
+Strumento online gratuito per creare il CV, con modelli compatibili con gli ATS ed esportazione immediata in PDF.
+
+= ResumeElite Resume Builder
+ResumeElite, creatore di CV
+
+= Create ATS-friendly resumes with 80 templates, live preview, section reordering and PDF export.
+Crea curriculum compatibili con gli ATS con 80 modelli, anteprima dal vivo, sezioni riordinabili ed esportazione in PDF.
+
+= 80 resume templates, including 15 job-specific designs
+80 modelli di CV, di cui 15 pensati per professione
+
+= Live preview while you type
+Anteprima dal vivo mentre scrivi
+
+= ATS-friendly plain-text layouts
+Layout di solo testo compatibili con gli ATS
+
+= Custom accent colours and photo support
+Colori personalizzati e supporto per la foto
+
+= Drag-and-drop section reordering
+Riordino delle sezioni con il trascinamento
+
+= Instant PDF download with clickable links
+Download immediato in PDF con link cliccabili
+
+= Local auto-save, no account required
+Salvataggio automatico locale, senza account
+
+= Is ResumeElite really free?
+ResumeElite è davvero gratis?
+
+= Yes. Every one of the 80 templates, all editor features and PDF export are free. There is no signup, no trial, no watermark and no paywall before download.
+Sì. Tutti gli 80 modelli, tutte le funzioni dell'editor e l'esportazione in PDF sono gratuiti. Niente registrazione, niente prova a tempo, niente filigrana e nessun pagamento prima del download.
+
+= Are the resume templates ATS-friendly?
+I modelli di CV sono compatibili con gli ATS?
+
+= Templates in the ATS category, including Simple, Docs Style, ATS Friendly, Harvard Style, Chronological, Accountant and Legal, use a single readable text flow, standard section headings and no text inside images, so applicant tracking systems can parse them. Designed templates with sidebars still export real selectable text, but the plain layouts parse most reliably.
+I modelli della categoria ATS, tra cui Semplice, Stile documento, ATS Friendly, Stile Harvard, Cronologico, Contabile e Legale, hanno un unico flusso di testo leggibile, titoli standard e nessun testo dentro le immagini, quindi i software di selezione li leggono senza problemi. Anche i modelli con barra laterale esportano testo reale e selezionabile, ma quelli semplici vengono letti in modo più affidabile.
+
+= Is there a template for my job?
+C'è un modello per il mio lavoro?
+
+= Do I need to create an account?
+Devo creare un account?
+
+= No account is needed. Your resume is stored locally in your own browser using localStorage, so nothing is uploaded to a server and you can come back later to keep editing on the same device.
+Non serve alcun account. Il CV viene salvato nel tuo browser tramite localStorage: nulla viene caricato su un server e puoi tornare più tardi a modificarlo sullo stesso dispositivo.
+
+= Can I switch templates without losing my content?
+Posso cambiare modello senza perdere i contenuti?
+
+= Yes. Your content is stored separately from the design, so you can switch between all 80 templates at any point and every section, date and bullet carries across instantly.
+Sì. I contenuti sono separati dalla grafica: puoi passare da uno all'altro degli 80 modelli in qualsiasi momento e ogni sezione, data e punto elenco ti segue all'istante.
+
+= How long should my resume be?
+Quanto deve essere lungo un CV?
+
+= One page for early-career and most industry roles, two pages once you have several relevant roles to show, and longer only for academic CVs and federal applications. The editor shows page breaks live, and the Compact and Consulting templates are built to fit dense histories on a single page.
+Una pagina a inizio carriera e per la maggior parte dei ruoli, due pagine quando hai diverse esperienze pertinenti, di più solo per i CV accademici e le candidature federali negli USA. L'editor mostra le interruzioni di pagina in tempo reale, e i modelli Compatto e Consulenza sono fatti per far stare percorsi densi in una sola pagina.
+
+= Does the PDF keep my links clickable?
+I link restano cliccabili nel PDF?
+
+= Yes. Email addresses, phone numbers, LinkedIn profiles, portfolio websites and project URLs stay as live clickable links in the exported PDF.
+Sì. Indirizzi email, numeri di telefono, profili LinkedIn, siti personali e link ai progetti restano cliccabili nel PDF esportato.
+
+= Can I add a photo to my resume?
+Posso inserire la foto nel CV?
+
+= Yes, and many templates have a dedicated photo slot. Photos are common in Europe and much of Asia but are usually left off resumes in the US, UK and Canada, so check the convention for the country you are applying to.
+Sì, molti modelli hanno uno spazio dedicato alla foto. La foto è comune in Europa e in gran parte dell'Asia, mentre di solito si omette negli Stati Uniti, nel Regno Unito e in Canada: verifica l'uso del Paese in cui ti candidi.
+
+= ResumeElite resume blog
+Il blog di ResumeElite sul CV
+
+= Skip to main content
+Vai al contenuto principale
+
+= ResumeElite home
+Home di ResumeElite
+
+= RE
+RE
+
+= Main navigation
+Navigazione principale
+
+= Language
+Lingua
+
+= Templates
+Modelli
+
+= Collections
+Raccolte
+
+= Blog
+Blog
+
+= Guide
+Guida
+
+= FAQ
+FAQ
+
+= Open Builder
+Crea CV
+
+= Toggle navigation menu
+Apri o chiudi il menu
+
+= New
+Nuovo
+
+= 30 templates for 2026: Bento, Glass, Notion & job-specific
+30 modelli per il 2026: Bento, Glass, Notion e per professione
+
+= The free resume builder that makes you look <1>hired.</1>
+Crea gratis il CV che ti fa sembrare <1>già assunto.</1>
+
+= Pick one of <1>80 designer-made templates</1>, type into a live preview and download a polished PDF in minutes. No account, no watermark, and no surprise paywall at the download button.
+Scegli tra <1>80 modelli professionali</1>, scrivi con l'anteprima dal vivo e scarica un PDF curato in pochi minuti. Nessun account, nessuna filigrana e nessun pagamento a sorpresa quando premi «Scarica».
+
+= Create my resume — free
+Crea il mio CV — gratis
+
+= Browse 80 templates
+Guarda gli 80 modelli
+
+= No signup
+Senza registrazione
+
+= No watermark
+Senza filigrana
+
+= ATS-friendly
+Compatibile con gli ATS
+
+= Stays in your browser
+Resta nel tuo browser
+
+= Template preview carousel
+Carosello di anteprime dei modelli
+
+= Bento
+Bento
+
+= Glass
+Glass
+
+= Nurse
+Infermiere
+
+= Notion Style
+Stile Notion
+
+= Sales
+Vendite
+
+= Midnight
+Midnight
+
+= Gazette
+Gazzetta
+
+= Profile
+Profilo
+
+= PDF ready
+PDF pronto
+
+= clickable links
+link cliccabili
+
+= 1-click restyle
+Nuovo stile in 1 clic
+
+= content stays put
+i contenuti restano
+
+= Same content, new look:
+Stessi contenuti, nuovo look:
+
+= Docs Style
+Stile documento
+
+= Simple
+Semplice
+
+= Pastel
+Pastello
+
+= Retro
+Retrò
+
+= Gradient
+Sfumato
+
+= Bauhaus
+Bauhaus
+
+= Zen
+Zen
+
+= Blueprint
+Blueprint
+
+= Teacher
+Insegnante
+
+= Data Analyst
+Data Analyst
+
+= Product Manager
+Product Manager
+
+= Legal
+Legale
+
+= ResumeElite at a glance
+ResumeElite in breve
+
+= Cost to download
+Costo del download
+
+= Accounts needed
+Account necessari
+
+= Job-specific designs
+Modelli per professione
+
+= Made for your job
+Fatto per il tuo lavoro
+
+= What job are you going for?
+Per quale lavoro ti candidi?
+
+= Each of these templates names and orders its sections the way that field reads them, and comes with a short writing guide.
+Ognuno di questi modelli nomina e ordina le sezioni come le legge quel settore, e ha una breve guida alla scrittura.
+
+= Marketing
+Marketing
+
+= Software Engineer
+Sviluppatore software
+
+= Accountant
+Contabile
+
+= Customer Service
+Servizio clienti
+
+= Project Manager
+Project Manager
+
+= UX Designer
+UX Designer
+
+= Engineer
+Ingegnere
+
+= Lawyer
+Avvocato
+
+= Hospitality
+Hotel e ristorazione
+
+= Admin Assistant
+Assistente amministrativo
+
+= First job
+Primo lavoro
+
+= Just added
+Appena aggiunti
+
+= The 2026 collection
+La collezione 2026
+
+= Fifteen new looks built on this year's design trends: bento grids, glass, dark mode, editorial type and the familiar shared-doc resume.
+Quindici nuovi stili ispirati alle tendenze di quest'anno: griglie bento, vetro, dark mode, tipografia editoriale e il classico CV in stile documento.
+
+= Scroll templates left
+Scorri i modelli a sinistra
+
+= Scroll templates right
+Scorri i modelli a destra
+
+= New templates, scroll sideways
+Nuovi modelli, scorri lateralmente
+
+= Every section in its own tile
+Ogni sezione nel suo riquadro
+
+= Frosted cards on night blue
+Schede satinate su blu notte
+
+= Tidy workspace-page look
+Ordinato come una pagina di lavoro
+
+= The shared-doc classic, ATS-safe
+Il classico documento, sicuro per gli ATS
+
+= Nothing extra, nothing to break
+Niente di troppo, niente che si rompe
+
+= Full dark-mode resume
+CV tutto in dark mode
+
+= Soft, friendly, still serious
+Morbido, amichevole, ma serio
+
+= Colour-wash sidebar
+Barra laterale sfumata
+
+= Cover banner and cards
+Copertina e schede
+
+= Your career as front-page news
+La tua carriera in prima pagina
+
+= Primary shapes, heavy rules
+Forme primarie, linee spesse
+
+= One red sun, lots of air
+Un sole rosso, tanta aria
+
+= Seventies stripes, cream paper
+Strisce anni Settanta, carta crema
+
+= Drafting grid for engineers
+Griglia tecnica per ingegneri
+
+= Two Column
+Due colonne
+
+= The classic, done properly
+Il classico, fatto bene
+
+= How it works
+Come funziona
+
+= Blank page to PDF in three steps
+Dalla pagina bianca al PDF in tre passi
+
+= Pick a template
+Scegli un modello
+
+= Start from your job, your style or an ATS-safe layout. You can change your mind at any point.
+Parti dal tuo lavoro, dal tuo stile o da un layout sicuro per gli ATS. Puoi cambiare idea in qualsiasi momento.
+
+= Fill it in, watch it update
+Compila e guarda il risultato
+
+= Type into simple forms and see the real A4 page change as you go, page breaks included.
+Scrivi in campi semplici e vedi la vera pagina A4 cambiare con te, interruzioni di pagina comprese.
+
+= Download the PDF
+Scarica il PDF
+
+= A clean PDF with selectable text and clickable links. Free, every time, no watermark.
+Un PDF pulito con testo selezionabile e link cliccabili. Gratis, sempre, senza filigrana.
+
+= Start step one now
+Inizia subito dal primo passo
+
+= All templates
+Tutti i modelli
+
+= 80 resume templates that already look finished
+80 modelli di CV che sembrano già finiti
+
+= Every preview is the real template rendering live, not a picture. Filter by job or style, open one, and switch whenever you like without losing a word.
+Ogni anteprima è il modello vero, non un disegno. Filtra per lavoro o stile, aprine uno e cambialo quando vuoi senza perdere una parola.
+
+= Filter templates by category
+Filtra i modelli per categoria
+
+= Trending 2026
+Tendenze 2026
+
+= By job
+Per lavoro
+
+= Professional
+Professionale
+
+= ATS / Plain
+ATS / semplice
+
+= Creative
+Creativo
+
+= Tech
+Tech
+
+= Academic
+Accademico
+
+= Search: nurse, simple, dark…
+Cerca: infermiere, semplice, scuro…
+
+= Search resume templates
+Cerca modelli di CV
+
+= <1>80</1> templates
+<1>80</1> modelli
+
+= Editor's pick
+Scelto da noi
+
+= Two-column layout with a timeline spine and photo header — the all-round favourite for corporate applications.
+Due colonne con linea del tempo e intestazione con foto: il preferito tuttofare per le candidature in azienda.
+
+= Use this template
+Usa questo modello
+
+= Bento-grid resume: every section in its own rounded tile, with a dark name card. The look of 2026 product sites.
+CV a griglia bento: ogni sezione nel suo riquadro arrotondato, con una scheda scura per il nome. Lo stile dei siti di prodotto del 2026.
+
+= Glassmorphism on a night-blue page: frosted cards, a soft colour glow and bright accents.
+Effetto vetro su una pagina blu notte: schede satinate, un alone di colore e accenti vivaci.
+
+= Reads like a tidy workspace page: callout summary, property-style contacts and colourful tag chips.
+Si legge come una pagina di lavoro ordinata: riepilogo in evidenza, contatti come proprietà ed etichette colorate.
+
+= The clean shared-document resume everyone recognises: serif name, coral labels, one plain column.
+Il CV pulito in stile documento che tutti riconoscono: nome con grazie, titoli corallo, una sola colonna.
+
+= A genuinely simple resume: centred name, hairline rules, one column. Nothing to distract, nothing to break.
+Un CV davvero semplice: nome centrato, linee sottili, una colonna. Niente che distrae, niente che si rompe.
+
+= Soft peach-to-lilac header, pill headings and a lilac side card. Friendly without looking young.
+Intestazione dal pesca al lilla, titoli a pillola e scheda laterale lilla. Amichevole senza sembrare infantile.
+
+= Full dark-mode resume with a glowing accent and a deep side rail. Stands out in any inbox.
+CV interamente scuro con un accento luminoso e una barra laterale profonda. Si fa notare in ogni casella di posta.
+
+= Seventies stripes, cream paper and Fraunces italics. Warm, characterful and still easy to read.
+Strisce anni Settanta, carta crema e corsivi Fraunces. Caldo, con carattere e comunque facile da leggere.
+
+= A colour-wash sidebar that carries your name and photo, with a clean white main column.
+Una barra laterale sfumata con nome e foto, e una colonna principale bianca e pulita.
+
+= The classic two-column resume done properly: centred nameplate, ruled columns, square markers.
+Il classico CV a due colonne fatto bene: nome centrato, colonne separate da linee, marcatori quadrati.
+
+= Primary-colour shapes, heavy black rules and stacked uppercase type. Design-school confident.
+Forme in colori primari, linee nere spesse e maiuscole impilate. La sicurezza di una scuola di design.
+
+= Japanese-minimal: one red sun, wide margins and quiet serif type. Calm and very senior.
+Minimalismo giapponese: un sole rosso, margini ampi e un carattere con grazie discreto. Calmo e molto autorevole.
+
+= Broadsheet masthead, ruled columns and a drop cap. Your career as front-page news.
+Testata da quotidiano, colonne con filetti e capolettera. La tua carriera in prima pagina.
+
+= Drafting-grid header, mono labels and numbered sections for engineers and technical roles.
+Intestazione a griglia tecnica, etichette monospazio e sezioni numerate per ingegneri e ruoli tecnici.
+
+= Social-profile layout: cover banner, overlapping photo and card sections everyone already knows how to read.
+Layout da profilo social: copertina, foto sovrapposta e sezioni a schede che tutti sanno già leggere.
+
+= Healthcare
+Sanità
+
+= Nursing resume with a clinical teal rail: licences and clinical skills up front, experience named the way hospitals expect.
+CV da infermiere con barra verde acqua: abilitazioni e competenze cliniche in alto, esperienza descritta come se l'aspettano gli ospedali.
+
+= Education
+Formazione
+
+= Chalkboard header and highlighter headings, with sections for teaching experience, licensure and classroom skills.
+Intestazione a lavagna e titoli evidenziati, con sezioni per esperienza di insegnamento, abilitazioni e competenze didattiche.
+
+= Numbers first: a Key Wins block of KPI cards sits above experience, under a dark growth-arrow header.
+Prima i numeri: un blocco di risultati chiave sopra l'esperienza, sotto un'intestazione scura con freccia di crescita.
+
+= Brand-voice headings, campaign cards with a hard accent shadow, and a tinted skills rail.
+Titoli con la voce del brand, schede delle campagne con ombra netta e barra delle competenze colorata.
+
+= Data
+Dati
+
+= Dark data rail with skill bars, chart-mark headings and analytics projects ahead of experience.
+Barra scura con livelli di competenza, titoli con icona grafico e progetti di analisi prima dell'esperienza.
+
+= Product
+Prodotto
+
+= Product Impact metric cards, a timeline of roles and a role pill under your name.
+Schede con l'impatto sul prodotto, linea del tempo dei ruoli ed etichetta del ruolo sotto il nome.
+
+= Finance
+Finanza
+
+= Ledger-style section rows, tabular dates and a double rule. Conservative, exact and ATS-safe.
+Righe da libro mastro, date allineate e doppia linea. Sobrio, preciso e sicuro per gli ATS.
+
+= Support
+Assistenza
+
+= Chat-bubble headings and a warm rail for service skills, soft skills and languages.
+Titoli a fumetto e una barra calda per competenze di servizio, competenze trasversali e lingue.
+
+= PMP
+PMP
+
+= A phase bar under the header, Gantt-style date tags and room for PMP and PRINCE2 certifications.
+Una barra delle fasi sotto l'intestazione, date in stile Gantt e spazio per le certificazioni PMP e PRINCE2.
+
+= Design
+Design
+
+= A design-tool frame around your name and case-study cards ahead of experience.
+Una cornice da software di design attorno al nome e schede dei casi studio prima dell'esperienza.
+
+= Engineering
+Ingegneria
+
+= Safety-yellow title label, hazard-stripe headings and a dark rail for technical skills.
+Etichetta giallo sicurezza, titoli a strisce e una barra scura per le competenze tecniche.
+
+= Law
+Diritto
+
+= Garamond, a centred caption and employer-first entries: the conventions law firms read for.
+Garamond, intestazione centrata e datore di lavoro in primo piano: le convenzioni che gli studi legali si aspettano.
+
+= Hotels
+Hotel
+
+= Hotel-menu elegance: italic serif name, a sand side rail and guest-service skills.
+L'eleganza di un menù d'albergo: nome in corsivo, barra laterale color sabbia e competenze di accoglienza.
+
+= Entry Level
+Primo impiego
+
+= For a first job: education, internships and projects lead, with numbered section badges.
+Per il primo lavoro: formazione, stage e progetti in testa, con sezioni numerate.
+
+= Office
+Ufficio
+
+= Folder-tab header and a checkbox skills grid for executive and administrative assistants.
+Intestazione a cartellina e competenze a caselle per assistenti di direzione e amministrativi.
+
+= Aurora
+Aurora
+
+= Gradient mesh masthead with a glass side rail. Built for design, marketing and product roles.
+Testata con sfumature e barra laterale effetto vetro. Pensato per design, marketing e prodotto.
+
+= Spectrum
+Spectrum
+
+= Colour-spine layout with gradient section rules and a soft card rail for skills.
+Dorso colorato, linee sfumate tra le sezioni e una scheda morbida per le competenze.
+
+= Impact
+Impact
+
+= Recruiter-first layout: oversized role titles, heavy accent bars and a highlighted summary block.
+Pensato per il recruiter: ruoli in grande, barre d'accento spesse e un profilo in evidenza.
+
+= Metro
+Metro
+
+= Diagonal two-tone header with ribbon section titles — confident and easy to scan.
+Intestazione diagonale bicolore con titoli a nastro: deciso e facile da scorrere.
+
+= Terminal
+Terminal
+
+= Dark IDE aesthetic in monospace with a code-comment section style. Made for developers.
+Estetica da IDE scuro in monospazio con sezioni in stile commento di codice. Fatto per sviluppatori.
+
+= Brutalist
+Brutalista
+
+= Neo-brutalist blocks, thick rules and hard offset shadows for portfolios that need to stand out.
+Blocchi neo-brutalisti, linee spesse e ombre nette per portfolio che devono farsi notare.
+
+= Swiss
+Svizzero
+
+= International Typographic Style: numbered sections, hairline rules and a huge uppercase name.
+Stile tipografico internazionale: sezioni numerate, linee sottili e un enorme nome in maiuscolo.
+
+= Vogue
+Vogue
+
+= Editorial fashion masthead with a two-column body and drop-cap profile.
+Testata da rivista di moda con corpo a due colonne e profilo con capolettera.
+
+= Luxe
+Luxe
+
+= Ivory and gold minimal serif with wide letter-spacing for senior and luxury-sector roles.
+Minimal con grazie in avorio e oro, spaziatura ampia, per ruoli senior e settore del lusso.
+
+= Atelier
+Atelier
+
+= Vertical name spine with an asymmetric editorial content column and small-caps section labels.
+Nome in verticale, colonna editoriale asimmetrica ed etichette di sezione in maiuscoletto.
+
+= Elite Flagship
+Elite Flagship
+
+= Top 1%
+Top 1%
+
+= Ultra-premium asymmetric layout with a dark gold-accented header band and sidebar.
+Layout asimmetrico di alta gamma con intestazione scura dai dettagli oro e barra laterale.
+
+= Modern Executive
+Executive moderno
+
+= C-Suite
+Dirigenti
+
+= Premium C-suite columns with a divided contact grid and a quiet, authoritative tone.
+Colonne curate per la direzione, con griglia dei contatti e un tono calmo e autorevole.
+
+= Infographic
+Infografica
+
+= Visual
+Visivo
+
+= Dual-column premium grid with a tinted sidebar for visual, data-led profiles.
+Griglia a due colonne con barra laterale colorata per profili visivi e basati sui dati.
+
+= Classic
+Classico
+
+= Free
+Gratis
+
+= Clean single-column structure with a photo header. Safe, readable and ATS-friendly.
+Struttura pulita a una colonna con foto in alto. Sicuro, leggibile e compatibile con gli ATS.
+
+= Modern
+Moderno
+
+= Popular
+Popolare
+
+= Sidebar layout with strong hierarchy — the most-used modern CV structure.
+Barra laterale e gerarchia chiara: la struttura di CV moderno più usata.
+
+= Colour-blocked header with playful section markers for creative and agency roles.
+Intestazione a blocchi di colore con segni di sezione giocosi per ruoli creativi e agenzie.
+
+= Minimal
+Minimal
+
+= Type-only layout with generous whitespace and no decoration. Parses perfectly.
+Solo testo, tanto spazio bianco e nessuna decorazione. Letto perfettamente dai software.
+
+= Executive
+Executive
+
+= Serif nameplate with a two-column body for senior management applications.
+Nome con grazie e corpo a due colonne per candidature a ruoli dirigenziali.
+
+= Two-column technical layout that puts your stack and projects up front.
+Layout tecnico a due colonne che mette subito in vista tecnologie e progetti.
+
+= Skills-forward engineering layout with a tinted sidebar for tooling and certifications.
+Competenze in primo piano, con barra laterale colorata per strumenti e certificazioni.
+
+= QA Engineer
+QA Engineer
+
+= Quality-assurance layout with room for test tooling, frameworks and coverage detail.
+Layout per la qualità del software, con spazio per strumenti di test, framework e copertura.
+
+= Elegant
+Elegante
+
+= Thin serif headings with hairline rules — understated and refined.
+Titoli sottili con grazie e linee leggere: sobrio e raffinato.
+
+= Bold
+Audace
+
+= High-contrast filled header with solid icons for confident, senior profiles.
+Intestazione piena ad alto contrasto con icone solide per profili senior e decisi.
+
+= Startup
+Startup
+
+= Fast-scan layout for founders and early-stage teams, projects before history.
+Lettura rapida per founder e team agli inizi, con i progetti prima dello storico.
+
+= Corporate
+Aziendale
+
+= Conservative structure with a ruled header for banking, legal and insurance.
+Struttura sobria con intestazione a filetto per banche, studi legali e assicurazioni.
+
+= Modern Dark
+Moderno scuro
+
+= Premium
+Premium
+
+= Dark-panel header with solid icons and a bright accent for standout digital roles.
+Intestazione scura con icone solide e un accento vivace per ruoli digitali.
+
+= Classic Blue
+Classico blu
+
+= Traditional structure with a blue accent band — familiar and dependable.
+Struttura tradizionale con fascia blu: familiare e affidabile.
+
+= Minimal Formal
+Minimal formale
+
+= Formal minimal layout with an optional photo and a tightly ruled section grid.
+Layout formale e minimale con foto facoltativa e sezioni ben delimitate.
+
+= Traditional Serif
+Tradizionale con grazie
+
+= Book-typography serif CV for academia, law and public institutions.
+CV con tipografia da libro per università, diritto ed enti pubblici.
+
+= Europass
+Europass
+
+= Europass-style structured CV with labelled personal-detail rows for EU applications.
+CV strutturato in stile Europass con dati personali etichettati, per candidature nell'UE.
+
+= Modern Right
+Moderno destro
+
+= Right-hand dark sidebar with icon contact rows and a wide main column.
+Barra scura a destra con icone di contatto e un'ampia colonna principale.
+
+= Nordic
+Nordico
+
+= Scandinavian layout: hairline boxed section blocks in two columns on warm paper.
+Layout scandinavo: sezioni in riquadri sottili su due colonne, su carta calda.
+
+= Timeline
+Timeline
+
+= Connected timeline spine that makes career progression obvious at a glance.
+Una linea del tempo continua che rende evidente la crescita professionale a colpo d'occhio.
+
+= Mono
+Mono
+
+= Typewriter monospace on warm paper with a dashed rule — distinctive but still plain-text safe.
+Carattere da macchina da scrivere su carta calda con linea tratteggiata: distintivo, ma sicuro come testo.
+
+= Compact
+Compatto
+
+= High-density single page for long careers that must still fit one sheet.
+Una pagina ad alta densità per lunghe carriere che devono stare in un foglio.
+
+= Portfolio
+Portfolio
+
+= Deep navy sidebar with a rounded avatar for portfolio-led creative applications.
+Barra laterale blu scuro con foto tonda per candidature creative basate sul portfolio.
+
+= Graduate
+Neolaureato
+
+= Education-first academic layout with a double-rule header for new graduates.
+Layout accademico con la formazione in testa e doppia linea, per neolaureati.
+
+= Student
+Studente
+
+= Rounded-card layout with colour-coded sections that foregrounds coursework and projects.
+Schede arrotondate con sezioni a colori che valorizzano esami e progetti.
+
+= Freelancer
+Freelance
+
+= Warm light studio sheet with a right service rail for independent contractors.
+Foglio caldo e luminoso con barra dei servizi a destra per professionisti indipendenti.
+
+= Clean Sidebar
+Barra laterale pulita
+
+= Quiet grey right sidebar with a large name block and roomy main column.
+Barra grigia discreta a destra, nome in grande e una colonna principale spaziosa.
+
+= Editorial
+Editoriale
+
+= Magazine layout with a rotated section label and a wide serif nameplate.
+Layout da rivista con etichetta ruotata e un ampio nome con grazie.
+
+= ATS Friendly
+ATS Friendly
+
+= ATS
+ATS
+
+= Strict monochrome, single column, no graphics. Built to pass applicant tracking systems.
+Bianco e nero, una colonna, nessuna grafica. Fatto per superare i software di selezione.
+
+= LaTeX Style
+Stile LaTeX
+
+= Crisp Times-set academic layout that reads like a LaTeX CV class.
+Layout accademico in Times che sembra un CV composto in LaTeX.
+
+= Harvard Style
+Stile Harvard
+
+= Centred Garamond header with a double rule — the Ivy League finance standard.
+Intestazione centrata in Garamond con doppia linea: lo standard della finanza nelle università d'élite.
+
+= Federal Style
+Stile federale
+
+= Government
+Pubblico
+
+= Boxed government layout with an explicit personal-details block for federal applications.
+Layout governativo a riquadri con dati personali espliciti per candidature federali negli USA.
+
+= Functional
+Funzionale
+
+= Skills-First
+Competenze in primo piano
+
+= Skills-first functional CV for career changers and gaps in employment history.
+CV funzionale basato sulle competenze, per chi cambia carriera o ha periodi di inattività.
+
+= Chronological
+Cronologico
+
+= Trending
+Di tendenza
+
+= Reverse-chronological layout with a dotted connector on every entry.
+Ordine cronologico inverso con un connettore punteggiato su ogni voce.
+
+= Consulting
+Consulenza
+
+= McKinsey
+McKinsey
+
+= High-density consulting format with a burgundy rule and right-aligned contact stack.
+Formato da consulenza ad alta densità con linea bordeaux e contatti allineati a destra.
+
+= Academic CV
+CV accademico
+
+= Scholar
+Studioso
+
+= Spacious research CV with hanging-indent entries for publications and grants.
+CV da ricerca, spazioso, con rientri sporgenti per pubblicazioni e finanziamenti.
+
+= No templates match that search. Try “nurse”, “simple” or “dark”.
+Nessun modello corrisponde. Prova “infermiere”, “semplice” o “scuro”.
+
+= No catch
+Nessun trucco
+
+= Finish the resume. Keep the PDF. Pay nothing.
+Finisci il CV. Tieni il PDF. Non paghi nulla.
+
+= Plenty of resume builders let you write for twenty minutes and then ask for a subscription at the download button. ResumeElite does not: every template and every download is free.
+Molti siti ti lasciano scrivere per venti minuti e poi chiedono un abbonamento quando premi «Scarica». ResumeElite no: ogni modello e ogni download è gratuito.
+
+= Build mine free
+Crea il mio gratis
+
+= Feature
+Funzione
+
+= Many builders
+Molti altri siti
+
+= PDF download
+Download in PDF
+
+= Free, unlimited
+Gratis, illimitato
+
+= Paid plan
+A pagamento
+
+= Account
+Account
+
+= Not needed
+Non serve
+
+= Required
+Obbligatorio
+
+= Watermark
+Filigrana
+
+= Never
+Mai
+
+= On free tier
+Nel piano gratuito
+
+= All 80 unlocked
+Tutti e 80 sbloccati
+
+= Best ones locked
+I migliori bloccati
+
+= Your data
+I tuoi dati
+
+= On their servers
+Sui loro server
+
+= Cancel a subscription
+Disdire l'abbonamento
+
+= Nothing to cancel
+Niente da disdire
+
+= Read the small print
+Leggi le clausole
+
+= Why it feels better
+Perché è meglio
+
+= Everything you need. Nothing you have to fight.
+Tutto quello che ti serve. Niente contro cui lottare.
+
+= Live preview, real page breaks
+Anteprima dal vivo, vere interruzioni di pagina
+
+= The A4 page updates as you type, so you see exactly what a recruiter will see, including where page two begins.
+La pagina A4 si aggiorna mentre scrivi, così vedi esattamente ciò che vedrà il recruiter, anche dove inizia la seconda pagina.
+
+= Led a 6-person team that cut onboarding time <1>34%</1><2></2>
+Ho guidato un team di 6 persone che ha ridotto l'onboarding del <1>34%</1><2></2>
+
+= Switch design, keep every word
+Cambia grafica, tieni ogni parola
+
+= Content and design are separate. Try ten templates in a minute.
+Contenuti e grafica sono separati. Prova dieci modelli in un minuto.
+
+= ATS-friendly options
+Opzioni compatibili con gli ATS
+
+= Single-column layouts with standard headings for portal uploads.
+Layout a una colonna con titoli standard per i portali di candidatura.
+
+= Clickable PDF
+PDF cliccabile
+
+= Email, phone, LinkedIn and portfolio links stay live.
+Email, telefono, LinkedIn e portfolio restano link attivi.
+
+= Drag-and-drop sections
+Sezioni trascinabili
+
+= Reorder, hide or add internships, projects, courses and more.
+Riordina, nascondi o aggiungi stage, progetti, corsi e altro.
+
+= Private by design
+Privato per scelta
+
+= Your resume is saved in your own browser. Nothing is uploaded, and there is no account to hack or delete.
+Il CV viene salvato nel tuo browser. Nulla viene caricato e non c'è un account da violare o da eliminare.
+
+= Browse by the kind of application
+Sfoglia per tipo di candidatura
+
+= Each collection explains what that format is for, what breaks it, and which layouts fit.
+Ogni raccolta spiega a cosa serve quel formato, cosa lo rovina e quali layout vanno bene.
+
+= ATS resume templates
+Modelli di CV per ATS
+
+= Single column, standard headings, nothing a parser can misread.
+Una colonna, titoli standard, nulla che un software possa fraintendere.
+
+= Professional templates
+Modelli professionali
+
+= Corporate, finance, legal and management. Restrained and considered.
+Azienda, finanza, diritto e management. Sobri e ponderati.
+
+= Modern CV templates
+Modelli di CV moderni
+
+= The 2026 set: soft gradients, editorial grids, big tight type.
+La collezione 2026: sfumature morbide, griglie editoriali, caratteri grandi.
+
+= Creative templates
+Modelli creativi
+
+= For designers, writers and freelancers, where taste is assessed.
+Per designer, autori e freelance, dove si valuta anche il gusto.
+
+= Developer templates
+Modelli per sviluppatori
+
+= Stack and projects up front, including a dark terminal layout.
+Tecnologie e progetti in primo piano, incluso un layout scuro da terminale.
+
+= Academic CV templates
+Modelli di CV accademico
+
+= Publication lists, Europass structure, education-first layouts.
+Elenchi di pubblicazioni, struttura Europass, layout con la formazione in testa.
+
+= Resume guide
+Guida al CV
+
+= How to write a resume that passes ATS and still reads well
+Come scrivere un CV che supera gli ATS e si legge bene
+
+= Most applications are read twice: once by parsing software, once by a person with about seven seconds to spare. These are the choices that matter for both.
+La maggior parte delle candidature viene letta due volte: da un software e poi da una persona con circa sette secondi a disposizione. Queste sono le scelte che contano per entrambi.
+
+= 1. Pick the layout your reader expects
+1. Scegli il layout che il lettore si aspetta
+
+= An applicant tracking system reads your resume as a stream of text. Single-column layouts with standard headings parse most reliably, which is why <1>Simple</1>, <2>Docs Style</2> and <3>ATS Friendly</3> keep decoration to a minimum. Designed layouts still export real text, so use them when a person screens first.
+Un software di selezione legge il CV come un flusso di testo. I layout a una colonna con titoli standard vengono letti meglio: per questo <1>Semplice</1>, <2>Stile documento</2> e <3>ATS Friendly</3> riducono al minimo la decorazione. Anche i modelli più grafici esportano testo reale: usali quando il primo a leggere è una persona.
+
+= 2. Lead every bullet with the result
+2. Inizia ogni punto dal risultato
+
+= Replace duties with outcomes. “Responsible for onboarding” becomes “Cut onboarding drop-off 34% by rebuilding the first-run flow”. Three to five bullets per role is enough; older roles need one or two.
+Sostituisci le mansioni con i risultati. «Responsabile dell'onboarding» diventa «Ridotto del 34% l'abbandono iniziale riprogettando il primo accesso». Bastano da tre a cinque punti per ruolo; per quelli più vecchi uno o due.
+
+= 3. Mirror the job posting's vocabulary
+3. Riprendi le parole dell'annuncio
+
+= Parsers and recruiters both match on keywords. If the posting says “stakeholder management”, use that phrase rather than a synonym, and spell out acronyms once. Keep your skills section to genuine, current skills.
+Software e recruiter cercano parole chiave. Se l'annuncio dice «gestione degli stakeholder», usa quell'espressione e non un sinonimo, e scrivi le sigle per esteso una volta. Tra le competenze inserisci solo quelle reali e attuali.
+
+= 4. Respect the one-page rule until you can't
+4. Resta su una pagina finché puoi
+
+= One page for students and early-career applicants, two once you have several relevant roles. <1>Compact</1> and <2>Consulting</2> are built for dense histories that must still fit one sheet.
+Una pagina per studenti e chi è agli inizi, due quando hai più ruoli pertinenti. <1>Compatto</1> e <2>Consulenza</2> sono fatti per percorsi densi che devono stare in un foglio.
+
+= 5. Get the contact block right
+5. Cura il blocco dei contatti
+
+= Name, city and country, phone with country code, a professional email and a LinkedIn URL. A photo is expected across much of Europe and Asia and usually left off in the US, UK and Canada.
+Nome, città e Paese, telefono con prefisso, un'email professionale e il link LinkedIn. La foto è attesa in gran parte d'Europa e dell'Asia e di solito si omette negli Stati Uniti, nel Regno Unito e in Canada.
+
+= 6. Export as PDF, not a screenshot
+6. Esporta in PDF, non uno screenshot
+
+= PDF preserves your layout and keeps the text selectable so parsers can read it. Name the file clearly — <1>firstname-lastname-resume.pdf</1> — because that is what a recruiter sees in their inbox.
+Il PDF conserva il layout e mantiene il testo selezionabile, così i software lo leggono. Dai al file un nome chiaro — <1>nome-cognome-cv.pdf</1> — perché è ciò che il recruiter vede nella posta.
+
+= From the blog
+Dal blog
+
+= Read the guide, then build it
+Leggi la guida, poi crealo
+
+= Resume writing
+Scrivere il CV
+
+= How to write a resume in 2026
+Come scrivere un CV nel 2026
+
+= The whole process in order, with the decisions that change the outcome and the ones that do not.
+Tutto il processo in ordine, con le decisioni che cambiano il risultato e quelle che non contano.
+
+= ATS and screening
+ATS e selezione
+
+= How ATS software actually reads your resume
+Come i software ATS leggono davvero il tuo CV
+
+= What really breaks a parse, what is superstition, and the twenty-second test that catches nearly everything.
+Cosa rompe davvero la lettura, cosa è superstizione e il test da venti secondi che scopre quasi tutto.
+
+= Early career
+Inizio carriera
+
+= Writing a resume with no experience
+Scrivere un CV senza esperienza
+
+= You have more material than you think. It is usually described too vaguely to count.
+Hai più materiale di quanto pensi. Di solito è solo descritto in modo troppo vago.
+
+= Professional summary examples that are not filler
+Esempi di profilo professionale senza frasi fatte
+
+= Before-and-after summaries for graduates, career changers, engineers and returners.
+Profili prima e dopo per neolaureati, cambi di carriera, ingegneri e chi torna al lavoro.
+
+= 180 resume action verbs, grouped
+180 verbi d'azione per il CV, per gruppo
+
+= Grouped by what they signal, plus the sentence structure that makes them work.
+Raggruppati per ciò che comunicano, con la struttura di frase che li fa funzionare.
+
+= 17 resume mistakes, and the fix for each
+17 errori nel CV e come correggerli
+
+= Ordered by damage done, not by how often the internet mentions them.
+In ordine di danno, non di quanto spesso se ne parla in rete.
+
+= All guides
+Tutte le guide
+
+= Advertisement
+Pubblicità
+
+= Questions, answered
+Domande e risposte
+
+= There are 15 job-specific templates: <1>nurse</1>, <2>teacher</2>, <3>sales</3>, <4>marketing</4>, <5>data analyst</5>, <6>product manager</6>, <7>accountant</7>, <8>customer service</8>, <9>project manager</9>, <10>UX designer</10>, <11>engineering</11>, <12>legal</12>, <13>hospitality</13>, <14>entry level</14> and <15>administrative assistant</15>. Each one names and orders its sections the way that field expects, and has its own writing guide.
+Ci sono 15 modelli per professione: <1>infermiere</1>, <2>insegnante</2>, <3>vendite</3>, <4>marketing</4>, <5>data analyst</5>, <6>product manager</6>, <7>contabile</7>, <8>servizio clienti</8>, <9>project manager</9>, <10>UX designer</10>, <11>ingegneria</11>, <12>legale</12>, <13>hotel e ristorazione</13>, <14>primo impiego</14> e <15>assistente amministrativo</15>. Ognuno nomina e ordina le sezioni come si aspetta quel settore e ha la sua guida alla scrittura.
+
+= Your next job starts with a better first page.
+Il tuo prossimo lavoro inizia da una prima pagina migliore.
+
+= Choose a template, fill it in while the preview updates, and download a PDF you are proud to send. Free, today, in one sitting.
+Scegli un modello, compilalo mentre l'anteprima si aggiorna e scarica un PDF che invierai con orgoglio. Gratis, oggi, in una sola seduta.
+
+= No signup · No watermark · 80 templates
+Senza registrazione · Senza filigrana · 80 modelli
+
+= Create professional, ATS-friendly resumes in minutes with 80 clean, modern templates. Free, private, and no signup required.
+Crea in pochi minuti CV professionali e compatibili con gli ATS con 80 modelli puliti e moderni. Gratis, privato e senza registrazione.
+
+= Browse templates
+Sfoglia i modelli
+
+= Developer resume templates
+Modelli di CV per sviluppatori
+
+= Learn
+Impara
+
+= Resume blog
+Blog sul CV
+
+= How to write a resume
+Come scrivere un CV
+
+= How ATS software works
+Come funzionano gli ATS
+
+= Resume with no experience
+CV senza esperienza
+
+= Professional summary examples
+Esempi di profilo professionale
+
+= Resume action verbs
+Verbi d'azione per il CV
+
+= Site
+Sito
+
+= About us
+Chi siamo
+
+= Contact us
+Contatti
+
+= Privacy policy
+Informativa sulla privacy
+
+= Cookie policy
+Informativa sui cookie
+
+= Terms of service
+Termini di servizio
+
+= Disclaimer
+Esclusione di responsabilità
+
+= © 2026 ResumeElite. All rights reserved.
+© 2026 ResumeElite. Tutti i diritti riservati.
+
+= Your resume data never leaves your browser.
+I dati del tuo CV non lasciano mai il tuo browser.
+
+= Cookie settings
+Impostazioni dei cookie
+

@@ -1,0 +1,1110 @@
+= <1>Cut adjectives.</1> "Successfully delivered a comprehensive redesign" is "Delivered a redesign". No information lost.
+<1>Taglia gli aggettivi.</1> «Realizzato con successo un redesign completo» è «Realizzato un redesign». Nessuna informazione persa.
+
+= <1>Drop the address.</1> City and country is enough. Nobody posts letters.
+<1>Togli l'indirizzo.</1> Bastano città e Paese. Nessuno spedisce lettere.
+
+= <1>Drop the skills that are implied.</1> If you list a role as a data analyst, "Microsoft Excel" is not news.
+<1>Togli le competenze implicite.</1> Se hai lavorato come data analyst, «Microsoft Excel» non è una notizia.
+
+= That list usually finds five to ten lines without touching anything that matters.
+Quell'elenco di solito recupera da cinque a dieci righe senza toccare nulla di importante.
+
+= Some careers do not fit a page without help.
+Alcune carriere non stanno in una pagina senza aiuto.
+
+= <1>Compact</1> is the densest layout here — tighter leading, smaller section gaps, still readable. <2>Consulting</2> is the McKinsey-style convention, built to put a lot on one page. <3>Clean Sidebar</3> takes a different approach: it moves the short items — skills, languages, courses — into a quiet right rail so the main column stays spacious.
+<1>Compatto</1> è il layout più denso: interlinea più stretta, meno spazio tra le sezioni, ancora leggibile. <2>Consulenza</2> è lo stile McKinsey, fatto per mettere molto in una pagina. <3>Barra laterale pulita</3> segue un'altra strada: sposta le voci brevi — competenze, lingue, corsi — in una fascia discreta a destra, così la colonna principale respira.
+
+= All three are in the <1>professional collection</1>, and the editor shows the page edges live so you can see the moment you cross onto page two.
+Tutti e tre sono nella <1>raccolta professionale</1>, e l'editor mostra i bordi della pagina dal vivo: vedi subito quando passi alla seconda.
+
+= <1>US federal applications</1> work differently. USAJOBS resumes are expected to be detailed: hours per week, supervisor contact details, series and grade, explicit duties. Three to five pages is normal, and being too brief is the actual risk. The Federal Style template has the fields for this.
+<1>Le candidature federali USA</1> funzionano diversamente. I CV per USAJOBS devono essere dettagliati: ore settimanali, contatti del superiore, serie e livello, mansioni esplicite. Da tre a cinque pagine sono normali, e il vero rischio è essere troppo brevi. Il modello Stile federale ha i campi giusti.
+
+= <1>Academic CVs</1> have no page limit and are not resumes. Publications, funding, teaching and service all belong there in full. See <2>resume vs CV</2> and the <3>academic templates</3>.
+<1>I CV accademici</1> non hanno limiti di pagine e sono un altro documento. Pubblicazioni, finanziamenti, didattica e incarichi vanno riportati per intero. Vedi <2>resume o CV</2> e i <3>modelli accademici</3>.
+
+= Almost everyone hits this: one or two lines onto page two.
+Capita quasi a tutti: una o due righe finiscono nella seconda pagina.
+
+= Do not solve it by shrinking type or removing white space. Cut two words from three bullets. Adjectives and hedges — "successfully", "responsible for", "helped to", "various" — are usually enough on their own, and the resume reads better afterwards.
+Non risolverlo riducendo il carattere o lo spazio bianco. Togli due parole da tre punti. Aggettivi e riempitivi — «con successo», «responsabile di», «ho contribuito a», «vari» — di solito bastano da soli, e dopo il CV si legge meglio.
+
+= See your page breaks as you type
+Vedi le interruzioni di pagina mentre scrivi
+
+= The editor shows the A4 page edges live, so you know when you have gone over.
+L'editor mostra i bordi della pagina A4 dal vivo, così sai quando hai sforato.
+
+= Open the Compact template
+Apri il modello Compatto
+
+= Resume Keywords: Matching a Job Post | ResumeElite
+Parole chiave nel CV: allinearsi a un annuncio | ResumeElite
+
+= A repeatable ten-minute method for pulling the right keywords out of a job posting and getting them into your resume without keyword stuffing.
+Un metodo ripetibile di dieci minuti per estrarre le parole chiave giuste da un annuncio e inserirle nel CV senza riempirlo di termini a caso.
+
+= Resume keywords
+Parole chiave nel CV
+
+= How many keywords should a resume have?
+Quante parole chiave deve avere un CV?
+
+= There is no target number. Cover the posting's must-haves in your own true sentences and stop. If you are counting keywords rather than describing work, you have already gone wrong.
+Non c'è un numero giusto. Copri i requisiti indispensabili dell'annuncio con frasi tue e vere, poi fermati. Se conti le parole chiave invece di descrivere il lavoro, hai già sbagliato strada.
+
+= Where should keywords go on a resume?
+Dove vanno le parole chiave nel CV?
+
+= Inside the experience bullets first, because that is where they are evidenced. The skills section second. A summary can carry two or three. Never a standalone keyword block.
+Prima dentro i punti dell'esperienza, perché lì sono dimostrate. Poi nella sezione competenze. Il profilo può contenerne due o tre. Mai in un blocco a parte.
+
+= Is keyword stuffing detectable?
+Riempire il CV di parole chiave si nota?
+
+= Easily. Paste any resume as plain text and a padded list is obvious in seconds. Since a human makes the actual decision, it fails at exactly the point that matters.
+Facilmente. Incolla qualsiasi CV come testo semplice e un elenco gonfiato salta all'occhio in pochi secondi. Poiché decide una persona, fallisce proprio nel punto che conta.
+
+= Should I copy phrases directly from the job description?
+Devo copiare le frasi direttamente dall'annuncio?
+
+= Copy the vocabulary for things you genuinely did -- if they say 'stakeholder management', use that phrase. Do not copy whole responsibility sentences; that reads as if you have described their job rather than yours.
+Copia il lessico per ciò che hai fatto davvero: se dicono «gestione degli stakeholder», usa quell'espressione. Non copiare intere frasi di mansioni: sembra che tu abbia descritto il loro lavoro e non il tuo.
+
+= Why vocabulary matters at all
+Perché il lessico conta
+
+= The ten-minute method
+Il metodo in dieci minuti
+
+= What not to do
+Cosa non fare
+
+= A worked example
+Un esempio svolto
+
+= Where this stops mattering
+Dove smette di contare
+
+= Two things get called keyword optimisation and they are not the same.
+Due cose vengono chiamate ottimizzazione delle parole chiave, e non sono la stessa.
+
+= <1>Mirroring</1> is using the employer's words for work you genuinely did. It is legitimate, it helps both parsers and human readers, and it takes ten minutes.
+<1>Rispecchiare</1> significa usare le parole dell'azienda per un lavoro che hai fatto davvero. È legittimo, aiuta sia i software sia le persone e richiede dieci minuti.
+
+= <1>Stuffing</1> is padding the document with terms to game a score. It is detectable in seconds and it ends applications.
+<1>Riempire</1> significa gonfiare il documento di termini per ingannare un punteggio. Si scopre in pochi secondi e chiude la candidatura.
+
+= This is the method for the first one.
+Questo è il metodo per la prima.
+
+= Two mechanisms, both mundane.
+Due meccanismi, entrambi banali.
+
+= Where an ATS scores at all, it usually scores overlap between the requisition text and your document. It does not know that "worked with people across the business" and "stakeholder management" describe the same thing.
+Quando un ATS dà un punteggio, di solito misura la sovrapposizione tra il testo della posizione e il tuo documento. Non sa che «ho lavorato con persone di tutta l'azienda» e «gestione degli stakeholder» descrivono la stessa cosa.
+
+= More importantly, a <1>human</1> skimming for seven seconds is pattern-matching against the posting they just wrote. If they are looking for "revenue operations" and your resume says "sales support", you are asking them to do a translation they have no time for.
+Ancora più importante, una <1>persona</1> che scorre per sette secondi confronta con l'annuncio che ha appena scritto. Se cerca «revenue operations» e il tuo CV dice «supporto vendite», le chiedi una traduzione per cui non ha tempo.
+
+= There is more on what parsers actually do in <1>how ATS software works</1>.
+Cosa fanno davvero questi software è spiegato in <1>come funzionano gli ATS</1>.
+
+= 1. Paste the posting into a plain document
+1. Incolla l'annuncio in un documento semplice
+
+= Strip the boilerplate: benefits, company mission, equal-opportunity statement. What is left is the requirement.
+Togli le parti standard: benefit, missione aziendale, dichiarazione sulle pari opportunità. Quello che resta è il requisito.
+
+= 2. Mark three groups
+2. Segna tre gruppi
+
+= <1>Hard requirements</1> — named tools, certifications, languages, degrees, years. These are the ones a filter might key on.
+<1>Requisiti rigidi</1> — strumenti con un nome, certificazioni, lingue, titoli, anni. Sono quelli su cui può agire un filtro.
+
+= <1>Repeated concepts</1> — anything said twice or in both the responsibilities and requirements. Repetition is the employer telling you what matters.
+<1>Concetti ripetuti</1> — tutto ciò che è detto due volte o compare sia nelle mansioni sia nei requisiti. La ripetizione è l'azienda che ti dice cosa conta.
+
+= <1>Their vocabulary choices</1> — where they picked one term over an equivalent: "revenue operations" not "sales ops"; "stakeholder management" not "cross-functional collaboration"; "SRE" not "DevOps".
+<1>Le loro scelte di lessico</1> — dove hanno preferito un termine a un altro: «revenue operations» e non «sales ops»; «gestione degli stakeholder» e non «collaborazione interfunzionale»; «SRE» e non «DevOps».
+
+= That third group is the one people miss, and it is the cheapest to fix.
+Il terzo gruppo è quello che tutti dimenticano, ed è il più facile da sistemare.
+
+= 3. Sort your list honestly
+3. Ordina l'elenco con onestà
+
+= Three columns:
+Tre colonne:
+
+= <1>Have it, said it.</1> Already on your resume in their words. Nothing to do.
+<1>Ce l'ho e l'ho detto.</1> Già nel CV con le loro parole. Niente da fare.
+
+= <1>Have it, said it differently.</1> The real work. Rewrite in their vocabulary.
+<1>Ce l'ho, ma l'ho detto diversamente.</1> Qui sta il vero lavoro. Riscrivi con il loro lessico.
+
+= <1>Do not have it.</1> Leave alone. Do not add it.
+<1>Non ce l'ho.</1> Lascia stare. Non aggiungerlo.
+
+= That last column is where the temptation lives. Adding a tool you have not used gets you an interview you will fail, which is worse than the rejection.
+È nell'ultima colonna che nasce la tentazione. Aggiungere uno strumento mai usato ti procura un colloquio che andrà male, ed è peggio del rifiuto.
+
+= 4. Rewrite the middle column
+4. Riscrivi la colonna centrale
+
+= Not by appending keywords — by changing the words already in the sentence.
+Non aggiungendo parole chiave in coda, ma cambiando le parole già presenti nella frase.
+
+= Posting says <1>stakeholder management</1>. You have:
+L'annuncio dice <1>gestione degli stakeholder</1>. Tu hai:
+
+= Worked with people across the business to agree priorities.
+Ho lavorato con persone di tutta l'azienda per concordare le priorità.
+
+= Rewrite:
+Riscrivi:
+
+= Ran stakeholder management across finance, ops and engineering to agree a single quarterly priority list for 40+ requests.
+Gestione degli stakeholder tra finanza, operations e ingegneria per concordare un'unica lista trimestrale di priorità con oltre 40 richieste.
+
+= Same fact, their vocabulary, and now with scope.
+Stesso fatto, il loro lessico, e ora con una dimensione.
+
+= Posting says <1>incident response</1> and you wrote <2>fixing outages</2>:
+L'annuncio dice <1>incident response</1> e tu hai scritto <2>risoluzione di guasti</2>:
+
+= Owned incident response on a 24/7 rota; cut mean time to recovery from 90 to 25 minutes across 18 months.
+Responsabilità dell'incident response con turni 24/7; tempo medio di ripristino ridotto da 90 a 25 minuti in 18 mesi.
+
+= 5. Put them where they count
+5. Mettile dove contano
+
+= <1>Experience bullets</1> — first choice always. A keyword inside a sentence about work you did is evidenced. The same word in a list is a claim.
+<1>Punti dell'esperienza</1> — sempre la prima scelta. Una parola chiave dentro una frase su un lavoro fatto è dimostrata. La stessa parola in un elenco è una pretesa.
+
+= <1>Skills section</1> — second. Group it, and only include what you can defend.
+<1>Sezione competenze</1> — la seconda. Raggruppala e inserisci solo ciò che sai difendere.
+
+= <1>Summary</1> — two or three, no more.
+<1>Profilo</1> — due o tre, non di più.
+
+= <1>Job titles</1> — if your internal title was unusual, the common equivalent in brackets is fair: "Delivery Lead (Engineering Manager)".
+<1>Titoli dei ruoli</1> — se il titolo interno era insolito, è corretto aggiungere l'equivalente comune tra parentesi: «Delivery Lead (Engineering Manager)».
+
+= 6. Handle acronyms once
+6. Gli acronimi una volta sola
+
+= Spell it out with the abbreviation once — "Search Engine Optimisation (SEO)" — then use whichever form the posting uses. That covers both matches without repeating yourself.
+Scrivi una volta la forma estesa con la sigla — «ottimizzazione per i motori di ricerca (SEO)» — poi usa la forma dell'annuncio. Così copri entrambe senza ripeterti.
+
+= <1>No keyword block.</1> A grey list at the bottom is visible to every human reader and signals that you optimised rather than wrote.
+<1>Niente blocco di parole chiave.</1> Un elenco grigio in fondo lo vede chiunque e dice che hai ottimizzato invece di scrivere.
+
+= <1>No white text.</1> Paste any PDF as plain text and it appears immediately. This is one of the few things that gets a candidate remembered rather than just rejected.
+<1>Niente testo bianco.</1> Incolla qualsiasi PDF come testo semplice e compare subito. È una delle poche cose per cui un candidato viene ricordato in negativo e non solo scartato.
+
+= <1>Do not copy responsibility sentences.</1> Lifting "Responsible for developing and executing the regional marketing strategy" from the posting describes their vacancy, not your record. Reviewers who wrote the posting recognise their own sentences.
+<1>Non copiare frasi di mansioni.</1> Prendere dall'annuncio «Responsabile dello sviluppo e dell'esecuzione della strategia marketing regionale» descrive la loro posizione, non il tuo percorso. Chi ha scritto l'annuncio riconosce le proprie frasi.
+
+= <1>Do not tailor everything.</1> Rewriting a whole resume per application is not sustainable and does not pay. The summary, the skills order and two or three bullets is enough.
+<1>Non adattare tutto.</1> Riscrivere l'intero CV a ogni candidatura non è sostenibile e non ripaga. Bastano il profilo, l'ordine delle competenze e due o tre punti.
+
+= Posting extract:
+Estratto dell'annuncio:
+
+= Looking for a Revenue Operations Manager to own our Salesforce instance, improve forecast accuracy and partner with Sales and Finance on quota planning. Experience with dbt and a BI tool required.
+Cerchiamo un Revenue Operations Manager che gestisca la nostra istanza Salesforce, migliori l'accuratezza delle previsioni e collabori con Vendite e Finanza alla pianificazione delle quote. Richiesta esperienza con dbt e uno strumento di BI.
+
+= Marked up: <1>revenue operations</1>, <2>Salesforce</2>, <3>forecast accuracy</3>, <4>quota planning</4>, <5>dbt</5>, <6>BI tool</6>. Repeated concept: forecasting.
+Evidenziati: <1>revenue operations</1>, <2>Salesforce</2>, <3>accuratezza delle previsioni</3>, <4>pianificazione delle quote</4>, <5>dbt</5>, <6>strumento di BI</6>. Concetto ripetuto: le previsioni.
+
+= Before:
+Prima:
+
+= Sales support analyst. Maintained the CRM, built reports for the sales team and helped with the annual targets process.
+Analista di supporto alle vendite. Ho mantenuto il CRM, preparato report per il team vendite e aiutato con gli obiettivi annuali.
+
+= After:
+Dopo:
+
+= Revenue operations analyst. Owned the Salesforce instance for 60 sellers and rebuilt the forecasting model in dbt, lifting quarterly forecast accuracy from 71% to 89%. Partnered with Finance on annual quota planning across 3 regions; reporting in Looker.
+Analista revenue operations. Gestione dell'istanza Salesforce per 60 venditori e nuovo modello di previsione in dbt, con accuratezza trimestrale dal 71% all'89%. Collaborazione con Finanza alla pianificazione annuale delle quote in 3 aree; reportistica in Looker.
+
+= Every marked term is there, all of it is true, and it now reads as the same job the posting describes. Note also that "helped with" is gone — see <1>action verbs</1>.
+Ci sono tutti i termini evidenziati, è tutto vero e ora si legge come il lavoro descritto dall'annuncio. Nota anche che «aiutato con» è sparito: vedi <1>verbi d'azione</1>.
+
+= Vocabulary matching gets you into consideration for a role you can genuinely do. It does not compensate for a real mismatch, and it does not beat two things that matter more:
+L'allineamento del lessico ti fa prendere in considerazione per un ruolo che sai davvero fare. Non compensa una reale distanza dal ruolo e non batte due cose che contano di più:
+
+= <1>Applying early.</1> Recruiters read from the top of a list and stop when they have enough. Week one substantially beats week three.
+<1>Candidarsi presto.</1> I recruiter leggono dall'inizio dell'elenco e si fermano quando ne hanno abbastanza. La prima settimana batte nettamente la terza.
+
+= <1>A referral.</1> It usually skips the queue entirely.
+<1>Una segnalazione.</1> Di solito salta del tutto la coda.
+
+= Ten minutes of mirroring per application is a good use of time. An hour of keyword engineering is not.
+Dieci minuti di adattamento per candidatura sono ben spesi. Un'ora di ingegneria delle parole chiave no.
+
+= Tailor without retyping
+Adatta senza riscrivere
+
+= Reorder skills, edit the summary and switch template in one place.
+Riordina le competenze, modifica il profilo e cambia modello in un unico posto.
+
+= 180 Resume Action Verbs, Grouped | ResumeElite
+180 verbi d'azione per il CV, raggruppati | ResumeElite
+
+= A grouped list of 180 resume action verbs by what they signal, plus the sentence structure that makes them work and the four verbs to stop using.
+180 verbi d'azione per il CV raggruppati per significato, la struttura di frase che li fa funzionare e le espressioni da smettere di usare.
+
+= What are the best action verbs for a resume?
+Quali sono i migliori verbi d'azione per un CV?
+
+= The ones that accurately describe what you did. Built, led, cut, launched and negotiated are strong because they are specific about the kind of work, not because they sound impressive.
+Quelli che descrivono con precisione ciò che hai fatto. Costruito, guidato, ridotto, lanciato e negoziato sono forti perché dicono che tipo di lavoro era, non perché suonano bene.
+
+= Should every bullet point start with a verb?
+Ogni punto deve iniziare con un verbo?
+
+= Almost every one, yes. It puts the action in the first two words, which is where a skimming reader is guaranteed to look. The exception is when you lead with the result instead, which is stronger still.
+Quasi tutti, sì. Mette l'azione nelle prime due parole, dove guarda di sicuro chi scorre. L'eccezione è quando parti dal risultato, che è ancora più forte.
+
+= Should I use past or present tense?
+Che forma verbale devo usare?
+
+= Present tense for your current role, past tense for everything before it. Be consistent inside each entry -- mixing tenses within one job is the most commonly noticed grammar error on resumes.
+In italiano funzionano bene il participio passato («Gestito», «Ridotto») o il sostantivo («Gestione di»). Per il ruolo attuale puoi usare il presente. L'importante è essere coerenti dentro ogni voce: mescolare le forme è l'errore che si nota di più.
+
+= How many different action verbs should I use?
+Quanti verbi diversi devo usare?
+
+= Enough that you are not repeating one three times in the same entry. Reusing 'managed' for every bullet flattens genuinely different work into one shape.
+Abbastanza da non ripeterne uno tre volte nella stessa voce. Usare «gestito» in ogni punto appiattisce lavori davvero diversi in un'unica forma.
+
+= The structure
+La struttura
+
+= Verbs grouped by what they signal
+I verbi raggruppati per significato
+
+= The verbs to stop using
+Le espressioni da evitare
+
+= Tense and consistency
+Forma verbale e coerenza
+
+= Do not repeat the same verb
+Non ripetere lo stesso verbo
+
+= Where the numbers come from
+Da dove vengono i numeri
+
+= A quick pass over your existing resume
+Una revisione rapida del CV che hai già
+
+= Verb lists are the most-shared resume advice and among the least useful, because swapping one word rarely fixes a bullet. "Spearheaded the onboarding project" is not better than "worked on the onboarding project" — it is the same non-information in a louder register.
+Gli elenchi di verbi sono il consiglio sul CV più condiviso e tra i meno utili, perché cambiare una parola raramente aggiusta un punto. «Capitanato il progetto di onboarding» non è meglio di «lavorato al progetto di onboarding»: è la stessa assenza di informazioni a voce più alta.
+
+= The verb matters once the sentence has something in it. So: the structure first, then the list.
+Il verbo conta quando la frase contiene qualcosa. Quindi: prima la struttura, poi l'elenco.
+
+= Verb, object, scope, result.
+Verbo, oggetto, dimensione, risultato.
+
+= Rebuilt the first-run onboarding flow for 40k monthly signups, cutting drop-off 34%.
+Riprogettato il primo accesso per 40.000 iscrizioni al mese, riducendo gli abbandoni del 34%.
+
+= <1>Rebuilt</1> — the verb, and specific about what kind of work it was
+<1>Riprogettato</1> — il verbo, preciso sul tipo di lavoro
+
+= <1>the first-run onboarding flow</1> — the object
+<1>il primo accesso</1> — l'oggetto
+
+= <1>for 40k monthly signups</1> — scope, which gives the reader scale
+<1>per 40.000 iscrizioni al mese</1> — la dimensione, che dà la scala a chi legge
+
+= <1>cutting drop-off 34%</1> — the result
+<1>riducendo gli abbandoni del 34%</1> — il risultato
+
+= Drop any element and it weakens. Drop the result and you have a job description.
+Togli un elemento qualsiasi e si indebolisce. Togli il risultato e resta un mansionario.
+
+= An even stronger variant leads with the outcome, because the first words carry most:
+Una variante ancora più forte parte dal risultato, perché le prime parole pesano di più:
+
+= Cut onboarding drop-off 34% by rebuilding the first-run flow for 40k monthly signups.
+Abbandoni ridotti del 34% riprogettando il primo accesso per 40.000 iscrizioni al mese.
+
+= Use that when the number is genuinely good. Use verb-first when it is not.
+Usala quando il numero è davvero buono. Altrimenti parti dal verbo.
+
+= Pick from the group that matches what you actually did. That is the whole method — these are not synonyms for each other.
+Scegli dal gruppo che corrisponde a ciò che hai fatto davvero. È tutto qui il metodo: non sono sinonimi tra loro.
+
+= You built or created something
+Hai costruito o creato qualcosa
+
+= built, designed, developed, engineered, created, launched, shipped, prototyped, architected, authored, established, founded, introduced, produced, assembled, implemented, deployed, released, published, drafted, formulated, initiated
+costruito, progettato, sviluppato, ingegnerizzato, creato, lanciato, rilasciato, prototipato, architettato, redatto, istituito, fondato, introdotto, prodotto, assemblato, implementato, distribuito, messo in produzione, pubblicato, abbozzato, formulato, avviato
+
+= You improved something that existed
+Hai migliorato qualcosa che esisteva
+
+= improved, streamlined, optimised, refined, redesigned, rebuilt, upgraded, modernised, simplified, consolidated, restructured, reworked, accelerated, tightened, standardised, automated, refactored, migrated, replaced, reorganised
+migliorato, snellito, ottimizzato, affinato, riprogettato, ricostruito, aggiornato, modernizzato, semplificato, consolidato, ristrutturato, rielaborato, accelerato, perfezionato, standardizzato, automatizzato, rifattorizzato, migrato, sostituito, riorganizzato
+
+= You reduced or removed something
+Hai ridotto o eliminato qualcosa
+
+= reduced, cut, eliminated, decreased, lowered, minimised, halved, resolved, removed, deprecated, retired, prevented, contained, mitigated, offset
+ridotto, tagliato, eliminato, diminuito, abbassato, minimizzato, dimezzato, risolto, rimosso, dismesso, ritirato, prevenuto, contenuto, mitigato, compensato
+
+= You increased or grew something
+Hai aumentato o fatto crescere qualcosa
+
+= grew, increased, raised, doubled, tripled, expanded, scaled, boosted, extended, strengthened, accelerated, generated, drove, lifted, multiplied
+fatto crescere, aumentato, incrementato, raddoppiato, triplicato, ampliato, scalato, potenziato, esteso, rafforzato, accelerato, generato, trainato, innalzato, moltiplicato
+
+= You led people
+Hai guidato persone
+
+= led, managed, directed, supervised, coached, mentored, trained, hired, onboarded, built (a team), developed (people), delegated, chaired, headed, coordinated, motivated, retained, promoted
+guidato, gestito, diretto, supervisionato, affiancato, formato, istruito, assunto, inserito, creato (un team), fatto crescere (persone), delegato, presieduto, capeggiato, coordinato, motivato, trattenuto, promosso
+
+= You owned a process or programme
+Hai avuto la responsabilità di un processo o programma
+
+= owned, ran, oversaw, administered, maintained, operated, governed, scheduled, budgeted, forecast, planned, prioritised, sequenced, tracked, monitored, controlled
+curato, condotto, sovrinteso, amministrato, mantenuto, operato, governato, calendarizzato, gestito il budget, previsto, pianificato, prioritizzato, sequenziato, tracciato, monitorato, controllato
+
+= You worked across boundaries
+Hai lavorato tra funzioni diverse
+
+= partnered, collaborated, aligned, negotiated, brokered, liaised, consulted, briefed, influenced, persuaded, mediated, unblocked, escalated, facilitated
+collaborato, cooperato, allineato, negoziato, intermediato, raccordato, consultato, informato, influenzato, convinto, mediato, sbloccato, segnalato, facilitato
+
+= You analysed or investigated
+Hai analizzato o indagato
+
+= analysed, evaluated, assessed, investigated, audited, diagnosed, measured, modelled, forecast, quantified, benchmarked, tested, validated, researched, surveyed, mapped, segmented, reconciled
+analizzato, valutato, stimato, indagato, verificato, diagnosticato, misurato, modellato, previsto, quantificato, confrontato, testato, validato, ricercato, sondato, mappato, segmentato, riconciliato
+
+= You sold or won something
+Hai venduto o conquistato qualcosa
+
+= won, closed, secured, sourced, acquired, retained, upsold, renewed, pitched, converted, prospected, negotiated, signed, landed
+vinto, chiuso, ottenuto, individuato, acquisito, fidelizzato, ampliato, rinnovato, presentato, convertito, prospettato, negoziato, firmato, conquistato
+
+= You taught or communicated
+Hai insegnato o comunicato
+
+= trained, taught, presented, briefed, documented, explained, published, demonstrated, onboarded, wrote, edited, translated, facilitated
+formato, insegnato, presentato, informato, documentato, spiegato, pubblicato, dimostrato, inserito, scritto, revisionato, tradotto, moderato
+
+= You fixed or rescued something
+Hai riparato o salvato qualcosa
+
+= resolved, repaired, recovered, salvaged, turned around, stabilised, remediated, debugged, restored, corrected, unblocked
+risolto, riparato, recuperato, salvato, risanato, stabilizzato, bonificato, corretto (bug), ripristinato, rettificato, sbloccato
+
+= <1>"Responsible for"</1> is not a verb and it removes you from your own sentence. Compare:
+<1>«Responsabile di»</1> non è un verbo e ti toglie dalla tua stessa frase. Confronta:
+
+= Responsible for the monthly close process.
+Responsabile del processo di chiusura mensile.
+
+= Ran the monthly close for 4 entities, cutting the cycle from 9 days to 5.
+Curata la chiusura mensile di 4 società, con ciclo ridotto da 9 a 5 giorni.
+
+= <1>"Helped"</1> and <2>"assisted with"</2> volunteer that you were not the one who did it. If you genuinely contributed to someone else's project, name your part: "Wrote the migration scripts for a platform move led by the infrastructure team."
+<1>«Aiutato»</1> e <2>«assistito in»</2> ammettono che non sei stato tu a farlo. Se hai davvero contribuito al progetto di altri, nomina la tua parte: «Scritti gli script di migrazione per un cambio di piattaforma guidato dal team infrastruttura».
+
+= <1>"Utilised"</1> is "used" with extra syllables. Use "used", or better, cut it — the tool usually belongs at the end of the sentence, not in the verb.
+<1>«Utilizzato»</1> è «usato» con sillabe in più. Scrivi «usato» o, meglio, toglilo: lo strumento di solito sta in fondo alla frase, non nel verbo.
+
+= <1>"Spearheaded"</1>, <2>"orchestrated"</2> and <3>"championed"</3> are load-bearing only when the sentence has nothing in it. Led, ran and built say the same thing without announcing themselves.
+<1>«Capitanato»</1>, <2>«orchestrato»</2> e <3>«promosso con passione»</3> servono solo quando la frase è vuota. Guidato, condotto e costruito dicono lo stesso senza annunciarsi.
+
+= Present tense for the role you are in now, past tense for everything else. Keep it consistent inside each entry — switching between "manage" and "managed" inside one job is the error people notice most.
+Scegli una forma e mantienila: participi ovunque, oppure sostantivi ovunque. Passare da «gestisco» a «gestito» dentro lo stesso lavoro è l'errore che si nota di più.
+
+= Three bullets starting with "Managed" flattens three different pieces of work into one shape. If you have genuinely managed three things, vary what you say about them:
+Tre punti che iniziano con «Gestito» appiattiscono tre lavori diversi. Se hai davvero gestito tre cose, varia ciò che ne dici:
+
+= Ran the annual planning cycle for 4 business units. Owned a GBP 40m cost centre with a 2% variance to budget. Rebuilt the forecasting model, cutting the close from 9 days to 5.
+Condotto il ciclo di pianificazione annuale per 4 business unit. Responsabilità di un centro di costo da 40 milioni di sterline con scostamento del 2% dal budget. Ricostruito il modello di previsione, con chiusura ridotta da 9 a 5 giorni.
+
+= Same job, three different kinds of work now visible.
+Stesso lavoro, ora si vedono tre attività diverse.
+
+= Every verb above wants a number after it. If you think you have none:
+Ogni verbo qui sopra vuole un numero dopo di sé. Se pensi di non averne:
+
+= <1>Volume</1> — tickets, users, accounts, transactions, patients, articles, covers
+<1>Volume</1> — ticket, utenti, clienti, transazioni, pazienti, articoli, coperti
+
+= <1>Money</1> — budget, revenue, savings, contract value
+<1>Denaro</1> — budget, ricavi, risparmi, valore dei contratti
+
+= <1>Time</1> — how long before, how long after
+<1>Tempo</1> — quanto ci voleva prima, quanto dopo
+
+= <1>People</1> — team size, trained, stakeholders
+<1>Persone</1> — dimensione del team, persone formate, stakeholder
+
+= <1>Change</1> — any percentage, either direction
+<1>Variazione</1> — qualsiasi percentuale, in entrambe le direzioni
+
+= Confidential? Give the shape: "a seven-figure budget", "a team of eleven", "roughly a third". Relative change is almost never sensitive.
+Riservato? Dai l'ordine di grandezza: «un budget a sette cifre», «un team di undici persone», «circa un terzo». La variazione relativa non è quasi mai sensibile.
+
+= Ten minutes, in this order:
+Dieci minuti, in quest'ordine:
+
+= Delete every "Responsible for".
+Elimina ogni «Responsabile di».
+
+= Delete every "helped" and "assisted with" — rewrite to say what you did.
+Elimina ogni «aiutato» e «assistito in»: riscrivi cosa hai fatto tu.
+
+= Find bullets with no number and add one, or cut them.
+Trova i punti senza numeri e aggiungine uno, oppure tagliali.
+
+= Find a verb used more than twice and change two of them.
+Trova un verbo usato più di due volte e cambiane due.
+
+= Move the strongest number in each entry into the first bullet.
+Porta il numero più forte di ogni voce nel primo punto.
+
+= That pass improves most resumes more than changing the template does.
+Questo passaggio migliora la maggior parte dei CV più di un cambio di modello.
+
+= Rewrite your bullets now
+Riscrivi subito i tuoi punti
+
+= Live preview means you can see immediately whether a rewritten bullet still fits the page.
+Con l'anteprima dal vivo vedi subito se il punto riscritto sta ancora nella pagina.
+
+= Open the Impact template
+Apri il modello Impact
+
+= Professional Summary Examples | ResumeElite
+Esempi di profilo professionale per il CV | ResumeElite
+
+= How to write a resume summary worth reading, with before-and-after examples for graduates, career changers, engineers, managers and returners.
+Come scrivere un profilo che valga la pena leggere, con esempi prima e dopo per neolaureati, cambi di carriera, ingegneri, manager e rientri al lavoro.
+
+= Do I need a professional summary on my resume?
+Serve un profilo professionale nel CV?
+
+= It earns its space when your job titles do not describe your actual work, when you are changing direction, or when you are senior enough that positioning matters. Otherwise you can leave it out and lose nothing.
+Merita spazio quando i titoli dei ruoli non descrivono il tuo lavoro reale, quando cambi direzione o quando sei abbastanza senior perché il posizionamento conti. Altrimenti puoi ometterlo senza perdere nulla.
+
+= How long should a resume summary be?
+Quanto deve essere lungo il profilo?
+
+= Three or four lines. Longer and it stops being a summary; shorter and it usually says nothing specific enough to matter.
+Tre o quattro righe. Di più non è più una sintesi; di meno di solito non dice nulla di abbastanza concreto.
+
+= Should I write a summary or an objective?
+Meglio un profilo o un obiettivo professionale?
+
+= A summary. An objective describes what you want, which the reader has not yet decided to care about. A summary describes what you bring, which is the thing being assessed.
+Un profilo. L'obiettivo descrive ciò che vuoi tu, che a chi legge ancora non interessa. Il profilo descrive ciò che porti, ed è questo che viene valutato.
+
+= Should a resume summary be in the first person?
+Il profilo va scritto in prima persona?
+
+= Neither first person nor third. Drop the pronoun entirely: 'Product manager with nine years in B2B analytics' rather than 'I am a product manager'.
+Né in prima né in terza. Togli del tutto il soggetto: «Product manager con nove anni nell'analitica B2B» invece di «Sono un product manager».
+
+= When to include one
+Quando inserirlo
+
+= The four things a good summary contains
+Le quattro cose che contiene un buon profilo
+
+= Before and after
+Prima e dopo
+
+= Words to delete
+Parole da eliminare
+
+= Tailoring in ten minutes
+Adattarlo in dieci minuti
+
+= Formatting
+Formattazione
+
+= Read enough resumes and the summaries blur into one paragraph:
+Leggi abbastanza CV e i profili si fondono in un unico paragrafo:
+
+= Motivated and results-driven professional with excellent communication skills and a proven track record of success in fast-paced environments. Passionate about delivering value and exceeding expectations.
+Professionista motivato e orientato ai risultati, con ottime capacità comunicative e comprovata esperienza in ambienti dinamici. Appassionato nel creare valore e superare le aspettative.
+
+= Nothing in that is checkable, and nothing in it is only true of one person. It costs you four lines at the most valuable point on the page.
+Nulla di tutto questo è verificabile e nulla vale per una sola persona. Ti costa quattro righe nel punto più prezioso della pagina.
+
+= A summary is worth space in three situations:
+Un profilo merita spazio in tre situazioni:
+
+= <1>Your titles do not describe your work.</1> "Operations Analyst" could mean six different jobs. One line of positioning saves the reader guessing.
+<1>I titoli non descrivono il lavoro.</1> «Operations Analyst» può indicare sei lavori diversi. Una riga di posizionamento evita a chi legge di tirare a indovinare.
+
+= <1>You are changing direction.</1> Your history points one way, the application points another. The summary is where you explain that, before it reads as a mismatch.
+<1>Stai cambiando direzione.</1> La storia punta da una parte, la candidatura da un'altra. È nel profilo che lo spieghi, prima che sembri un'incongruenza.
+
+= <1>You are senior.</1> At that level the framing is part of the assessment.
+<1>Sei senior.</1> A quel livello la presentazione fa parte della valutazione.
+
+= If none apply — a straightforward career with self-explanatory titles — skip it. Two extra bullets on your current role do more.
+Se nessuna vale — carriera lineare con titoli chiari — saltalo. Due punti in più sul ruolo attuale fanno di più.
+
+= <1>What you are,</1> in the vocabulary of the field you are applying to
+<1>Cosa sei,</1> con il lessico del settore a cui ti candidi
+
+= <1>How much,</1> in years or scope
+<1>Quanto,</1> in anni o dimensione
+
+= <1>One piece of specific evidence</1> — a number, a named thing, a scale
+<1>Una prova concreta</1> — un numero, una cosa con un nome, una scala
+
+= <1>What you are pointed at next,</1> if it is not obvious
+<1>Dove vuoi andare,</1> se non è ovvio
+
+= Three or four lines, no pronouns, no adjectives you cannot evidence.
+Tre o quattro righe, senza pronomi, senza aggettivi che non puoi dimostrare.
+
+= Senior product manager
+Senior product manager
+
+= Experienced and passionate product leader with a proven track record of driving growth and delivering results in fast-paced, dynamic environments.
+Leader di prodotto esperto e appassionato, con comprovata capacità di generare crescita e risultati in ambienti dinamici e in rapida evoluzione.
+
+= Product manager, nine years in data-heavy B2B. Took two products from zero to eight figures of ARR and rebuilt a reporting platform used by 40k people daily, cutting time-to-first-insight 62%. Looking for a platform role where the hard part is the data model rather than the roadmap.
+Product manager, nove anni nel B2B ad alta intensità di dati. Due prodotti portati da zero a ricavi ricorrenti a otto cifre e una piattaforma di reportistica ricostruita, usata da 40.000 persone al giorno, con tempo al primo insight ridotto del 62%. Cerco un ruolo di piattaforma in cui la parte difficile sia il modello dati e non la roadmap.
+
+= The second one has a field, a scale, two numbers and a stated preference. A hiring manager can decide something from it.
+Il secondo ha un settore, una scala, due numeri e una preferenza dichiarata. Un responsabile può decidere qualcosa.
+
+= Recent graduate
+Neolaureato
+
+= Recent graduate seeking an entry-level position where I can utilise my skills and grow within a reputable organisation.
+Neolaureato in cerca di una posizione iniziale in cui mettere a frutto le proprie competenze e crescere in un'azienda affermata.
+
+= Economics graduate (2:1, Manchester) focused on applied data work. Dissertation used 12 years of transport data to test a policy claim and found timetable padding explained 60% of the reported improvement. Python and SQL, looking for an analyst role where the output is a decision rather than a dashboard.
+Laureato in economia (Manchester, voto alto) orientato ai dati applicati. La tesi ha usato 12 anni di dati sui trasporti per verificare una tesi politica e ha trovato che l'allungamento degli orari spiegava il 60% del miglioramento dichiarato. Python e SQL; cerco un ruolo da analista in cui il risultato sia una decisione e non una dashboard.
+
+= Evidence instead of aspiration. More on this in <1>writing a resume with no experience</1>.
+Prove al posto delle aspirazioni. Altro in <1>come scrivere un CV senza esperienza</1>.
+
+= Career changer, teaching to instructional design
+Cambio di carriera, dall'insegnamento all'instructional design
+
+= Dedicated professional looking to transition into instructional design, bringing transferable skills from a background in education.
+Professionista dedito in transizione verso l'instructional design, con competenze trasferibili maturate nel mondo della scuola.
+
+= Secondary teacher of eleven years moving into instructional design. Rebuilt a department's Key Stage 4 scheme of work for 6 staff and 240 students, lifting pass rates from 61% to 78% over two cohorts. Certified in Articulate Storyline; three portfolio modules built for adult learners.
+Insegnante di scuola secondaria da undici anni, in passaggio all'instructional design. Riscritto il programma del dipartimento per 6 docenti e 240 studenti, con promossi dal 61% al 78% in due anni. Certificazione Articulate Storyline; tre moduli in portfolio per adulti.
+
+= "Transferable skills" is a claim. Curriculum design for 240 students plus a named tool plus portfolio work is the evidence.
+«Competenze trasferibili» è una pretesa. Un programma per 240 studenti, uno strumento con un nome e lavori in portfolio sono la prova.
+
+= Software engineer
+Sviluppatore software
+
+= Full-stack developer with experience in a wide range of modern technologies and a passion for clean code.
+Sviluppatore full-stack con esperienza in un'ampia gamma di tecnologie moderne e passione per il codice pulito.
+
+= Backend engineer, six years, mostly Go and Postgres at payments scale. Moved payments out of a Rails monolith into a service handling 4k req/s with a zero-downtime cutover across 11 regions, cutting p99 from 900ms to 210ms. Interested in systems where correctness matters more than throughput.
+Backend engineer, sei anni, soprattutto Go e Postgres su volumi da pagamenti. Pagamenti estratti da un monolite Rails in un servizio da 4.000 richieste al secondo, senza interruzioni in 11 regioni, con p99 da 900ms a 210ms. Mi interessano i sistemi in cui la correttezza conta più della velocità.
+
+= Note what is absent: no list of every framework. That belongs in the skills section.
+Nota cosa manca: nessun elenco di framework. Quello sta nella sezione competenze.
+
+= Returning after a career break
+Rientro dopo una pausa
+
+= Motivated professional returning to work after a career break, eager to contribute to a dynamic team.
+Professionista motivato che rientra al lavoro dopo una pausa, desideroso di contribuire a un team dinamico.
+
+= Finance manager, eight years in FMCG, returning after two years of full-time caring. Previously owned a GBP 40m cost centre and ran the annual planning cycle for 4 business units. Refreshed on the current stack — NetSuite, Power BI — and looking for a controller role in a mid-size business.
+Finance manager, otto anni nei beni di largo consumo, di rientro dopo due anni di assistenza familiare a tempo pieno. In precedenza responsabile di un centro di costo da 40 milioni di sterline e della pianificazione annuale di 4 business unit. Aggiornato sugli strumenti attuali — NetSuite, Power BI — cerco un ruolo da controller in una media impresa.
+
+= State the break plainly, then move to evidence. An unexplained gap invites a worse assumption than the truth.
+Dichiara la pausa con semplicità, poi passa alle prove. Un vuoto non spiegato fa pensare a qualcosa di peggio della verità.
+
+= Operations, ambiguous title
+Operations, titolo ambiguo
+
+= Operations professional with a strong background in process improvement and stakeholder management.
+Professionista delle operations con solida esperienza nel miglioramento dei processi e nella gestione degli stakeholder.
+
+= Operations lead in third-party logistics — warehouse, transport and supplier performance across 3 sites and 140 staff. Cut cost-to-serve 14% in two years by renegotiating carrier mix and rebuilding the pick-path. Comfortable owning a P&L and a union relationship.
+Responsabile operations nella logistica conto terzi: magazzino, trasporti e fornitori in 3 sedi con 140 persone. Costo di servizio ridotto del 14% in due anni rinegoziando i vettori e ridisegnando i percorsi di prelievo. A mio agio con un conto economico e con le relazioni sindacali.
+
+= Every one of these can be removed without losing information:
+Ognuna di queste si può togliere senza perdere informazioni:
+
+= motivated, passionate, dedicated, hardworking, results-driven, detail-oriented, dynamic, proven track record, team player, self-starter, go-getter, thinks outside the box, wears many hats, excellent communication skills, seeking a challenging opportunity
+motivato, appassionato, dedito, gran lavoratore, orientato ai risultati, attento ai dettagli, dinamico, comprovata esperienza, spirito di squadra, proattivo, intraprendente, pensa fuori dagli schemi, poliedrico, ottime capacità comunicative, in cerca di un'opportunità stimolante
+
+= Everyone claims them, nobody can check them, and they are the words a reader's eye skips.
+Le usano tutti, nessuno può verificarle e sono le parole che l'occhio salta.
+
+= You do not need a new summary per application. Write one strong base version, then per posting:
+Non serve un profilo nuovo per ogni candidatura. Scrivi una buona versione base, poi per ogni annuncio:
+
+= Swap the field noun to match the posting — "platform" versus "growth", "controller" versus "finance manager".
+Cambia il nome del settore in base all'annuncio: «platform» o «growth», «controller» o «finance manager».
+
+= Swap the one piece of evidence for whichever of your numbers is closest to what they are hiring for.
+Sostituisci la prova con il tuo numero più vicino a ciò che cercano.
+
+= Adjust the final clause to point at the role.
+Adatta l'ultima frase perché punti al ruolo.
+
+= Ninety seconds, and it reads as written for them.
+Novanta secondi, e sembra scritto per loro.
+
+= Three or four lines as a single paragraph. Not bullets — bullets are for the experience section, and a bulleted summary reads as a second skills list.
+Tre o quattro righe in un unico paragrafo. Niente punti elenco: servono per l'esperienza, e un profilo a punti sembra un secondo elenco di competenze.
+
+= Every template here has a summary block at the top; it is called Professional Summary by default and you can rename it to Profile or About if you prefer. It also lands differently by layout: <1>Impact</1> puts it in a tinted box with an accent bar, which is worth using if the summary is the strongest thing you have written.
+Ogni modello ha un blocco profilo in cima; si chiama Profilo professionale e puoi rinominarlo Profilo o Chi sono. Rende in modo diverso secondo il layout: <1>Impact</1> lo mette in un riquadro colorato con barra d'accento, ottimo se il profilo è la parte migliore che hai scritto.
+
+= Write yours in the editor
+Scrivi il tuo nell'editor
+
+= The summary sits at the top of every template and updates live as you type.
+Il profilo sta in cima a ogni modello e si aggiorna mentre scrivi.
+
+= How to Write a Resume in 2026 | ResumeElite
+Come scrivere un CV nel 2026 | ResumeElite
+
+= A step-by-step guide to writing a resume that gets read: structure, section order, how to write bullets that land, what to cut, and how to check it before you send.
+Guida passo passo per un CV che viene letto: struttura, ordine delle sezioni, punti che colpiscono, cosa tagliare e come controllarlo prima dell'invio.
+
+= How long should it take to write a resume?
+Quanto tempo serve per scrivere un CV?
+
+= Two to three hours for a first version if you write the content before you think about design. Most of that time goes on turning duties into results, which is the part that changes whether you get called.
+Due o tre ore per una prima versione, se scrivi i contenuti prima di pensare alla grafica. Gran parte del tempo serve a trasformare le mansioni in risultati, ed è la parte che decide se ti chiamano.
+
+= Should I write a new resume for every application?
+Devo scrivere un CV nuovo per ogni candidatura?
+
+= Write one strong base resume, then spend ten minutes per application adjusting the summary, reordering skills, and matching two or three phrases to the posting. A full rewrite each time is not sustainable and not necessary.
+Scrivi un buon CV di base, poi dedica dieci minuti a candidatura per adattare il profilo, riordinare le competenze e allineare due o tre espressioni all'annuncio. Riscriverlo ogni volta non è sostenibile né necessario.
+
+= Do I need a cover letter as well?
+Serve anche la lettera di presentazione?
+
+= Send one when there is a form field for it or when you have something specific to explain -- a career change, a gap, a personal connection to the company. A generic cover letter adds nothing.
+Inviala quando il modulo la prevede o quando hai qualcosa di preciso da spiegare: un cambio di carriera, un periodo vuoto, un legame personale con l'azienda. Una lettera generica non aggiunge nulla.
+
+= What is the most common resume mistake?
+Qual è l'errore più comune nel CV?
+
+= Describing duties instead of results. Almost every weak resume is a list of what the job involved rather than what the person achieved, and that single change improves most resumes more than any formatting decision.
+Descrivere mansioni invece di risultati. Quasi ogni CV debole elenca cosa prevedeva il lavoro e non cosa ha ottenuto la persona, e questo solo cambiamento migliora la maggior parte dei CV più di qualsiasi scelta grafica.
+
+= Write the content before you pick a design
+Scrivi i contenuti prima di scegliere la grafica
+
+= Get the contact block right
+Sistema bene i contatti
+
+= Choose the section order by what is strongest
+Scegli l'ordine delle sezioni in base a ciò che è più forte
+
+= Write the experience section properly
+Scrivi come si deve la sezione esperienza
+
+= Then the summary
+Poi il profilo
+
+= Skills: group them, and be honest
+Competenze: raggruppale e sii onesto
+
+= Match the posting, without stuffing
+Allineati all'annuncio, senza gonfiare
+
+= Now pick the format
+Ora scegli il formato
+
+= Check it before you send
+Controllalo prima di inviarlo
+
+= What does not matter as much as you think
+Cosa conta meno di quanto pensi
+
+= Most resume advice is about formatting. Formatting matters far less than people think. What decides whether you get a call is whether a stranger, skimming for about seven seconds, can tell what you have done and how well.
+Quasi tutti i consigli sul CV riguardano la formattazione, che conta molto meno di quanto si creda. A decidere se ti chiamano è se uno sconosciuto, scorrendo per circa sette secondi, capisce cosa hai fatto e quanto bene.
+
+= This is the order to work in.
+Questo è l'ordine in cui lavorare.
+
+= The temptation is to choose a template first, because it feels like progress. Do it the other way round: get the words into a plain document, then pick a layout that fits the amount you have. Choosing the design first quietly pushes you to pad thin sections to fill the space, or to cut good material because it does not fit.
+La tentazione è scegliere prima il modello, perché sembra un progresso. Fai il contrario: metti le parole in un documento semplice, poi scegli un layout adatto a quanto hai. Partire dalla grafica ti spinge senza accorgertene a gonfiare sezioni povere o a tagliare materiale buono perché non ci sta.
+
+= You need five things:
+Ti servono cinque cose:
+
+= Contact details
+Contatti
+
+= A short summary (optional, but useful more often than not)
+Un breve profilo (facoltativo, ma spesso utile)
+
+= Work experience
+Esperienze lavorative
+
+= Skills
+Competenze
+
+= Everything else — projects, certifications, languages, volunteering, publications — is added only when it earns its space.
+Tutto il resto — progetti, certificazioni, lingue, volontariato, pubblicazioni — si aggiunge solo quando merita lo spazio.
+
+= More applications die here than anywhere else, because a typo in an email address is invisible to you and fatal.
+Qui muoiono più candidature che altrove, perché un refuso nell'email per te è invisibile ed è fatale.
+
+= Name, then city and country. No full street address; nobody posts letters, and it is a privacy risk on a document you email to strangers.
+Nome, poi città e Paese. Niente indirizzo completo: nessuno spedisce lettere, ed è un rischio per la privacy in un documento che invii a sconosciuti.
+
+= A phone number with a country code if you are applying internationally.
+Un numero di telefono con prefisso internazionale se ti candidi all'estero.
+
+= A professional email address. <1>firstname.lastname@</1> at any provider is fine. An address you made when you were fifteen is not.
+Un indirizzo email professionale. <1>nome.cognome@</1> con qualsiasi provider va bene. Un indirizzo creato a quindici anni no.
+
+= A LinkedIn URL, if the profile is current and matches your resume.
+Il link a LinkedIn, se il profilo è aggiornato e coerente con il CV.
+
+= A portfolio or GitHub link if the work is public and worth opening.
+Il link a portfolio o GitHub, se il lavoro è pubblico e merita di essere aperto.
+
+= Leave out date of birth, marital status, gender and a photo for US, UK, Canadian and Australian applications. In much of continental Europe, Latin America and Asia a photo is normal — there is a country-by-country breakdown in <1>should you put a photo on your resume</1>.
+Per candidature negli Stati Uniti, nel Regno Unito, in Canada e in Australia ometti data di nascita, stato civile, sesso e foto. In gran parte dell'Europa continentale, dell'America Latina e dell'Asia la foto è normale: trovi il dettaglio per Paese in <1>si deve mettere la foto nel CV</1>.
+
+= The default is reverse-chronological: experience first, most recent at the top. Use it unless you have a reason not to.
+La scelta standard è l'ordine cronologico inverso: prima l'esperienza, la più recente in cima. Usalo, a meno di avere un motivo per non farlo.
+
+= Reasons not to:
+I motivi per non farlo:
+
+= <1>You just graduated.</1> Education first, then projects. See <2>writing a resume with no experience</2>.
+<1>Ti sei appena laureato.</1> Prima la formazione, poi i progetti. Vedi <2>CV senza esperienza</2>.
+
+= <1>You are changing field.</1> A grouped skills section before employment lets a reader see relevant capability before they see irrelevant job titles. The Functional template is built for this.
+<1>Stai cambiando settore.</1> Una sezione di competenze raggruppate prima delle esperienze mostra le capacità pertinenti prima dei titoli non pertinenti. Il modello Funzionale è fatto per questo.
+
+= <1>You are applying academically.</1> A CV is a different document — see <2>resume vs CV</2>.
+<1>Ti candidi in ambito accademico.</1> Il CV accademico è un documento diverso: vedi <2>resume o CV</2>.
+
+= This is the section that decides the outcome, and it is where almost everyone writes a job description instead of a record of what they did.
+È la sezione che decide l'esito, ed è dove quasi tutti scrivono un mansionario invece di ciò che hanno fatto.
+
+= The shape of a good bullet
+La forma di un buon punto
+
+= <1>Result, action, scope.</1> The outcome comes first because the first four or five words are all a skimming reader is guaranteed to see.
+<1>Risultato, azione, dimensione.</1> Il risultato viene prima, perché chi scorre vede di sicuro solo le prime quattro o cinque parole.
+
+= Compare:
+Confronta:
+
+= Responsible for managing the company's social media accounts and creating content.
+Responsabile della gestione degli account social dell'azienda e della creazione di contenuti.
+
+= Grew Instagram from 4k to 31k followers in 14 months by shifting to short-form video, which became the second-largest source of trial signups.
+Instagram cresciuto da 4.000 a 31.000 follower in 14 mesi passando ai video brevi, diventati la seconda fonte di iscrizioni di prova.
+
+= Same job. The first tells you the duties, which the reader could have guessed from the job title. The second tells you what happened, how much, over what period, and why it mattered commercially.
+Stesso lavoro. Il primo elenca le mansioni, che si potevano intuire dal titolo. Il secondo dice cosa è successo, quanto, in quanto tempo e perché contava per l'azienda.
+
+= "I do not have numbers" is almost always untrue. You have:
+«Non ho numeri» è quasi sempre falso. Hai:
+
+= <1>Volume</1> — tickets, calls, accounts, users, transactions, articles, patients.
+<1>Volume</1> — ticket, chiamate, clienti, utenti, transazioni, articoli, pazienti.
+
+= <1>Money</1> — budget, revenue influenced, cost saved, contract values.
+<1>Denaro</1> — budget, ricavi influenzati, costi risparmiati, valore dei contratti.
+
+= <1>Time</1> — how long something took before and after you changed it.
+<1>Tempo</1> — quanto richiedeva una cosa prima e dopo il tuo intervento.
+
+= <1>People</1> — team size, people trained, stakeholders coordinated.
+<1>Persone</1> — dimensione del team, persone formate, stakeholder coordinati.
+
+= <1>Change</1> — any percentage, in either direction, that you moved.
+<1>Variazione</1> — qualsiasi percentuale, in entrambe le direzioni, che hai spostato tu.
+
+= If the exact figure is confidential, give the shape instead: "a seven-figure budget", "a team of eleven", "roughly a 30% reduction". Relative change is almost never sensitive.
+Se la cifra esatta è riservata, dai l'ordine di grandezza: «un budget a sette cifre», «un team di undici persone», «circa il 30% in meno». La variazione relativa non è quasi mai sensibile.
+
+= How much per role
+Quanto scrivere per ogni ruolo
+
+= Three to five bullets on your current role. Two or three on the one before. One or two on anything more than five or six years old. Nobody has been rejected for saying less about a job they left in 2016.
+Da tre a cinque punti per il ruolo attuale. Due o tre per il precedente. Uno o due per tutto ciò che ha più di cinque o sei anni. Nessuno è stato scartato per aver detto meno di un lavoro lasciato nel 2016.
+
+= If you did the same job at three companies, do not repeat the same bullets. Say the common part once, then what was different each time.
+Se hai fatto lo stesso lavoro in tre aziende, non ripetere gli stessi punti. Scrivi la parte comune una volta, poi cosa cambiava ogni volta.
+
+= Write it last, when you know what the resume says. Three or four lines, and it should do one of three jobs:
+Scrivilo per ultimo, quando sai cosa dice il CV. Tre o quattro righe, con uno di questi tre compiti:
+
+= <1>Position you</1> when your job titles do not describe your actual work.
+<1>Posizionarti</1> quando i titoli dei ruoli non descrivono il tuo lavoro reale.
+
+= <1>Explain a transition</1> when your history points one way and you are applying another.
+<1>Spiegare un passaggio</1> quando la storia punta da una parte e ti candidi altrove.
+
+= <1>Set level</1> when you are senior enough that the framing matters.
+<1>Fissare il livello</1> quando sei abbastanza senior perché la presentazione conti.
+
+= If none of those apply, you can leave it out and lose nothing.
+Se nessuno di questi vale, puoi ometterlo senza perdere nulla.
+
+= What it must not be: a list of adjectives. "Motivated, detail-oriented team player with excellent communication skills" describes nobody, so it describes you no better than anyone else. There are worked examples in <1>professional summary examples</1>.
+Cosa non deve essere: un elenco di aggettivi. «Motivato, attento ai dettagli, con spirito di squadra e ottime capacità comunicative» non descrive nessuno, quindi nemmeno te. Trovi esempi svolti negli <1>esempi di profilo professionale</1>.
+
+= One long list of thirty items makes the reader guess what you are actually good at. Group into three or four categories and put the strongest first.
+Un unico elenco di trenta voci costringe a indovinare in cosa sei bravo. Raggruppale in tre o quattro categorie e metti prima le più forti.
+
+= Two rules:
+Due regole:
+
+= <1>Only list what you would be happy to be interviewed on.</1> Everything in that section is an invitation.
+<1>Elenca solo ciò su cui affronteresti volentieri un colloquio.</1> Ogni voce di quella sezione è un invito.
+
+= <1>No self-ratings.</1> Four stars out of five at Excel is unverifiable and slightly odd. Name the tool.
+<1>Niente voti a te stesso.</1> Quattro stelle su cinque in Excel non sono verificabili e suonano strane. Nomina lo strumento.
+
+= Once you have a few years of work, this is three lines: degree, institution, dates. Drop your grade unless it is strong or you are early career. Drop secondary school entirely once you have a degree.
+Dopo qualche anno di lavoro bastano tre righe: titolo, ateneo, date. Togli il voto, a meno che sia alto o tu sia agli inizi. Togli del tutto le superiori quando hai una laurea.
+
+= Early career it does more work: relevant modules, dissertation title with a result, a cohort rank if it is good.
+A inizio carriera fa di più: esami pertinenti, titolo della tesi con un risultato, posizione in graduatoria se è buona.
+
+= Read the posting and note the exact phrases it uses for the things you have done. If it says "stakeholder management", use that, not "worked with people across the business". Both parsing software and human readers match on vocabulary.
+Leggi l'annuncio e annota le espressioni esatte che usa per ciò che hai fatto. Se dice «gestione degli stakeholder», usa quella e non «ho lavorato con persone di tutta l'azienda». Software e persone confrontano il lessico.
+
+= Spell out an acronym once — "Search Engine Optimisation (SEO)" — then use whichever form the posting uses.
+Scrivi una volta la forma estesa di un acronimo — «ottimizzazione per i motori di ricerca (SEO)» — poi usa la forma dell'annuncio.
+
+= What not to do: paste a keyword list at the bottom, or hide white text. Both are detectable and both end the application when a person looks. More on this in <1>resume keywords</1>.
+Cosa non fare: incollare un elenco di parole chiave in fondo o nascondere testo bianco. Entrambi si scoprono e chiudono la candidatura appena guarda una persona. Altro in <1>parole chiave nel CV</1>.
+
+= With the content written you know how much you have, so the choice is easy.
+Con i contenuti scritti sai quanto materiale hai, quindi la scelta è facile.
+
+= <1>A person will read it first</1> — an agency, a studio, a startup, a referral. Use a designed layout; it buys you goodwill. See the <2>modern</2> and <3>creative</3> collections.
+<1>Lo leggerà prima una persona</1> — agenzia, studio, startup, segnalazione. Usa un layout curato: ti fa guadagnare simpatia. Vedi le raccolte <2>moderni</2> e <3>creativi</3>.
+
+= <1>Software screens first</1> — a large-company portal, a high-volume graduate scheme. Use a single column and standard headings. See <2>ATS resume templates</2>.
+<1>Lo filtra prima un software</1> — il portale di una grande azienda, un graduate program molto affollato. Usa una colonna e titoli standard. Vedi i <2>modelli di CV per ATS</2>.
+
+= <1>You cannot tell.</1> Send the plain one. It costs you a little and risks nothing.
+<1>Non puoi saperlo.</1> Invia quello semplice. Ti costa poco e non rischia nulla.
+
+= Since your content is stored separately from the design in the builder, keeping both versions is a single click rather than two documents to maintain.
+Poiché qui i contenuti sono separati dalla grafica, tenere entrambe le versioni è un clic e non due documenti da aggiornare.
+
+= One page early career and for most industry roles. Two once you have several roles worth real detail. Longer only for academic CVs and federal applications.
+Una pagina a inizio carriera e per la maggior parte dei ruoli. Due quando hai diversi ruoli che meritano dettagli. Di più solo per CV accademici e candidature federali.
+
+= The failure is not length, it is what fills it. A second page of quantified work is fine; a second page of skills lists, hobbies and "references available on request" is worse than a tight single page. More in <1>how long should a resume be</1>.
+Il problema non è la lunghezza, ma ciò che la riempie. Una seconda pagina di lavoro misurato va bene; una fatta di competenze, hobby e «referenze disponibili su richiesta» è peggio di una sola pagina densa. Altro in <1>quanto deve essere lungo un CV</1>.
+
+= Six things, in this order. It takes about five minutes.
+Sei cose, in quest'ordine. Richiede circa cinque minuti.
+
+= <1>Read it out loud.</1> You will hear the awkward phrasing you cannot see.
+<1>Leggilo ad alta voce.</1> Sentirai le frasi goffe che non riesci a vedere.
+
+= <1>Check every date.</1> Overlaps and gaps you did not intend are the most commonly spotted error.
+<1>Controlla ogni data.</1> Sovrapposizioni e vuoti involontari sono l'errore notato più spesso.
+
+= <1>Check the company names.</1> Sending a resume that still mentions tailoring for a different employer is a real and common way to lose an application.
+<1>Controlla i nomi delle aziende.</1> Inviare un CV che cita ancora un'altra azienda è un modo reale e comune di perdere una candidatura.
+
+= <1>Do the paste test.</1> Copy the whole PDF, paste it into a plain text editor, read the order. That is roughly what a parser sees.
+<1>Fai la prova dell'incolla.</1> Copia tutto il PDF, incollalo in un editor di testo semplice, leggi l'ordine. È più o meno ciò che vede un software.
+
+= <1>Name the file properly.</1> <2>firstname-lastname-resume.pdf</2>. That filename is what sits in a recruiter's inbox.
+<1>Dai al file il nome giusto.</1> <2>nome-cognome-cv.pdf</2>. È il nome che resta nella posta del recruiter.
+
+= <1>Have someone else read it.</1> Ideally someone who does not know your work, because they will find the assumptions you cannot see.
+<1>Fallo leggere a qualcun altro.</1> Meglio se non conosce il tuo lavoro, perché troverà i sottintesi che tu non vedi.
+
+= To be blunt about where not to spend your time:
+Per essere chiari su dove non perdere tempo:
+
+= <1>The font.</1> Any common, readable typeface is fine.
+<1>Il carattere.</1> Qualsiasi carattere comune e leggibile va bene.
+
+= <1>Whether it says "Work Experience" or "Professional Experience".</1> Both are standard.
+<1>Scrivere «Esperienze lavorative» o «Esperienze professionali».</1> Sono entrambi standard.
+
+= <1>A single line over one page.</1> Cut a word from a bullet and move on.
+<1>Una sola riga oltre la pagina.</1> Togli una parola da un punto e vai avanti.
+
+= <1>Fancy PDF metadata.</1> Nobody looks.
+<1>Metadati elaborati nel PDF.</1> Non li guarda nessuno.
+
+= <1>Your address.</1> Nobody posts letters.
+<1>Il tuo indirizzo.</1> Nessuno spedisce lettere.
+
+= Spend the time you save on turning duties into results. That change improves a resume more than every formatting decision combined.
+Usa il tempo risparmiato per trasformare le mansioni in risultati. Migliora il CV più di tutte le scelte grafiche messe insieme.
+
+= Skip the blank page
+Salta la pagina bianca
+
+= Eighty templates with the structure already set. Fill it in, watch it update, download the PDF.
+Ottanta modelli con la struttura già pronta. Compilalo, guardalo aggiornarsi, scarica il PDF.
+
+= How ATS Software Actually Reads Your Resume | ResumeElite
+Come gli ATS leggono davvero il tuo CV | ResumeElite
+
+= What an applicant tracking system really does with your resume, which formatting choices break parsing, and the twenty-second test that catches almost every problem.
+Cosa fa davvero un ATS con il tuo CV, quali scelte di formattazione rompono la lettura e la prova di venti secondi che scopre quasi ogni problema.
+
+= Do ATS systems automatically reject resumes?
+Gli ATS scartano i CV in automatico?
+
+= Almost never automatically. Most systems parse and rank, and a human decides. Knockout questions on the application form -- work authorisation, a required licence -- do auto-reject, but those are form answers rather than anything in your resume.
+Quasi mai. La maggior parte legge e ordina, poi decide una persona. Le domande eliminatorie del modulo — permesso di lavoro, una licenza richiesta — scartano in automatico, ma sono risposte al modulo e non qualcosa nel CV.
+
+= What percentage of resumes get rejected by ATS?
+Che percentuale di CV viene scartata dagli ATS?
+
+= The widely repeated 75% figure has no reliable source. What is well documented is that most applications are never read closely, because recruiters skim a ranked list and stop when they have enough candidates.
+Il 75% ripetuto ovunque non ha una fonte affidabile. È invece ben documentato che la maggior parte delle candidature non viene mai letta con attenzione, perché i recruiter scorrono un elenco ordinato e si fermano quando hanno abbastanza candidati.
+
+= Does an ATS read PDFs?
+Un ATS legge i PDF?
+
+= Yes. Every mainstream system parses PDF text reliably. The old advice to always send Word is out of date. What does fail is a PDF that contains an image of text rather than text.
+Sì. Tutti i sistemi diffusi leggono bene il testo dei PDF. Il vecchio consiglio di inviare sempre Word è superato. A fallire è un PDF che contiene l'immagine di un testo invece del testo.
+
+= Should I put keywords in white text to beat the ATS?
+Conviene mettere parole chiave in bianco per battere l'ATS?
+
+= No. It is trivially detectable by pasting the document as plain text, and when a recruiter finds it the application ends. It is one of the few things that gets a candidate blacklisted.
+No. Si scopre subito incollando il documento come testo semplice, e quando il recruiter lo trova la candidatura finisce. È una delle poche cose che mettono un candidato in lista nera.
+
+= What an ATS is
+Cos'è un ATS
+
+= The five stages
+Le cinque fasi
+
+= Where parsing actually breaks
+Dove si rompe davvero la lettura
+
+= What does not break it
+Cosa non la rompe
+
+= The twenty-second test
+La prova dei venti secondi
+
+= About keyword scoring
+Sul punteggio delle parole chiave
+
+= What actually gets you through
+Cosa ti fa davvero passare
+
+= Practical setup
+Organizzazione pratica
+
+= Applicant tracking systems have a reputation as robot gatekeepers rejecting three quarters of applicants on a technicality. That is mostly wrong, and the wrongness matters — because it sends people optimising for the wrong thing.
+Gli ATS hanno fama di robot guardiani che scartano tre quarti dei candidati per un cavillo. È in gran parte falso, e l'errore conta, perché spinge a ottimizzare la cosa sbagliata.
+
+= Here is what actually happens.
+Ecco cosa succede davvero.
+
+= It is a database with a workflow attached. Its main job is not filtering you out; it is stopping a company from losing track of two thousand applications. It stores candidates, records who reviewed what, sends the templated emails, and keeps an audit trail so the company can prove it recruited lawfully.
+È un database con un flusso di lavoro. Il suo compito principale non è filtrarti, ma evitare che un'azienda perda traccia di duemila candidature. Conserva i candidati, registra chi ha valutato cosa, invia le email standard e tiene traccia di tutto perché l'azienda possa dimostrare di aver selezionato nel rispetto della legge.
+
+= Parsing your resume into structured fields is one feature of that, and ranking is another. Neither is usually the thing that decides your application.
+Leggere il CV in campi strutturati è una funzione, ordinare i candidati un'altra. Di solito nessuna delle due decide la tua candidatura.
+
+= The systems you will actually encounter: Workday, Taleo (Oracle), Greenhouse, Lever, iCIMS, SuccessFactors (SAP), Ashby, BambooHR. They differ enormously in parsing quality.
+I sistemi che incontrerai davvero: Workday, Taleo (Oracle), Greenhouse, Lever, iCIMS, SuccessFactors (SAP), Ashby, BambooHR. La qualità di lettura varia enormemente.
+
+= <1>1. Upload and text extraction.</1> The system pulls a plain text layer out of your file. A normal PDF has one. A scanned or image-based PDF does not, and this is where resumes genuinely disappear.
+<1>1. Caricamento ed estrazione del testo.</1> Il sistema ricava dal file uno strato di testo semplice. Un PDF normale lo ha. Uno scansionato o fatto di immagini no, ed è qui che i CV spariscono davvero.
+
+= <1>2. Parsing into fields.</1> It tries to work out which text is your name, which is an employer, which is a date range. It does this with a mix of pattern matching and section-heading detection. This is the fragile step.
+<1>2. Suddivisione in campi.</1> Prova a capire quale testo è il tuo nome, quale l'azienda, quale un periodo. Lo fa combinando schemi e riconoscimento dei titoli di sezione. È la fase fragile.
+
+= <1>3. Deduplication.</1> It checks whether you have applied before, and often surfaces your previous application to the recruiter. Applying to the same company with two different job titles for the same role is visible.
+<1>3. Ricerca dei duplicati.</1> Controlla se ti sei già candidato e spesso mostra al recruiter la candidatura precedente. Candidarti alla stessa azienda con due titoli diversi per lo stesso ruolo si vede.
+
+= <1>4. Ranking or scoring.</1> Some systems score against the requisition. Many do not, or the employer has not configured it. Where it exists it is usually keyword overlap plus years of experience, not an assessment of quality.
+<1>4. Ordinamento o punteggio.</1> Alcuni sistemi assegnano un punteggio rispetto alla posizione. Molti no, o l'azienda non l'ha configurato. Dove c'è, di solito è sovrapposizione di parole chiave più anni di esperienza, non un giudizio di qualità.
+
+= <1>5. A human opens a list.</1> This is the actual gate. A recruiter sees a sortable list and starts reading from the top. They stop when they have enough people to call.
+<1>5. Una persona apre un elenco.</1> Questo è il vero cancello. Il recruiter vede un elenco ordinabile e inizia a leggere dall'alto. Si ferma quando ha abbastanza persone da chiamare.
+
+= That last point is the one worth internalising. You are usually not fighting an algorithm. You are fighting for position in a list that a tired person reads the top of.
+Quest'ultimo punto è quello da ricordare. Di solito non combatti un algoritmo. Combatti per un posto in un elenco di cui una persona stanca legge la cima.
+
+= Not fonts. Not the word "Résumé" with an accent. These:
+Non i caratteri. Non la parola «Résumé» con l'accento. Queste:
+
+= Multi-column layouts
+Layout a più colonne
+
+= The big one. A parser reading a two-column page has to work out whether text flows down column one then down column two, or across each visual line. Good parsers get it right. Weak ones read across, so a skills sidebar interleaves into your job history:
+Il problema principale. Davanti a due colonne il software deve capire se il testo scende nella prima e poi nella seconda, o attraversa ogni riga. Quelli buoni ci riescono. Quelli deboli leggono in orizzontale, e una barra di competenze si mescola alle esperienze:
+
+= Python Senior Engineer SQL Northwind Analytics Docker 2021 - Present
+Python Sviluppatore senior SQL Northwind Analytics Docker 2021 - Oggi
+
+= comes out as:
+diventa:
+
+= Your employer and your skills are now the same sentence. Nothing here is recoverable — the ATS has no way to know it went wrong.
+Azienda e competenze ora sono la stessa frase. Non si recupera nulla: l'ATS non ha modo di sapere di aver sbagliato.
+
+= Text inside images
+Testo nelle immagini
+
+= Your name as a logo, a skills chart, a headshot with your title baked in. The parser sees an image and moves on. If your name is only in an image, you are a nameless record.
+Il nome come logo, un grafico delle competenze, un ritratto con la qualifica incorporata. Il software vede un'immagine e prosegue. Se il nome è solo lì, sei una scheda senza nome.
+
+= Layout tables
+Tabelle di impaginazione
+
+= A table used to align dates and titles often parses row-first, which separates a role from its employer. Visually identical to a properly laid out block, and completely different underneath.
+Una tabella usata per allineare date e ruoli viene spesso letta per righe, separando il ruolo dall'azienda. Visivamente identica a un blocco ben composto, completamente diversa sotto.
+
+= Headers and footers
+Intestazioni e piè di pagina
+
+= Many parsers skip them. If your phone number lives only in the document header, it may be the one thing that never gets captured.
+Molti software li saltano. Se il telefono è solo nell'intestazione, potrebbe essere l'unica cosa mai registrata.
+
+= Non-standard section headings
+Titoli di sezione non standard
+
+= "Where I've Been" instead of "Work Experience" means the parser cannot classify the block underneath. It might guess. It might not.
+«Dove sono stato» al posto di «Esperienze lavorative» impedisce al software di classificare il blocco sotto. Forse indovina. Forse no.
+
+= Dates in inconsistent formats
+Date in formati diversi
+
+= <1>Jan 2018 - Mar 2021</1> in one entry and <2>2021-Present</2> in the next makes it harder to compute total experience, which is exactly the field a ranking filter uses.
+<1>Gen 2018 - Mar 2021</1> in una voce e <2>2021-Oggi</2> nella successiva rendono più difficile calcolare l'esperienza totale, cioè proprio il campo usato da un filtro.
+
+= Worth saying explicitly, because a lot of advice is superstition:
+Vale la pena dirlo chiaramente, perché molti consigli sono superstizione:
+

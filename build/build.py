@@ -25,6 +25,7 @@ sys.path.insert(0, HERE)
 import mdlite                                    # noqa: E402
 import sitecfg as S                              # noqa: E402
 import content                                   # noqa: E402
+import i18n                                      # noqa: E402
 
 
 # --------------------------------------------------------------------------- io
@@ -698,7 +699,8 @@ def build_template_pages():
 
 
 # ------------------------------------------------------------------- crawl files
-def build_sitemap():
+def site_urls():
+    """Every indexable English page as (path, priority, change frequency)."""
     urls = [("/", "1.0", "weekly"), ("/blog/", "0.9", "weekly")]
     urls += [(c["path"], "0.9", "monthly") for c in content.CATEGORIES]
     urls += [(p["path"], "0.8", "monthly") for p in content.POSTS]
@@ -706,6 +708,11 @@ def build_sitemap():
     urls += [("/about.html", "0.5", "yearly"), ("/contact.html", "0.5", "yearly"),
              ("/privacy.html", "0.3", "yearly"), ("/cookies.html", "0.3", "yearly"),
              ("/terms.html", "0.3", "yearly"), ("/disclaimer.html", "0.3", "yearly")]
+    return urls
+
+
+def build_sitemap():
+    urls = site_urls()
 
     # Image sitemap entries: the static template previews each page shows.
     images = {"/": [t[0] for t in S.TEMPLATES]}
@@ -714,28 +721,40 @@ def build_sitemap():
     for t in content.TEMPLATE_PAGES:
         images[t["path"]] = [t["id"]] + list(t["alternatives"])
 
-    def image_tags(path):
+    def image_tags(path, lang):
         out = ""
         for tid in images.get(path, []):
             if has_thumb(tid):
+                src = thumb_url(tid) if lang == "en" else i18n.local_images(thumb_url(tid), lang)
                 out += ("\n    <image:image><image:loc>%s%s</image:loc></image:image>"
-                        % (S.SITE, thumb_url(tid)))
+                        % (S.SITE, src))
         return out
+
+    langs = ["en"] + i18n.LANGS
+
+    def alternates(path):
+        out = "".join('\n    <xhtml:link rel="alternate" hreflang="%s" href="%s%s" />'
+                      % (l, S.SITE, i18n.lang_href(path, l)) for l in langs)
+        return out + ('\n    <xhtml:link rel="alternate" hreflang="x-default" href="%s%s" />'
+                      % (S.SITE, path))
 
     body = "".join('''
   <url>
     <loc>%s%s</loc>
     <lastmod>%s</lastmod>
     <changefreq>%s</changefreq>
-    <priority>%s</priority>%s
-  </url>''' % (S.SITE, path, S.TODAY, freq, pri, image_tags(path)) for path, pri, freq in urls)
+    <priority>%s</priority>%s%s
+  </url>''' % (S.SITE, i18n.lang_href(path, lang), S.TODAY, freq, pri, alternates(path),
+                image_tags(path, lang))
+                   for lang in langs for path, pri, freq in urls)
 
     write("sitemap.xml", '''<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">%s
 </urlset>
 ''' % body)
-    return len(urls)
+    return len(urls) * len(langs)
 
 
 def build_rss():
@@ -867,6 +886,7 @@ def main():
     build_manifest()
     build_ads_txt()
     touched, found = sync_chrome()
+    i18n.build([u[0] for u in site_urls()] + ["/editor.html"])
 
     print("categories      %d" % len(cats))
     print("blog pages      %d" % len(blog))

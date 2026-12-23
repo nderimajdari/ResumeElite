@@ -1,0 +1,528 @@
+= Privacy Policy — ResumeElite
+Informativa sulla privacy | ResumeElite
+
+= Read the Privacy Policy for ResumeElite. Understand how we use local storage to keep your resume data private, cookie disclosures, and Google AdSense guidelines.
+Leggi l'informativa sulla privacy di ResumeElite: come l'archiviazione locale mantiene privato il tuo CV, quali cookie si usano e Google AdSense.
+
+= ResumeElite Privacy Policy
+Informativa sulla privacy di ResumeElite
+
+= Privacy Policy
+Informativa sulla privacy
+
+= ResumeElite (“we”, “us”) operates <1>https://resume-elite.com</1>. This policy explains what data the site handles, what it deliberately does not handle, and the choices available to you.
+ResumeElite («noi») gestisce <1>https://resume-elite.com</1>. Questa informativa spiega quali dati tratta il sito, quali volutamente non tratta e le scelte a tua disposizione.
+
+= The short version: <1>your resume content never reaches us.</1> It is written and stored entirely inside your own browser. The only data that leaves your device is the ordinary web traffic every site receives, plus advertising and analytics cookies you have consented to.
+In breve: <1>i contenuti del tuo CV non ci arrivano mai.</1> Sono scritti e salvati interamente nel tuo browser. Gli unici dati che lasciano il dispositivo sono il normale traffico web che ogni sito riceve, più i cookie pubblicitari e statistici a cui hai acconsentito.
+
+= Questions or a data request: use the <1>contact page</1>.
+Domande o richieste sui dati: usa la <1>pagina contatti</1>.
+
+= 1. Your resume data stays in your browser
+1. I dati del CV restano nel tuo browser
+
+= Unlike conventional online resume builders, ResumeElite has no user accounts and no resume database. <1>We do not transmit, collect, or store the personal information or text you enter into your resume.</1>
+A differenza dei comuni strumenti online per il CV, ResumeElite non ha account utente né un database di CV. <1>Non trasmettiamo, raccogliamo o conserviamo i dati personali o il testo che inserisci nel CV.</1>
+
+= Everything you type into the builder — your name, contact details, employment history, education, photo — is saved locally in your browser using the HTML5 Local Storage API, under the key <1>rf_state</1>. It stays on your device. It is not sent to a server, not backed up by us, and not visible to us.
+Tutto ciò che scrivi nell'editor (nome, contatti, esperienze, formazione, foto) è salvato localmente nel browser con HTML5 Local Storage, sotto la chiave <1>rf_state</1>. Resta sul tuo dispositivo. Non viene inviato a un server, non ne facciamo copie e non possiamo vederlo.
+
+= Practical consequences worth understanding:
+Conseguenze pratiche da conoscere:
+
+= <1>Only you can recover it.</1> If you clear your browser storage, use a different browser, or switch devices, your draft will not be there. There is no “forgot password” because there is no account.
+<1>Solo tu puoi recuperarlo.</1> Se cancelli l'archiviazione, usi un altro browser o cambi dispositivo, la bozza non ci sarà. Non esiste «password dimenticata» perché non c'è un account.
+
+= <1>Anyone with access to your device profile can see it.</1> On a shared or public computer, clear the data when you finish.
+<1>Chiunque acceda al profilo del dispositivo può vederlo.</1> Su un computer condiviso o pubblico, cancella i dati quando hai finito.
+
+= <1>To erase it,</1> click the delete (bin) button in the editor toolbar, or clear site data for resume-elite.com in your browser settings. Both remove it immediately and permanently.
+<1>Per cancellarlo,</1> clicca il pulsante di eliminazione (cestino) nella barra dell'editor, oppure cancella i dati di resume-elite.com nelle impostazioni del browser. Entrambi lo rimuovono subito e per sempre.
+
+= PDF generation also happens entirely in your browser. Your resume is never uploaded in order to be exported.
+Anche il PDF si genera interamente nel browser. Il CV non viene mai caricato per essere esportato.
+
+= 2. Cookies and similar technologies
+2. Cookie e tecnologie simili
+
+= We group what the site uses into three categories.
+Raggruppiamo ciò che il sito usa in tre categorie.
+
+= Strictly necessary
+Strettamente necessari
+
+= Local Storage entries that make the product work: your resume draft (<1>rf_state</1>) and your cookie choice (<2>re_consent_v1</2>). These are not used for tracking, are never shared, and cannot be switched off without breaking the builder.
+Voci di Local Storage che fanno funzionare il prodotto: la bozza del CV (<1>rf_state</1>) e la scelta sui cookie (<2>re_consent_v1</2>). Non servono al tracciamento, non vengono mai condivise e non si possono disattivare senza rompere l'editor.
+
+= Advertising
+Pubblicità
+
+= If you consent, Google AdSense sets cookies to select and measure ads. This is what keeps the site free to use with no paywall on download.
+Se acconsenti, Google AdSense imposta cookie per selezionare e misurare gli annunci. È ciò che mantiene il sito gratuito, senza pagamento per il download.
+
+= Analytics
+Statistiche
+
+= If you consent, we may use Google Analytics 4 with IP anonymisation to count pageviews and see which guides are read. We do not use it to build profiles of individuals.
+Se acconsenti, possiamo usare Google Analytics 4 con anonimizzazione dell'IP per contare le visualizzazioni e capire quali guide vengono lette. Non lo usiamo per creare profili di singole persone.
+
+= Full detail, including cookie names and lifetimes, is on the <1>cookie policy</1> page.
+Tutti i dettagli, compresi nomi e durata dei cookie, sono nell'<1>informativa sui cookie</1>.
+
+= 3. Your consent choice, and how to change it
+3. Il tuo consenso e come cambiarlo
+
+= Advertising and analytics cookies are set to <1>denied by default</1> before anything loads. No advertising or analytics script runs until you choose to allow it.
+I cookie pubblicitari e statistici sono <1>negati per impostazione predefinita</1> prima che si carichi qualsiasi cosa. Nessuno script pubblicitario o statistico viene eseguito finché non lo consenti.
+
+= You can change your mind at any time:
+Puoi cambiare idea in qualsiasi momento:
+
+= Select <1>Cookie settings</1> in the footer of any page.
+Seleziona <1>Impostazioni dei cookie</1> in fondo a qualsiasi pagina.
+
+= Or clear site data for resume-elite.com, which resets the choice entirely.
+Oppure cancella i dati di resume-elite.com, il che azzera del tutto la scelta.
+
+= Your choice is remembered for up to 13 months, after which we ask again.
+La scelta viene ricordata fino a 13 mesi, poi la chiediamo di nuovo.
+
+= If you are in the EEA, the UK or Switzerland, consent for advertising is collected through a Google-certified consent management platform, and your choices there are passed to Google and its advertising partners.
+Se ti trovi nel SEE, nel Regno Unito o in Svizzera, il consenso alla pubblicità è raccolto tramite una piattaforma certificata da Google, e le scelte vengono trasmesse a Google e ai suoi partner pubblicitari.
+
+= 4. Advertising and Google AdSense
+4. Pubblicità e Google AdSense
+
+= We use Google AdSense to display advertising. In connection with that:
+Usiamo Google AdSense per mostrare pubblicità. A questo proposito:
+
+= Google, as a third-party vendor, uses cookies to serve ads on this site.
+Google, come fornitore terzo, usa cookie per pubblicare annunci su questo sito.
+
+= Google’s use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and other sites on the internet.
+L'uso dei cookie pubblicitari consente a Google e ai suoi partner di mostrarti annunci in base alla tua visita a questo e ad altri siti su internet.
+
+= You can opt out of personalised advertising at <1>Google Ads Settings</1>.
+Puoi disattivare la pubblicità personalizzata in <1>Google Ads Settings</1>.
+
+= You can opt out of third-party vendor cookies more broadly at <1>aboutads.info</1> or <2>Your Online Choices</2> (Europe).
+Puoi disattivare più in generale i cookie di fornitori terzi su <1>aboutads.info</1> o <2>Your Online Choices</2> (Europa).
+
+= Google’s own practices are described in its <1>advertising and privacy notice</1>.
+Le pratiche di Google sono descritte nella sua <1>informativa su pubblicità e privacy</1>.
+
+= Third-party ad servers use technology in the ads that appear here which is sent directly to your browser. They automatically receive your IP address when this happens. We have no access to or control over cookies set by third-party advertisers, and this policy does not cover their practices.
+I server pubblicitari di terzi usano, negli annunci mostrati qui, tecnologie inviate direttamente al tuo browser. In quel momento ricevono automaticamente il tuo indirizzo IP. Non abbiamo accesso né controllo sui cookie impostati da inserzionisti terzi, e questa informativa non copre le loro pratiche.
+
+= <1>We never send your resume content to an advertising partner.</1> Ads are contextual to the page and to Google’s own signals, not to anything you have typed into the builder.
+<1>Non inviamo mai i contenuti del tuo CV a un partner pubblicitario.</1> Gli annunci dipendono dalla pagina e dai segnali di Google, non da ciò che hai scritto nell'editor.
+
+= 5. Server logs
+5. Log del server
+
+= The site is served as static files by our hosting provider, which keeps standard access logs: IP address, browser and device type, referring page, and date and time. This is ordinary web-server behaviour, used for security and to diagnose faults. We do not combine these logs with any other data to identify you.
+Il sito è servito come file statici dal nostro fornitore di hosting, che conserva i normali log di accesso: indirizzo IP, tipo di browser e dispositivo, pagina di provenienza, data e ora. È il comportamento comune dei server web, usato per sicurezza e diagnosi dei guasti. Non combiniamo questi log con altri dati per identificarti.
+
+= 6. Data we never ask for
+6. Dati che non chiediamo mai
+
+= To be explicit, because it is unusual: we do not operate user accounts, we do not ask for an email address to use the builder, we do not require payment details, we do not run a newsletter, and we do not sell, rent or trade personal data. If you email us through the contact page, we hold that message only in order to reply to it.
+Per chiarezza, perché è insolito: non abbiamo account utente, non chiediamo un'email per usare l'editor, non richiediamo dati di pagamento, non inviamo newsletter e non vendiamo, affittiamo o scambiamo dati personali. Se ci scrivi dalla pagina contatti, conserviamo il messaggio solo per risponderti.
+
+= 7. Your rights under the GDPR
+7. I tuoi diritti secondo il GDPR
+
+= If you are in the EEA or the UK, you have the rights below. Because your resume is stored on your own device, most of them are things you can exercise directly and instantly:
+Se ti trovi nel SEE o nel Regno Unito hai i diritti elencati sotto. Poiché il CV è salvato sul tuo dispositivo, quasi tutti puoi esercitarli direttamente e subito:
+
+= <1>Access</1> — your data is visible in the editor at all times.
+<1>Accesso</1> — i tuoi dati sono sempre visibili nell'editor.
+
+= <1>Rectification</1> — edit any field in the builder.
+<1>Rettifica</1> — modifica qualsiasi campo nell'editor.
+
+= <1>Erasure</1> — the delete button in the editor, or clearing site data, removes it permanently.
+<1>Cancellazione</1> — il pulsante di eliminazione nell'editor, o la cancellazione dei dati del sito, li rimuove per sempre.
+
+= <1>Portability</1> — export your resume as a PDF at any time, free.
+<1>Portabilità</1> — esporta il CV in PDF quando vuoi, gratis.
+
+= <1>Withdraw consent</1> — Cookie settings in the footer of any page.
+<1>Revoca del consenso</1> — Impostazioni dei cookie in fondo a qualsiasi pagina.
+
+= <1>Object and restrict</1> — contact us and we will act on the request.
+<1>Opposizione e limitazione</1> — contattaci e daremo seguito alla richiesta.
+
+= <1>Complain</1> — you may lodge a complaint with your national data protection authority.
+<1>Reclamo</1> — puoi presentare un reclamo all'autorità nazionale per la protezione dei dati.
+
+= Our lawful basis for advertising and analytics cookies is your consent. For server logs it is legitimate interest in operating and securing the site.
+La base giuridica per i cookie pubblicitari e statistici è il tuo consenso. Per i log del server è il legittimo interesse a gestire e proteggere il sito.
+
+= 8. Your rights under the CCPA/CPRA
+8. I tuoi diritti secondo CCPA/CPRA
+
+= If you are a California resident: we do not sell or share personal information as those terms are defined by the CCPA/CPRA, and we do not collect the categories of personal information that would require a disclosure report, because resume content is never transmitted to us. You retain the right to know, to delete and to non-discrimination, and you can exercise the first two through the editor itself or by contacting us.
+Se risiedi in California: non vendiamo né condividiamo informazioni personali secondo le definizioni di CCPA/CPRA e non raccogliamo le categorie che richiederebbero un rapporto di divulgazione, perché i contenuti del CV non ci vengono mai trasmessi. Mantieni il diritto di sapere, di cancellare e di non essere discriminato, e puoi esercitare i primi due dall'editor stesso o contattandoci.
+
+= Advertising cookies may still constitute “sharing” for cross-context behavioural advertising under California law. Selecting <1>Reject non-essential</1> in the cookie banner, or <2>Cookie settings</2> in the footer, is how you opt out.
+I cookie pubblicitari possono comunque costituire «condivisione» per pubblicità comportamentale tra contesti diversi secondo la legge californiana. Selezionare <1>Rifiuta i non essenziali</1> nel banner dei cookie, o <2>Impostazioni dei cookie</2> in fondo alla pagina, è il modo per opporsi.
+
+= 9. Data retention
+9. Conservazione dei dati
+
+= We retain nothing you enter, because we never receive it. Your local draft persists on your device until you delete it. Your consent choice is stored for up to 13 months. Hosting access logs are retained by our provider on their standard schedule, typically a few weeks.
+Non conserviamo nulla di ciò che inserisci, perché non lo riceviamo mai. La bozza locale resta sul dispositivo finché non la elimini. La scelta sul consenso è salvata fino a 13 mesi. I log di hosting sono conservati dal fornitore secondo i suoi tempi standard, di solito alcune settimane.
+
+= 10. International transfers
+10. Trasferimenti internazionali
+
+= The site is served from a global content delivery network, so static files may be delivered from a server near you. Google, as our advertising and analytics provider, may process data outside your country under its own safeguards, described in its privacy policy.
+Il sito è servito da una rete globale di distribuzione, quindi i file statici possono arrivare da un server vicino a te. Google, come nostro fornitore di pubblicità e statistiche, può trattare dati fuori dal tuo Paese con le proprie garanzie, descritte nella sua informativa.
+
+= 11. Children
+11. Minori
+
+= The site is not directed at children under 13, and we do not knowingly collect personal information from them. Because no personal information is transmitted to us at all, the practical risk is low. If you believe a child has provided information through the contact form, contact us and we will delete it.
+Il sito non è rivolto a minori di 13 anni e non raccogliamo consapevolmente i loro dati personali. Poiché non ci viene trasmesso alcun dato personale, il rischio pratico è basso. Se pensi che un minore abbia fornito dati tramite il modulo di contatto, scrivici e li cancelleremo.
+
+= 12. Third-party services we load
+12. Servizi di terzi che carichiamo
+
+= <1>Google Fonts</1> (fonts.googleapis.com, fonts.gstatic.com) — typefaces.
+<1>Google Fonts</1> (fonts.googleapis.com, fonts.gstatic.com) — caratteri.
+
+= <1>Google AdSense</1> (pagead2.googlesyndication.com) — advertising, after consent.
+<1>Google AdSense</1> (pagead2.googlesyndication.com) — pubblicità, dopo il consenso.
+
+= <1>Google Analytics</1> (googletagmanager.com) — analytics, after consent.
+<1>Google Analytics</1> (googletagmanager.com) — statistiche, dopo il consenso.
+
+= <1>cdnjs</1> (cdnjs.cloudflare.com) — the PDF export libraries, loaded in the editor only.
+<1>cdnjs</1> (cdnjs.cloudflare.com) — le librerie per esportare il PDF, solo nell'editor.
+
+= Each of these receives your IP address as a technical necessity of delivering a file to your browser.
+Ognuno di questi riceve il tuo indirizzo IP, per necessità tecnica di consegnare un file al browser.
+
+= 13. Changes to this policy
+13. Modifiche a questa informativa
+
+= If this policy changes materially we will update the date at the top of the page. Continued use of the site after a change means you accept the revised policy.
+Se l'informativa cambia in modo sostanziale aggiorneremo la data in cima alla pagina. Continuare a usare il sito dopo una modifica significa accettare la versione aggiornata.
+
+= 14. Contact
+14. Contatti
+
+= For any privacy question or data request, use the <1>contact page</1>. We aim to respond within 30 days.
+Per ogni domanda sulla privacy o richiesta sui dati usa la <1>pagina contatti</1>. Cerchiamo di rispondere entro 30 giorni.
+
+= Cookie Policy — ResumeElite
+Informativa sui cookie | ResumeElite
+
+= What ResumeElite stores in your browser and why: strictly necessary local storage, and advertising and analytics cookies that only load after you consent.
+Cosa salva ResumeElite nel tuo browser e perché: archiviazione locale necessaria, e cookie pubblicitari e statistici solo dopo il tuo consenso.
+
+= ResumeElite Cookie Policy
+Informativa sui cookie di ResumeElite
+
+= Exactly what is stored in your browser, and how to change your choice.
+Cosa viene salvato esattamente nel tuo browser e come cambiare scelta.
+
+= Cookie Policy
+Informativa sui cookie
+
+= This page lists what ResumeElite stores in your browser, why, and how to change it. It supplements the <1>privacy policy</1>.
+Questa pagina elenca cosa salva ResumeElite nel tuo browser, perché e come modificarlo. Integra l'<1>informativa sulla privacy</1>.
+
+= Two things are worth stating up front. First, <1>your resume is not a cookie and is never sent to us</1> — it lives in your browser’s Local Storage. Second, <2>nothing in the advertising or analytics categories loads until you consent</2>; the default state is denied.
+Due cose da dire subito. Primo, <1>il tuo CV non è un cookie e non ci viene mai inviato</1>: vive nel Local Storage del browser. Secondo, <2>nulla delle categorie pubblicità o statistiche si carica prima del consenso</2>; lo stato iniziale è negato.
+
+= What we store, and why
+Cosa salviamo e perché
+
+= Strictly necessary — always active
+Strettamente necessari — sempre attivi
+
+= Name
+Nome
+
+= Type
+Tipo
+
+= Purpose
+Scopo
+
+= Lifetime
+Durata
+
+= rf_state
+rf_state
+
+= Local Storage
+Local Storage
+
+= Your resume draft: content, chosen template, accent colour, section order. Never transmitted.
+La bozza del CV: contenuti, modello scelto, colore, ordine delle sezioni. Mai trasmessa.
+
+= Until you delete it
+Finché non la elimini
+
+= re_consent_v1
+re_consent_v1
+
+= Remembers your cookie choice so you are not asked on every page.
+Ricorda la scelta sui cookie per non chiedertela in ogni pagina.
+
+= 13 months
+13 mesi
+
+= These cannot be switched off. Without the first, the builder cannot keep your work; without the second, the consent banner would reappear on every page.
+Non si possono disattivare. Senza la prima l'editor non può conservare il lavoro; senza la seconda il banner riapparirebbe in ogni pagina.
+
+= Advertising — only with consent
+Pubblicità — solo con il consenso
+
+= We use Google AdSense to keep the site free. When you allow advertising cookies, Google and its partners may set cookies to select ads, cap how often you see the same one, and measure whether an ad worked.
+Usiamo Google AdSense per mantenere gratuito il sito. Se consenti i cookie pubblicitari, Google e i suoi partner possono impostare cookie per scegliere gli annunci, limitare quante volte vedi lo stesso e misurare se un annuncio ha funzionato.
+
+= Set by
+Impostato da
+
+= Examples
+Esempi
+
+= Google
+Google
+
+= <1>__gads</1>, <2>__gpi</2>, <3>IDE</3>, <4>test_cookie</4>
+<1>__gads</1>, <2>__gpi</2>, <3>IDE</3>, <4>test_cookie</4>
+
+= Ad selection, frequency capping, conversion measurement
+Selezione degli annunci, limite di frequenza, misurazione delle conversioni
+
+= Up to 13 months (Google-controlled)
+Fino a 13 mesi (stabilito da Google)
+
+= Exact names and lifetimes are set by Google, not by us, and can change. Google documents them in its <1>advertising cookies notice</1>.
+Nomi e durate esatti sono stabiliti da Google, non da noi, e possono cambiare. Google li documenta nella sua <1>informativa sui cookie pubblicitari</1>.
+
+= Analytics — only with consent
+Statistiche — solo con il consenso
+
+= Google Analytics 4
+Google Analytics 4
+
+= <1>_ga</1>, <2>_ga_*</2>
+<1>_ga</1>, <2>_ga_*</2>
+
+= Counts visits and pageviews with IP anonymisation enabled, so we can see which guides are read
+Conta visite e visualizzazioni con anonimizzazione dell'IP, per capire quali guide vengono lette
+
+= Up to 24 months
+Fino a 24 mesi
+
+= We use this in aggregate only. We do not use it to identify individuals, and we do not connect it to anything you type into the builder.
+Li usiamo solo in forma aggregata. Non servono a identificare singole persone e non li colleghiamo a ciò che scrivi nell'editor.
+
+= How to change your choice
+Come cambiare scelta
+
+= Select <1>Cookie settings</1> in the footer of any page and choose again.
+Seleziona <1>Impostazioni dei cookie</1> in fondo a qualsiasi pagina e scegli di nuovo.
+
+= Or clear site data for resume-elite.com in your browser, which resets everything — including your saved resume, so export a PDF first if you want to keep it.
+Oppure cancella i dati di resume-elite.com nel browser, il che azzera tutto, compreso il CV salvato: esporta prima un PDF se vuoi conservarlo.
+
+= Choosing <1>Reject non-essential</1> means no advertising or analytics script is loaded at all. The builder, every template and PDF export continue to work exactly the same; nothing is withheld from you for declining.
+Scegliendo <1>Rifiuta i non essenziali</1> non viene caricato alcuno script pubblicitario o statistico. Editor, modelli ed esportazione PDF continuano a funzionare allo stesso modo: rifiutare non ti toglie nulla.
+
+= Opting out with Google directly
+Disattivare direttamente con Google
+
+= <1>Google Ads Settings</1> — turn off ad personalisation across Google.
+<1>Google Ads Settings</1> — disattiva la personalizzazione degli annunci in tutto Google.
+
+= <1>aboutads.info</1> — industry opt-out for many vendors at once.
+<1>aboutads.info</1> — disattivazione per molti fornitori insieme.
+
+= <1>Your Online Choices</1> — the European equivalent.
+<1>Your Online Choices</1> — l'equivalente europeo.
+
+= <1>Google Analytics opt-out browser add-on</1>.
+<1>Componente aggiuntivo del browser per disattivare Google Analytics</1>.
+
+= Browser-level controls
+Controlli del browser
+
+= Every major browser lets you block or delete cookies, and most offer a private browsing mode that discards them when you close the window. Be aware that blocking all storage will also stop your resume draft from being saved, since the builder relies on Local Storage to keep your work between visits.
+Tutti i principali browser permettono di bloccare o eliminare i cookie, e quasi tutti offrono una navigazione privata che li scarta alla chiusura. Tieni presente che bloccare tutta l'archiviazione impedisce anche di salvare la bozza del CV, perché l'editor si basa su Local Storage per conservare il lavoro tra una visita e l'altra.
+
+= Do Not Track
+Do Not Track
+
+= There is still no agreed standard for how sites should respond to the Do Not Track browser header, so we do not rely on it. Use the cookie banner or the footer link instead — those choices we do honour.
+Non esiste ancora uno standard condiviso su come i siti debbano rispondere al segnale Do Not Track, quindi non ci basiamo su di esso. Usa il banner dei cookie o il link in fondo alla pagina: quelle scelte le rispettiamo.
+
+= Questions
+Domande
+
+= If anything here is unclear, or you want to know exactly what is stored for you, get in touch through the <1>contact page</1>.
+Se qualcosa non è chiaro, o vuoi sapere esattamente cosa viene salvato, scrivici dalla <1>pagina contatti</1>.
+
+= Terms of Service — ResumeElite
+Termini di servizio | ResumeElite
+
+= Read the Terms of Service for ResumeElite. Understand template usage permissions, license restrictions, intellectual property, and platform user rules.
+Leggi i termini di servizio di ResumeElite: permessi d'uso dei modelli, limiti della licenza, proprietà intellettuale e regole per gli utenti.
+
+= ResumeElite Terms of Service
+Termini di servizio di ResumeElite
+
+= Terms of Service
+Termini di servizio
+
+= Last Updated: May 19, 2026
+Ultimo aggiornamento: 19 maggio 2026
+
+= 1. Agreement to Terms
+1. Accettazione dei termini
+
+= By accessing or using ResumeElite, located at <1>https://resume-elite.com/</1>, you agree to be bound by these Terms of Service. If you do not agree to all of the terms and conditions outlined in this agreement, you must immediately cease using the website and its related services.
+Accedendo a ResumeElite o usandolo, all'indirizzo <1>https://resume-elite.com/</1>, accetti di essere vincolato da questi termini di servizio. Se non accetti tutti i termini e le condizioni qui descritti, devi interrompere immediatamente l'uso del sito e dei relativi servizi.
+
+= 2. Permitted Use & License
+2. Uso consentito e licenza
+
+= ResumeElite provides users with a fully clientside online application to draft, structure, design, and export professional resumes/CVs. Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable, and revocable license to:
+ResumeElite offre un'applicazione online che funziona interamente nel browser per redigere, strutturare, progettare ed esportare CV professionali. A condizione che tu rispetti questi termini, ti concediamo una licenza limitata, non esclusiva, non trasferibile e revocabile per:
+
+= Access the editor interface and input content for personal career development.
+Accedere all'editor e inserire contenuti per la tua crescita professionale personale.
+
+= Utilize and customize our curated resume templates for personal job, internship, or educational applications.
+Usare e personalizzare i nostri modelli per candidature personali a lavori, stage o percorsi di studio.
+
+= Download and distribute resulting PDF exports for personal employment search purposes.
+Scaricare e distribuire i PDF ottenuti per la tua ricerca di lavoro personale.
+
+= <1>Commercial redistribution of our underlying code, template layouts, HTML structures, and stylesheets is strictly prohibited.</1> You may not modify, adapt, sublicense, translate, sell, reverse engineer, or disassemble any portion of the ResumeElite service.
+<1>La ridistribuzione commerciale del nostro codice, dei layout, delle strutture HTML e dei fogli di stile è severamente vietata.</1> Non puoi modificare, adattare, concedere in sublicenza, tradurre, vendere, decodificare o disassemblare alcuna parte del servizio ResumeElite.
+
+= 3. User Content Ownership
+3. Proprietà dei contenuti dell'utente
+
+= You retain full, exclusive ownership rights to all information, text, photos, and materials that you enter, write, or upload into the ResumeElite workspace. We do not claim ownership of your resume details. Because ResumeElite operates locally in your web browser, we do not store, backup, or hold copies of your files. You are solely responsible for exporting your resume (to PDF) and preserving your data.
+Mantieni la piena ed esclusiva proprietà di tutte le informazioni, i testi, le foto e i materiali che inserisci, scrivi o carichi in ResumeElite. Non rivendichiamo alcuna proprietà sui dati del tuo CV. Poiché ResumeElite funziona localmente nel tuo browser, non conserviamo copie dei tuoi file. Sei l'unico responsabile dell'esportazione del CV (in PDF) e della conservazione dei tuoi dati.
+
+= 4. User Responsibilities & Acceptable Use
+4. Responsabilità dell'utente e uso accettabile
+
+= When using ResumeElite, you agree that you will not:
+Usando ResumeElite, ti impegni a non:
+
+= Input false, misleading, or fraudulent information into resumes for malicious purposes.
+Inserire nei CV informazioni false, ingannevoli o fraudolente per scopi illeciti.
+
+= Submit data or upload photos that infringe on third-party intellectual property or copyright.
+Inviare dati o caricare foto che violino la proprietà intellettuale o il diritto d'autore di terzi.
+
+= Interfere with or disrupt the operation of the website, its hosting networks, or standard client performance.
+Interferire con il funzionamento del sito, delle reti di hosting o con le normali prestazioni sul dispositivo dell'utente.
+
+= Use automated scrapers, web spiders, or bots to crawl or copy website templates or styles.
+Usare strumenti automatici, spider o bot per scansionare o copiare modelli e stili del sito.
+
+= 5. Intellectual Property Rights
+5. Diritti di proprietà intellettuale
+
+= Apart from user-generated content, the ResumeElite platform, brand, logos, graphics, structural layout, designs, stylesheet variables, scripting logic, and interactive components are the exclusive property of ResumeElite and are protected by copyright, trademark, and intellectual property laws. You agree not to duplicate or copy our site’s assets for competing commercial projects.
+A eccezione dei contenuti creati dagli utenti, la piattaforma ResumeElite, il marchio, i loghi, le grafiche, la struttura, i design, le variabili dei fogli di stile, la logica degli script e i componenti interattivi sono proprietà esclusiva di ResumeElite e sono protetti dalle leggi su diritto d'autore, marchi e proprietà intellettuale. Ti impegni a non duplicare o copiare le risorse del sito per progetti commerciali concorrenti.
+
+= 6. Disclaimer of Warranties
+6. Esclusione di garanzie
+
+= The ResumeElite service is provided to users on an "as-is" and "as-available" basis, without any warranties or guarantees of any kind, either express or implied. We do not warrant that the website will always be error-free, uninterrupted, or free from server outages. Use of the software is at your own risk.
+Il servizio ResumeElite è fornito «così com'è» e «come disponibile», senza garanzie di alcun tipo, esplicite o implicite. Non garantiamo che il sito sia sempre privo di errori, interruzioni o disservizi del server. L'uso è a tuo rischio.
+
+= 7. Limitation of Liability
+7. Limitazione di responsabilità
+
+= To the maximum extent permitted by law, ResumeElite, its owners, and its developers shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of potential employment, lost wages, data loss, browser storage corruption, or software errors arising from your use of the website.
+Nella misura massima consentita dalla legge, ResumeElite, i suoi proprietari e i suoi sviluppatori non sono responsabili di danni indiretti, incidentali, speciali, consequenziali o punitivi, inclusi, a titolo esemplificativo, la perdita di un potenziale impiego, mancati guadagni, perdita di dati, danneggiamento dell'archiviazione del browser o errori del software derivanti dall'uso del sito.
+
+= 8. Changes to Terms
+8. Modifiche ai termini
+
+= We reserve the right, at our sole discretion, to modify or replace these Terms of Service at any time. We will indicate the date of the latest update at the top of this document. Continued use of the website following changes constitutes acceptance of the updated terms.
+Ci riserviamo il diritto, a nostra esclusiva discrezione, di modificare o sostituire questi termini in qualsiasi momento. Indicheremo la data dell'ultimo aggiornamento in cima al documento. L'uso continuato del sito dopo le modifiche costituisce accettazione dei termini aggiornati.
+
+= 9. Contact Information
+9. Contatti
+
+= If you have any questions, concerns, or legal notices regarding these Terms, please contact us directly via our <1>Contact Page</1>.
+Per domande, dubbi o comunicazioni legali su questi termini scrivici direttamente dalla <1>pagina contatti</1>.
+
+= Disclaimer — ResumeElite
+Esclusione di responsabilità | ResumeElite
+
+= Read the Disclaimer for ResumeElite. Understand constraints regarding resume writing advice, template suitability, and employment guarantees.
+Leggi l'esclusione di responsabilità di ResumeElite: limiti dei consigli sul CV, idoneità dei modelli e assenza di garanzie di assunzione.
+
+= ResumeElite Disclaimer
+Esclusione di responsabilità di ResumeElite
+
+= 1. General Information Only
+1. Solo informazioni generali
+
+= The information, templates, structural samples, and career/resume writing advice provided on ResumeElite, accessible at <1>https://resume-elite.com/</1>, is for general informational and educational purposes only. All tools, configurations, and articles are provided in good faith. However, we make no representation or warranty of any kind, express or implied, regarding the completeness, accuracy, adequacy, validity, reliability, availability, or suitability of any template or advice for your specific professional situation.
+Le informazioni, i modelli, gli esempi e i consigli su carriera e CV forniti da ResumeElite, all'indirizzo <1>https://resume-elite.com/</1>, hanno solo scopi informativi ed educativi generali. Tutti gli strumenti, le configurazioni e gli articoli sono forniti in buona fede. Tuttavia non rilasciamo alcuna garanzia, esplicita o implicita, su completezza, accuratezza, adeguatezza, validità, affidabilità, disponibilità o idoneità di qualsiasi modello o consiglio per la tua specifica situazione professionale.
+
+= 2. No Professional Career or Legal Advice
+2. Nessuna consulenza professionale o legale
+
+= ResumeElite is not a professional career consultancy, recruitment agency, or legal advisory service. The utilization of our templates, custom fields, summaries, and structural configurations does not constitute professional employment counseling or official career advice. You should consult with qualified human resource professionals or industry-specific recruitment consultants prior to making high-stakes career or employment choices.
+ResumeElite non è una società di consulenza di carriera, un'agenzia di selezione né un servizio di consulenza legale. L'uso dei nostri modelli, campi, profili e strutture non costituisce consulenza professionale sul lavoro. Prima di decisioni importanti di carriera dovresti rivolgerti a professionisti qualificati delle risorse umane o a consulenti di selezione del settore.
+
+= 3. No Guarantees of Employment Outcomes
+3. Nessuna garanzia sui risultati
+
+= Creating, customizing, and formatting a resume or CV using ResumeElite’s templates does not guarantee:
+Creare, personalizzare e formattare un CV con i modelli di ResumeElite non garantisce:
+
+= Successful processing by any applicant tracking system (ATS).
+La corretta elaborazione da parte di un software di selezione (ATS).
+
+= Receipt of job interviews or positive screening evaluations.
+L'ottenimento di colloqui o di valutazioni positive.
+
+= Eventual employment, contractual agreements, or job placement.
+Un impiego, un contratto o un'assunzione.
+
+= Job search success relies heavily on independent factors beyond the control of ResumeElite, including applicant qualifications, interview performance, market demand, employer-specific filters, and macroeconomic factors. ResumeElite shall not be held liable or responsible for your job search outcomes.
+Il successo nella ricerca di lavoro dipende in gran parte da fattori fuori dal controllo di ResumeElite, tra cui le qualifiche del candidato, il colloquio, la domanda di mercato, i filtri dell'azienda e i fattori macroeconomici. ResumeElite non è responsabile dell'esito della tua ricerca di lavoro.
+
+= 4. User Responsibility for Accuracy
+4. Responsabilità dell'utente per l'accuratezza
+
+= You hold absolute, sole responsibility for verifying the accuracy, truthfulness, validity, grammatical correctness, and completeness of all data and statements displayed in the resumes you create and export. ResumeElite does not proofread, verify, validate, or audit user-generated copy. Submitting fraudulent or inaccurate resume statements to potential employers can have severe professional consequences.
+Sei l'unico responsabile della verifica di accuratezza, veridicità, validità, correttezza grammaticale e completezza di tutti i dati nei CV che crei ed esporti. ResumeElite non corregge, verifica o controlla i testi degli utenti. Inviare dichiarazioni false o inesatte a potenziali datori di lavoro può avere gravi conseguenze professionali.
+
+= 5. External Links Disclaimer
+5. Link esterni
+
+= ResumeElite may contain (or you may be sent through our site) links to other websites or content belonging to or originating from third parties. Such external links are not investigated, monitored, or checked for accuracy, adequacy, validity, reliability, or completeness by us. We do not warrant, endorse, guarantee, or assume responsibility for the accuracy or reliability of any information offered by third-party websites linked through our platform.
+ResumeElite può contenere link (o indirizzarti) a siti o contenuti di terzi. Questi link non vengono da noi esaminati, monitorati o controllati quanto ad accuratezza, adeguatezza, validità, affidabilità o completezza. Non garantiamo, non approviamo e non ci assumiamo responsabilità per le informazioni offerte da siti terzi collegati dalla nostra piattaforma.
+
+= 6. Third-Party Advertising
+6. Pubblicità di terzi
+
+= ResumeElite displays third-party advertisements served by networks such as Google AdSense. The presence of advertisements does not constitute an endorsement, recommendation, or warranty of the advertised products or services. We bear no liability for any transactions or communications between you and third-party advertisers.
+ResumeElite mostra annunci di terzi forniti da reti come Google AdSense. La presenza di pubblicità non costituisce approvazione, raccomandazione o garanzia dei prodotti o servizi pubblicizzati. Non siamo responsabili di transazioni o comunicazioni tra te e gli inserzionisti.
+
+= 7. Contact Information
+7. Contatti
+
+= If you require further clarification regarding this Disclaimer or any information presented on our platform, please reach out to us directly via our <1>Contact Page</1>.
+Se ti servono chiarimenti su questa esclusione di responsabilità o su qualsiasi informazione della piattaforma, scrivici direttamente dalla <1>pagina contatti</1>.
+

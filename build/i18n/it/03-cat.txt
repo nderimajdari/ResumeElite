@@ -1,0 +1,1158 @@
+= Resume Writing Guides and Advice | ResumeElite
+Guide e consigli per scrivere il CV | ResumeElite
+
+= Practical guides to writing a resume: ATS parsing, summaries that are not filler, action verbs, keywords, resume length and the mistakes that cost interviews.
+Guide pratiche per scrivere il CV: lettura degli ATS, profili senza frasi fatte, verbi d'azione, parole chiave, lunghezza ed errori che costano il colloquio.
+
+= Home
+Home
+
+= How to write a resume with no experience
+Come scrivere un CV senza esperienza
+
+= Resume vs CV: what the difference actually is
+Resume o CV: qual è davvero la differenza
+
+= Should you put a photo on your resume?
+Si deve mettere la foto nel CV?
+
+= How long should a resume be?
+Quanto deve essere lungo un CV?
+
+= Resume keywords: how to match a job description properly
+Parole chiave nel CV: come allinearsi davvero a un annuncio
+
+= Resume action verbs that actually change the sentence
+Verbi d'azione per il CV che cambiano davvero la frase
+
+= Breadcrumb
+Percorso di navigazione
+
+= Resume guides worth the reading time
+Guide al CV che meritano il tempo di leggerle
+
+= Ten guides, each one written to be specific enough to act on. No listicles about being a team player, and every one links back to a template that already has the structure set up.
+Dieci guide, ognuna abbastanza concreta da poter essere applicata subito. Nessun elenco sul «saper lavorare in gruppo», e tutte rimandano a un modello con la struttura già pronta.
+
+= You have more material than you think. The problem is usually that it is described too vaguely to count.
+Hai più materiale di quanto pensi. Di solito il problema è che è descritto in modo troppo vago per contare.
+
+= International
+Internazionale
+
+= Two documents and one naming collision. The naming causes more trouble than the documents do.
+Due documenti e un equivoco di nomi. Il nome crea più problemi dei documenti stessi.
+
+= It is a regional convention, not a matter of taste -- and getting it wrong reads as not knowing the market.
+È una convenzione del Paese, non una questione di gusto, e sbagliarla fa pensare che tu non conosca il mercato.
+
+= The page count is not the problem. What fills the pages is.
+Il problema non è il numero di pagine, ma ciò che le riempie.
+
+= Mirroring the posting's vocabulary is legitimate and effective. Padding a keyword list is neither.
+Riprendere il lessico dell'annuncio è legittimo ed efficace. Gonfiare un elenco di parole chiave non è né l'uno né l'altro.
+
+= A stronger verb only helps if the rest of the sentence carries a result. Here is the list, and the structure it goes into.
+Un verbo più forte aiuta solo se il resto della frase porta un risultato. Ecco l'elenco e la struttura in cui inserirlo.
+
+= Most summaries are three lines of adjectives that describe nobody. Here is what to write instead.
+La maggior parte dei profili è fatta di tre righe di aggettivi che non descrivono nessuno. Ecco cosa scrivere al loro posto.
+
+= The whole process, in order, with the decisions that actually change the outcome and the ones that do not.
+Tutto il processo, in ordine, con le decisioni che cambiano davvero il risultato e quelle che non contano.
+
+= Less mysterious and less ruthless than the internet suggests -- but there are specific ways to break it, and they are worth knowing.
+Meno misterioso e meno spietato di quanto dica internet, ma ci sono modi precisi per romperlo e vale la pena conoscerli.
+
+= Stop reading, start building
+Smetti di leggere, inizia a creare
+
+= Every guide here links back to a template that already has the structure baked in.
+Ogni guida rimanda a un modello con la struttura già pronta.
+
+= Open the resume builder
+Apri il creatore di CV
+
+= 18 Free ATS Resume Templates That Parse | ResumeElite
+18 modelli di CV per ATS, gratis | ResumeElite
+
+= Free ATS-friendly resume templates with single-column text flow, standard headings and no graphics. Pick one, fill it in, download a PDF that parses cleanly.
+Modelli di CV gratuiti compatibili con gli ATS: una colonna, titoli standard, nessuna grafica. Scegline uno, compilalo e scarica un PDF che i software leggono senza errori.
+
+= ATS resume templates that parsing software can actually read
+Modelli di CV per ATS che i software sanno davvero leggere
+
+= Applicant tracking system resume formatting
+Formattazione del CV per i software di selezione (ATS)
+
+= Which resume format is best for ATS?
+Qual è il formato di CV migliore per gli ATS?
+
+= Reverse-chronological in a single column, with standard headings such as Work Experience, Education and Skills. It is the format parsers were built around and the one recruiters expect, so it costs you nothing to use it.
+Cronologico inverso, a una colonna, con titoli standard come Esperienze lavorative, Formazione e Competenze. È il formato per cui questi software sono nati e quello che i recruiter si aspettano: usarlo non ti costa nulla.
+
+= Do ATS systems reject resumes with columns?
+Gli ATS scartano i CV a colonne?
+
+= They do not reject them outright, but a two-column layout can be read across rather than down, which interleaves your sidebar into your job history. Since you cannot tell which parser will handle it, a single column removes the risk entirely.
+Non li scartano direttamente, ma un layout a due colonne può essere letto in orizzontale invece che in verticale, mescolando la barra laterale con le esperienze. Poiché non sai quale software lo leggerà, una sola colonna elimina il rischio.
+
+= Should my resume be a PDF or a Word document?
+Meglio inviare il CV in PDF o in Word?
+
+= PDF, unless the posting explicitly asks for .doc or .docx. Modern parsers read PDF text reliably and PDF preserves your layout everywhere. Never send a resume as an image or a scan.
+PDF, a meno che l'annuncio non chieda espressamente .doc o .docx. I software moderni leggono bene il testo dei PDF e il layout resta uguale ovunque. Non inviare mai il CV come immagine o scansione.
+
+= Will a photo stop my resume from parsing?
+La foto impedisce la lettura del CV?
+
+= The photo itself is ignored, so it does no parsing harm. Whether to include one is a regional question: normal in much of Europe and Asia, usually left off in the US, UK and Canada, where it can raise bias concerns.
+La foto viene ignorata, quindi non danneggia la lettura. Se inserirla dipende dal Paese: è normale in gran parte d'Europa e dell'Asia, di solito si omette negli Stati Uniti, nel Regno Unito e in Canada, dove può sollevare dubbi di discriminazione.
+
+= How many keywords should I put in my resume?
+Quante parole chiave devo inserire nel CV?
+
+= Enough to describe what you genuinely did, using the posting's own wording. Keyword stuffing and white-text keyword lists are detectable and will end an application when a human reads it. Mirror the vocabulary, do not pad it.
+Quante bastano a descrivere ciò che hai fatto davvero, con le parole dell'annuncio. Riempire il testo di parole chiave o nasconderle in bianco si scopre facilmente e chiude la candidatura appena la legge una persona. Riprendi il lessico, non gonfiarlo.
+
+= Are these ATS templates really free?
+Questi modelli per ATS sono davvero gratis?
+
+= Yes. All 80 templates, every editor feature and PDF export are free, with no signup, no trial and no watermark.
+Sì. Tutti gli 80 modelli, tutte le funzioni dell'editor e l'esportazione in PDF sono gratuiti, senza registrazione, prova a tempo o filigrana.
+
+= ATS templates
+Modelli per ATS
+
+= An applicant tracking system does not look at your resume. It reads it — as one long stream of text, top to bottom, left to right. Anything that interrupts that stream is where parsing goes wrong: text boxes, tables used for layout, headers and footers, graphics with words inside them, or two columns that interleave into nonsense.
+Un software di selezione non guarda il tuo CV. Lo legge, come un unico lungo flusso di testo, dall'alto in basso e da sinistra a destra. Tutto ciò che interrompe quel flusso è un punto in cui la lettura può fallire: caselle di testo, tabelle usate per l'impaginazione, intestazioni e piè di pagina, grafiche con parole o due colonne che si mescolano in frasi senza senso.
+
+= Every template in this collection is built for that reading order. Single column, standard section headings, real text in the PDF, and no decoration that carries meaning. They are plain on purpose.
+Ogni modello di questa raccolta è costruito per quell'ordine di lettura. Una colonna, titoli standard, testo reale nel PDF e nessuna decorazione che porti significato. Sono semplici di proposito.
+
+= Start with Docs Style
+Inizia con Stile documento
+
+= Every ATS-safe layout on the site
+Tutti i layout sicuri per gli ATS
+
+= All 18 of them keep a single readable text flow. Each preview below is the real template rendering live.
+Tutti e 18 mantengono un unico flusso di testo leggibile. Ogni anteprima qui sotto è il modello vero.
+
+= What actually breaks an ATS parse
+Cosa rompe davvero la lettura di un ATS
+
+= Most "ATS-friendly" advice online is folklore. These are the failure modes that show up repeatedly when you run resumes through real parsers:
+Gran parte dei consigli «per ATS» che trovi online è folklore. Questi sono gli errori che si ripetono quando si fanno passare i CV in veri software di lettura:
+
+= <1>Two columns that the parser reads as one line.</1> A sidebar with skills next to your job history can come out as "Python Senior Engineer SQL Northwind Analytics". This is the single most common cause of a mangled parse.
+<1>Due colonne lette come una riga sola.</1> Una barra con le competenze accanto alle esperienze può diventare «Python Sviluppatore senior SQL Northwind Analisi». È la causa più comune di una lettura rovinata.
+
+= <1>Text inside an image.</1> Your name in a logo, a skills chart, a headshot with your title baked into it. The parser sees an image and moves on.
+<1>Testo dentro un'immagine.</1> Il nome in un logo, un grafico delle competenze, una foto con la qualifica scritta sopra. Il software vede un'immagine e passa oltre.
+
+= <1>Layout tables.</1> A table used to line up dates and titles often parses row-first, which scrambles the relationship between a role and its employer.
+<1>Tabelle per l'impaginazione.</1> Una tabella usata per allineare date e ruoli viene spesso letta per righe, confondendo il legame tra un ruolo e la sua azienda.
+
+= <1>Non-standard headings.</1> "Where I've Been" instead of "Work Experience" means the parser cannot classify the block that follows it.
+<1>Titoli non standard.</1> «Dove sono stato» al posto di «Esperienze lavorative» impedisce al software di classificare il blocco che segue.
+
+= <1>Headers and footers.</1> Many parsers skip them entirely. If your phone number is only in the header, it may be the one thing the system never captures.
+<1>Intestazioni e piè di pagina.</1> Molti software li saltano del tutto. Se il telefono è solo lì, potrebbe essere l'unica cosa che il sistema non registra mai.
+
+= <1>Fancy bullet glyphs.</1> Decorative characters sometimes come through as question marks or get concatenated into the line above.
+<1>Simboli decorativi negli elenchi.</1> A volte diventano punti interrogativi o si attaccano alla riga precedente.
+
+= What these templates do differently
+Cosa fanno di diverso questi modelli
+
+= Choice
+Scelta
+
+= Why it matters
+Perché conta
+
+= One text column
+Una colonna di testo
+
+= Reading order is unambiguous
+L'ordine di lettura non è ambiguo
+
+= Standard headings
+Titoli standard
+
+= Work Experience, Education, Skills, Certifications
+Esperienze lavorative, Formazione, Competenze, Certificazioni
+
+= Real PDF text
+Testo reale nel PDF
+
+= Selectable, searchable, and parseable
+Selezionabile, ricercabile e leggibile dai software
+
+= No layout tables
+Nessuna tabella di impaginazione
+
+= Every entry is a normal block of text
+Ogni voce è un normale blocco di testo
+
+= Plain bullets
+Elenchi semplici
+
+= Standard hyphen or bullet characters only
+Solo trattini o punti standard
+
+= Contact in the body
+Contatti nel corpo della pagina
+
+= Never only in a header or footer
+Mai solo nell'intestazione o nel piè di pagina
+
+= Picking between them
+Come scegliere
+
+= <1><2>ATS Friendly</2></1> is the strictest: black on white, Arial, no accent colour at all. Use it when the posting mentions a specific ATS by name, when you are applying through a large-company portal, or when you have been rejected silently more than a few times and want to remove formatting as a variable.
+<1><2>ATS Friendly</2></1> è il più rigoroso: nero su bianco, Arial, nessun colore. Usalo quando l'annuncio cita un ATS per nome, quando ti candidi sul portale di una grande azienda o quando hai ricevuto diversi rifiuti silenziosi e vuoi escludere la formattazione come causa.
+
+= <1>Chronological</1> adds a light dotted connector down the left of each entry. It is still a single column and still parses cleanly, but it looks less like a fax.
+<1>Cronologico</1> aggiunge un leggero connettore punteggiato a sinistra di ogni voce. Resta a una colonna e si legge bene, ma somiglia meno a un fax.
+
+= <1>Functional</1> leads with a grouped skills block before employment history. That is the right shape for career changers and for anyone with a gap they would rather not put at the top of page one.
+<1>Funzionale</1> apre con un blocco di competenze raggruppate prima delle esperienze. È la forma giusta per chi cambia carriera e per chi ha un periodo di inattività che preferisce non mettere in cima alla prima pagina.
+
+= <1>Harvard Style</1> and <2>LaTeX Style</2> are the serif academic conventions — centred name, ruled section headings. Common in finance, consulting, law and academia, and both parse well because the structure underneath is still one column.
+<1>Stile Harvard</1> e <2>Stile LaTeX</2> seguono la tradizione accademica con grazie: nome centrato, titoli con filetto. Comuni in finanza, consulenza, diritto e università; entrambi vengono letti bene perché sotto c'è comunque una sola colonna.
+
+= <1>Federal Style</1> exists because US federal applications ask for things a normal resume omits: citizenship, series and grade, hours per week, supervisor contact. It has an explicit personal-details block for exactly that.
+<1>Stile federale</1> esiste perché le candidature federali negli USA chiedono dati che un CV normale omette: cittadinanza, serie e livello, ore settimanali, contatto del superiore. Ha un blocco di dati personali pensato proprio per questo.
+
+= <1>Compact</1> and <2>Minimal</2> are for people with long histories who still need one page. Compact is the densest layout on the site.
+<1>Compatto</1> e <2>Minimal</2> sono per chi ha una lunga storia ma vuole comunque una pagina. Compatto è il layout più denso del sito.
+
+= Do you actually need a plain template?
+Ti serve davvero un modello semplice?
+
+= Not always, and this is worth being honest about. A plain resume is insurance against a machine, and insurance has a cost: it looks like everyone else's.
+Non sempre, ed è giusto essere onesti. Un CV semplice è un'assicurazione contro una macchina, e le assicurazioni hanno un costo: somiglia a quello di tutti gli altri.
+
+= If a human reads first — an agency, a studio, a startup, a referral, a small company where the founder opens the inbox — a designed resume helps you. Every template on this site exports real selectable text, so a <1>creative layout</1> is not unreadable, just less predictable.
+Se il primo a leggere è una persona — un'agenzia, uno studio, una startup, una segnalazione, una piccola azienda dove il titolare apre la posta — un CV curato ti aiuta. Ogni modello del sito esporta testo reale e selezionabile, quindi un <1>layout creativo</1> non è illeggibile, solo meno prevedibile.
+
+= The practical rule: if you cannot see who reads it first, send the plain one. If you know a person opens it, send the good-looking one. And if you are applying at scale, keep both and switch templates per application — your content carries across untouched.
+La regola pratica: se non sai chi lo legge per primo, invia quello semplice. Se sai che lo apre una persona, invia quello bello. E se ti candidi a molti annunci, tienili entrambi e cambia modello di volta in volta: i contenuti passano da uno all'altro intatti.
+
+= Before you send it
+Prima di inviarlo
+
+= Open the PDF and try to select your name with the cursor. If you cannot, something has gone wrong.
+Apri il PDF e prova a selezionare il tuo nome con il cursore. Se non ci riesci, qualcosa è andato storto.
+
+= Copy the whole PDF and paste it into a plain text editor. Read it top to bottom. That is roughly what the parser sees. If the order is wrong, the parse is wrong.
+Copia tutto il PDF e incollalo in un editor di testo semplice. Leggilo dall'inizio alla fine: è più o meno ciò che vede il software. Se l'ordine è sbagliato, lo è anche la lettura.
+
+= Check your phone and email survived the copy-paste.
+Controlla che telefono ed email siano sopravvissuti al copia e incolla.
+
+= Name the file <1>firstname-lastname-resume.pdf</1>. That filename is what a recruiter sees in their inbox.
+Chiama il file <1>nome-cognome-cv.pdf</1>. È il nome che il recruiter vede nella posta.
+
+= That paste test takes twenty seconds and catches almost everything.
+Questa prova richiede venti secondi e scopre quasi tutto.
+
+= Template guides in this collection
+Guide ai modelli di questa raccolta
+
+= Traditional Serif PhD CV template
+Modello di CV per dottorato – Tradizionale con grazie
+
+= Europass CV template
+Modello di CV Europass
+
+= Mono typewriter resume template
+Modello di CV in stile macchina da scrivere – Mono
+
+= Compact one-page resume template
+Modello di CV di una pagina – Compatto
+
+= Federal resume template
+Modello di CV federale (USA)
+
+= Other template collections
+Altre raccolte di modelli
+
+= Frequently asked questions
+Domande frequenti
+
+= Build an ATS resume in about ten minutes
+Crea un CV per ATS in circa dieci minuti
+
+= No signup, no watermark, and the PDF keeps real selectable text.
+Senza registrazione, senza filigrana, e il PDF mantiene testo reale e selezionabile.
+
+= Open the builder
+Apri l'editor
+
+= Professional Resume Templates, Free | ResumeElite
+Modelli di CV professionali gratis | ResumeElite
+
+= Free professional resume templates for corporate, finance, legal and management roles. Conservative structure, clear hierarchy, instant PDF download.
+Modelli di CV professionali gratuiti per ruoli aziendali, finanziari, legali e manageriali. Struttura sobria, gerarchia chiara, download immediato in PDF.
+
+= Professional resume templates
+Modelli di CV professionali
+
+= Professional resume templates for corporate applications
+Modelli di CV professionali per candidature in azienda
+
+= Professional resume design for corporate roles
+Design professionale del CV per ruoli aziendali
+
+= What is the best resume format for a corporate job?
+Qual è il formato di CV migliore per un lavoro in azienda?
+
+= Reverse-chronological, one or two columns, with your current role at the top of page one. It is what recruiters in corporate roles expect, and deviating from it costs you attention you could have spent on your content.
+Cronologico inverso, a una o due colonne, con il ruolo attuale in cima alla prima pagina. È ciò che i recruiter aziendali si aspettano: allontanarsene ti costa attenzione che avresti potuto dedicare ai contenuti.
+
+= Should a professional resume include a photo?
+Un CV professionale deve avere la foto?
+
+= In the US, UK, Canada and Australia, usually not -- it introduces bias risk and many companies strip it. Across much of continental Europe, Latin America and Asia a photo is normal and sometimes expected. Check the convention where you are applying.
+Negli Stati Uniti, nel Regno Unito, in Canada e in Australia di solito no: introduce un rischio di pregiudizio e molte aziende la eliminano. In gran parte dell'Europa continentale, dell'America Latina e dell'Asia è normale e a volte attesa. Verifica l'uso del Paese in cui ti candidi.
+
+= How long should a professional resume be?
+Quanto deve essere lungo un CV professionale?
+
+= One page early in a career, two pages once you have several relevant roles worth detail. Two pages of specific, quantified work is fine; two pages padded with skills lists and hobbies is worse than one tight page.
+Una pagina a inizio carriera, due quando hai diversi ruoli pertinenti che meritano dettagli. Due pagine di lavoro concreto e misurato vanno bene; due pagine gonfiate con elenchi di competenze e hobby sono peggio di una pagina densa.
+
+= Do I need a summary section?
+Serve una sezione con il profilo?
+
+= It helps when you are changing direction, when your job titles do not describe what you actually did, or when you are senior enough that positioning matters. Three or four lines maximum, and no adjectives you cannot evidence.
+Aiuta quando cambi direzione, quando i titoli dei tuoi ruoli non dicono cosa hai fatto davvero o quando sei abbastanza senior perché il posizionamento conti. Tre o quattro righe al massimo, e nessun aggettivo che non puoi dimostrare.
+
+= Can I switch templates after I have written everything?
+Posso cambiare modello dopo aver scritto tutto?
+
+= Yes. Content is stored separately from the design, so you can move between all 80 templates and every section, date and bullet carries across instantly.
+Sì. I contenuti sono separati dalla grafica: puoi passare tra tutti gli 80 modelli e ogni sezione, data e punto elenco ti segue all'istante.
+
+= A professional resume is not a plain resume. Plain means stripped of everything; professional means every choice looks deliberate. Consistent spacing, one accent colour used sparingly, a clear hierarchy that lets someone find your current role in about two seconds.
+Un CV professionale non è un CV spoglio. Spoglio significa privo di tutto; professionale significa che ogni scelta appare voluta. Spaziatura coerente, un colore usato con parsimonia, una gerarchia chiara che fa trovare il ruolo attuale in circa due secondi.
+
+= These are the layouts for corporate applications: finance, law, insurance, consulting, operations, management. They are conservative without being dull.
+Questi sono i layout per le candidature in azienda: finanza, diritto, assicurazioni, consulenza, operations, management. Sono sobri senza essere noiosi.
+
+= Start with Professional
+Inizia con Professionale
+
+= Professional layouts
+Layout professionali
+
+= All 36 of them: restrained, well-spaced, and built to look considered rather than decorated.
+Tutti e 36: misurati, ben spaziati e pensati per apparire curati, non decorati.
+
+= What "professional" means in practice
+Cosa significa «professionale» in pratica
+
+= Recruiters describe the same handful of things when asked what a good resume looks like, and none of them are creative decisions:
+Quando si chiede ai recruiter com'è un buon CV, citano sempre le stesse poche cose, e nessuna è una scelta creativa:
+
+= <1>The current role is findable instantly.</1> Top of page one, clearly the most prominent entry.
+<1>Il ruolo attuale si trova subito.</1> In cima alla prima pagina, chiaramente la voce più evidente.
+
+= <1>Dates line up.</1> In a column, same format throughout. Ragged dates read as carelessness even when the content is strong.
+<1>Le date sono allineate.</1> In colonna, con lo stesso formato ovunque. Date disordinate danno un'idea di trascuratezza anche se i contenuti sono forti.
+
+= <1>One typeface, two or three weights.</1> Mixing typefaces almost never helps.
+<1>Un carattere, due o tre pesi.</1> Mescolare caratteri diversi non aiuta quasi mai.
+
+= <1>Colour appears two or three times, not everywhere.</1> Section headings and a rule. That is enough.
+<1>Il colore appare due o tre volte, non ovunque.</1> Titoli di sezione e un filetto. Basta così.
+
+= <1>Whitespace is even.</1> Uneven gaps between sections are the most common thing that makes a resume feel amateur, and almost nobody notices they have done it.
+<1>Lo spazio bianco è uniforme.</1> Gli spazi irregolari tra le sezioni sono ciò che più spesso rende amatoriale un CV, e quasi nessuno si accorge di averli lasciati.
+
+= Every template here handles that last point for you, because the spacing is set in the layout rather than typed in by hand.
+A quest'ultimo punto pensa il modello, perché la spaziatura fa parte del layout e non viene inserita a mano.
+
+= Which one to pick
+Quale scegliere
+
+= <1><2>Professional</2></1> is the default recommendation and the most-used layout on the site. Two columns with a timeline spine down the middle, photo header, dates on the left. It reads as organised immediately and it holds a lot of content without feeling crowded.
+<1><2>Professionale</2></1> è il consiglio di partenza e il layout più usato del sito. Due colonne con una linea del tempo al centro, intestazione con foto, date a sinistra. Trasmette subito ordine e contiene molto senza sembrare affollato.
+
+= <1><2>Modern</2></1> is the sidebar structure most people picture when they think "modern CV" — contact and skills in a narrow rail, history in the wide column. Strong hierarchy, very easy to scan.
+<1><2>Moderno</2></1> è la struttura con barra laterale a cui quasi tutti pensano quando dicono «CV moderno»: contatti e competenze in una fascia stretta, esperienze nella colonna larga. Gerarchia forte, facilissimo da scorrere.
+
+= <1>Executive</1> and <2>Modern Executive</2> are for senior applications. Serif nameplate, more air, fewer entries with more said about each. Do not use these early in a career — the extra space just makes a short history look shorter.
+<1>Executive</1> ed <2>Executive moderno</2> sono per candidature senior. Nome con grazie, più aria, meno voci ma più approfondite. Non usarli a inizio carriera: lo spazio in più fa sembrare ancora più corta una storia breve.
+
+= <1>Corporate</1> and <2>Classic Blue</2> are the conservative end: ruled header, no photo by default, nothing that could be read as a flourish. Banking, insurance, legal, public sector.
+<1>Aziendale</1> e <2>Classico blu</2> sono l'estremo più sobrio: intestazione a filetto, niente foto per impostazione, nulla che possa sembrare un vezzo. Banche, assicurazioni, studi legali, settore pubblico.
+
+= <1>Consulting</1> is the McKinsey-style density convention — Garamond, tight leading, a burgundy rule, contact stack aligned right. It fits a lot on one page on purpose.
+<1>Consulenza</1> segue la densità in stile McKinsey: Garamond, interlinea stretta, filetto bordeaux, contatti a destra. Mette molto in una pagina, di proposito.
+
+= <1>Compact</1> and <2>Clean Sidebar</2> solve the two-page problem from opposite directions: Compact tightens everything, Clean Sidebar moves the short items into a quiet right rail so the main column stays readable.
+<1>Compatto</1> e <2>Barra laterale pulita</2> risolvono il problema delle due pagine da direzioni opposte: Compatto stringe tutto, Barra laterale pulita sposta le voci brevi in una fascia discreta a destra così la colonna principale resta leggibile.
+
+= <1>Impact</1> is the newest of these and the most aggressive about hierarchy: oversized role titles, a heavy accent bar per entry, and the summary in a tinted block. Good when your job titles are the strongest thing you have.
+<1>Impact</1> è il più recente e il più deciso nella gerarchia: ruoli in grande, una barra d'accento spessa per ogni voce e il profilo in un blocco colorato. Ottimo quando i titoli dei tuoi ruoli sono il tuo punto più forte.
+
+= The two-page question
+La questione delle due pagine
+
+= One page for early career. Two once you have several roles worth real detail.
+Una pagina a inizio carriera. Due quando hai diversi ruoli che meritano dettagli.
+
+= The mistake is not length, it is what fills it. A second page of skills lists, hobbies and "references available on request" is worse than a tight single page. A second page of specific, quantified work is fine.
+L'errore non è la lunghezza, ma ciò che la riempie. Una seconda pagina di competenze, hobby e «referenze disponibili su richiesta» è peggio di una sola pagina densa. Una seconda pagina di lavoro concreto e misurato va bene.
+
+= If you are one or two lines over, do not shrink the font below about 10pt. Cut a bullet from your oldest role instead. Nobody has ever been rejected for saying less about a job they left nine years ago.
+Se sfori di una o due righe, non scendere sotto i 10pt circa. Togli piuttosto un punto dal ruolo più vecchio. Nessuno è mai stato scartato per aver detto meno di un lavoro lasciato nove anni fa.
+
+= Writing to fill these layouts
+Scrivere per riempire questi layout
+
+= The layout will not save weak content. Two things move the needle most:
+Il layout non salva contenuti deboli. Due cose fanno la differenza maggiore:
+
+= <1>Lead with the outcome.</1> "Responsible for the onboarding flow" is a job description. "Cut onboarding drop-off 34% by rebuilding the first-run flow" is a result. Same work, completely different signal.
+<1>Parti dal risultato.</1> «Responsabile dell'onboarding» è una mansione. «Ridotto del 34% l'abbandono iniziale riprogettando il primo accesso» è un risultato. Stesso lavoro, segnale completamente diverso.
+
+= <1>Say how big.</1> A number gives scale and scale gives credibility. Team size, budget, user count, transaction volume, percentage change. If you cannot share a real figure, give the shape: "a team of eleven", "a seven-figure portfolio".
+<1>Di' quanto era grande.</1> Un numero dà la scala e la scala dà credibilità. Dimensione del team, budget, utenti, volume, variazione percentuale. Se non puoi condividere la cifra esatta, dai l'ordine di grandezza: «un team di undici persone», «un portafoglio a sette cifre».
+
+= Three to five bullets for your current role, one or two for anything more than five years old. There is more on this in our guide to <1>writing a resume</1> and the list of <2>action verbs that actually land</2>.
+Da tre a cinque punti per il ruolo attuale, uno o due per tutto ciò che ha più di cinque anni. Trovi altro nella nostra guida su <1>come scrivere un CV</1> e nell'elenco dei <2>verbi d'azione che funzionano davvero</2>.
+
+= Impact achievement resume template
+Modello di CV per risultati – Impact
+
+= Metro manager resume template
+Modello di CV per manager – Metro
+
+= Modern Executive CEO resume template
+Modello di CV per CEO – Executive moderno
+
+= Corporate resume template for finance and banking
+Modello di CV per finanza e banche – Aziendale
+
+= Modern Dark digital marketing resume template
+Modello di CV per digital marketing – Moderno scuro
+
+= Classic Blue traditional resume template
+Modello di CV tradizionale – Classico blu
+
+= Modern Right receptionist resume template
+Modello di CV per receptionist – Moderno destro
+
+= Clean Sidebar HR resume template
+Modello di CV per risorse umane – Barra laterale pulita
+
+= Send something that looks considered
+Invia qualcosa di curato
+
+= Pick a layout, fill in your details, export a clean PDF.
+Scegli un layout, inserisci i tuoi dati, esporta un PDF pulito.
+
+= Modern CV Templates for 2026, Free | ResumeElite
+Modelli di CV moderni 2026, gratis | ResumeElite
+
+= Free modern resume and CV templates for 2026: gradient headers, colour spines, editorial grids and dark developer layouts. Live preview, instant PDF.
+Modelli di CV moderni e gratuiti per il 2026: intestazioni sfumate, dorsi colorati, griglie editoriali e layout scuri per sviluppatori. Anteprima dal vivo, PDF immediato.
+
+= Modern CV templates that look like this year, not 2014
+Modelli di CV moderni che sembrano di quest'anno, non del 2014
+
+= Contemporary resume and CV design
+Design contemporaneo del CV
+
+= What makes a CV look modern in 2026?
+Cosa rende moderno un CV nel 2026?
+
+= Large tight-tracked type doing the hierarchy work, generous even whitespace, soft low-contrast colour used two or three times, and the absence of dated devices like skill rating dots and circular photo badges.
+Caratteri grandi e compatti che creano la gerarchia, spazio bianco generoso e uniforme, colori tenui usati due o tre volte e l'assenza di elementi datati come i pallini delle competenze e le foto rotonde.
+
+= Are modern resume templates ATS-friendly?
+I modelli di CV moderni sono compatibili con gli ATS?
+
+= The single-column ones are. Multi-column layouts export real selectable text but carry a reading-order risk in some parsers. If a machine screens first, use a plain single-column template and keep the modern one for human readers.
+Quelli a una colonna sì. I layout a più colonne esportano testo reale ma in alcuni software rischiano un ordine di lettura sbagliato. Se il primo a leggere è un software, usa un modello semplice a una colonna e tieni quello moderno per le persone.
+
+= Is a creative resume risky?
+Un CV creativo è rischioso?
+
+= It depends entirely on who opens it first. For agencies, studios, startups and referrals it helps you stand out. For large-company portals it adds risk without adding much upside.
+Dipende da chi lo apre per primo. Con agenzie, studi, startup e segnalazioni aiuta a distinguersi. Sui portali delle grandi aziende aggiunge rischio senza grandi vantaggi.
+
+= Can I use a dark resume template?
+Posso usare un modello di CV scuro?
+
+= For developer and design roles where a human reviews it, yes -- Terminal is built for exactly that. Avoid it for corporate portals, and remember it uses a lot of ink if anyone prints it.
+Per ruoli da sviluppatore e designer in cui lo valuta una persona, sì: Terminal è fatto proprio per questo. Evitalo sui portali aziendali e ricorda che consuma molto inchiostro se qualcuno lo stampa.
+
+= Which modern template should I start with?
+Da quale modello moderno comincio?
+
+= Professional if you want modern and completely safe, Impact if your job titles are your strongest asset, and Aurora or Spectrum if you are applying somewhere design-literate.
+Professionale se vuoi qualcosa di moderno e sicuro, Impact se i titoli dei tuoi ruoli sono il tuo punto forte, Aurora o Spectrum se ti candidi in un ambiente attento al design.
+
+= Modern templates
+Modelli moderni
+
+= Resume design has a lag problem. The layouts most builders still ship — a coloured left sidebar, a circular photo, a row of skill rating dots — were fresh around 2014 and have been the default ever since. They now read as dated, and the skill dots in particular tell a recruiter nothing (what is four out of five at SQL?).
+Il design dei CV è sempre in ritardo. I layout che la maggior parte dei siti propone ancora — barra colorata a sinistra, foto rotonda, una fila di pallini per le competenze — erano nuovi intorno al 2014 e da allora sono lo standard. Oggi appaiono datati, e i pallini in particolare non dicono nulla al recruiter (cosa vuol dire quattro su cinque in SQL?).
+
+= This collection is the current set: soft gradients, generous type scales, editorial grids, hairline rules, and one genuinely dark layout for developers.
+Questa raccolta è l'insieme attuale: sfumature morbide, caratteri generosi, griglie editoriali, filetti sottili e un layout davvero scuro per sviluppatori.
+
+= 22 layouts built on current design conventions rather than the sidebar template everyone has been sending since 2014.
+22 layout basati sulle convenzioni di design attuali, non sul modello con barra laterale che tutti inviano dal 2014.
+
+= What changed
+Cosa è cambiato
+
+= <1>Gradients came back, but soft.</1> Not the hard two-colour splits of a decade ago — wide, low-contrast mesh blends. <2>Aurora</2> and <3>Spectrum</3> use them in the masthead and the spine while keeping the body plain white so the content stays readable.
+<1>Le sfumature sono tornate, ma morbide.</1> Non i tagli netti a due colori di dieci anni fa, ma miscele ampie a basso contrasto. <2>Aurora</2> e <3>Spectrum</3> le usano nella testata e nel dorso, lasciando il corpo bianco perché i contenuti restino leggibili.
+
+= <1>Type got bigger and tighter.</1> Names at 40-50px with negative letter-spacing. It sounds loud and reads as confident, because the size is doing the hierarchy work instead of colour.
+<1>I caratteri sono più grandi e compatti.</1> Nomi a 40-50px con spaziatura negativa. Sembra chiassoso e invece appare sicuro, perché è la dimensione a creare la gerarchia, non il colore.
+
+= <1>Grids got honest.</1> <2>Swiss</2> numbers its sections and hangs the labels in a left column on hairline rules. <3>Atelier</3> runs your name vertically down a black spine. These are typographic decisions, not decorations.
+<1>Le griglie sono diventate oneste.</1> <2>Svizzero</2> numera le sezioni e appende le etichette in una colonna a sinistra su filetti sottili. <3>Atelier</3> fa scorrere il nome in verticale su un dorso nero. Sono scelte tipografiche, non decorazioni.
+
+= <1>Skill dots died.</1> None of these templates rate your skills out of five, because a recruiter cannot use that number and a hiring manager will ask you about it.
+<1>I pallini delle competenze sono morti.</1> Nessuno di questi modelli valuta le tue competenze da uno a cinque: il recruiter non sa che farsene e il responsabile ti chiederà di giustificarlo.
+
+= <1>Dark mode arrived on paper.</1> <2>Terminal</2> is a full dark IDE aesthetic in monospace with <3>//</3> section comments. It is a strong signal and a narrow one — see below.
+<1>La dark mode è arrivata sulla carta.</1> <2>Terminal</2> riproduce un IDE scuro in monospazio con commenti <3>//</3> come titoli. È un segnale forte ma di nicchia: vedi sotto.
+
+= The collection, briefly
+La raccolta, in breve
+
+= <1>Aurora</1> — gradient mesh masthead, glass side rail. Design, marketing, product.
+<1>Aurora</1> — testata sfumata, barra laterale effetto vetro. Design, marketing, prodotto.
+
+= <1>Spectrum</1> — rainbow spine down the left, gradient section rules, card rail.
+<1>Spectrum</1> — dorso arcobaleno a sinistra, filetti sfumati, barra a schede.
+
+= <1>Impact</1> — oversized role titles and heavy accent bars. Recruiter-first.
+<1>Impact</1> — ruoli in grande e barre d'accento spesse. Pensato per il recruiter.
+
+= <1>Metro</1> — diagonal two-tone header with ribbon section titles. Confident, corporate-safe.
+<1>Metro</1> — intestazione diagonale bicolore con titoli a nastro. Deciso e adatto alle aziende.
+
+= <1>Terminal</1> — dark, monospace, code-comment headings. Developers only.
+<1>Terminal</1> — scuro, monospazio, titoli come commenti di codice. Solo per sviluppatori.
+
+= <1>Brutalist</1> — thick borders and hard offset shadows. Portfolios that need to interrupt.
+<1>Brutalista</1> — bordi spessi e ombre nette. Per portfolio che devono fermare lo sguardo.
+
+= <1>Swiss</1> — numbered sections, hairline rules, huge uppercase name.
+<1>Svizzero</1> — sezioni numerate, filetti sottili, enorme nome in maiuscolo.
+
+= <1>Vogue</1> — editorial fashion masthead, two-column body, drop-cap profile.
+<1>Vogue</1> — testata da rivista di moda, corpo a due colonne, profilo con capolettera.
+
+= <1>Luxe</1> — ivory and gold, wide-tracked serif. Senior and luxury sectors.
+<1>Luxe</1> — avorio e oro, grazie con ampia spaziatura. Ruoli senior e settore del lusso.
+
+= <1>Atelier</1> — vertical name spine, asymmetric content column.
+<1>Atelier</1> — nome in verticale, colonna dei contenuti asimmetrica.
+
+= <1>Elite Flagship</1> — dark gold-accented header band with a sidebar.
+<1>Elite Flagship</1> — intestazione scura con dettagli oro e barra laterale.
+
+= <1>Modern Executive</1> — premium C-suite columns, divided contact grid.
+<1>Executive moderno</1> — colonne curate per dirigenti, griglia dei contatti.
+
+= <1>Professional</1> — the two-column timeline. Modern but completely safe.
+<1>Professionale</1> — la linea del tempo a due colonne. Moderno ma del tutto sicuro.
+
+= How much personality is too much
+Quanta personalità è troppa
+
+= This is the real question, and the answer is about who opens the file.
+È la vera domanda, e la risposta dipende da chi apre il file.
+
+= <1>Safe almost everywhere:</1> Professional, Impact, Metro, Modern Executive. Contemporary without being a statement. If you are unsure, pick from these four.
+<1>Sicuri quasi ovunque:</1> Professionale, Impact, Metro, Executive moderno. Contemporanei senza fare proclami. Se hai dubbi, scegli tra questi quattro.
+
+= <1>Right when a human reads first:</1> Aurora, Spectrum, Vogue, Brutalist, Atelier, Swiss. Agencies, studios, startups, referrals, anywhere a person opens the inbox.
+<1>Giusti quando legge prima una persona:</1> Aurora, Spectrum, Vogue, Brutalista, Atelier, Svizzero. Agenzie, studi, startup, segnalazioni, ovunque la posta la apra qualcuno.
+
+= <1>Narrow but powerful:</1> Terminal. A developer applying to an engineering team will get a smile from it. The same file sent to a bank's HR portal is a mistake. It also prints a lot of dark ink, which matters if anyone puts it on paper.
+<1>Di nicchia ma potente:</1> Terminal. Uno sviluppatore che si candida a un team tecnico strapperà un sorriso. Lo stesso file inviato al portale di una banca è un errore. Consuma anche molto inchiostro, se qualcuno lo stampa.
+
+= <1>Senior only:</1> Luxe, Elite Flagship. The wide spacing needs content to justify it.
+<1>Solo per ruoli senior:</1> Luxe, Elite Flagship. La spaziatura ampia va giustificata dai contenuti.
+
+= The honest trade-off
+Il compromesso, detto con onestà
+
+= A designed resume is a bet that a person reads it before a machine does. That bet pays well when it lands and costs you when it does not.
+Un CV curato è una scommessa: che lo legga una persona prima di una macchina. Quando va bene ripaga, quando va male costa.
+
+= None of these templates hide your text — everything exports as real selectable text, so a parser can read them. But the multi-column ones carry the reading-order risk described on the <1>ATS templates page</1>, and that risk is not zero.
+Nessuno di questi modelli nasconde il testo: tutto viene esportato come testo reale e selezionabile, quindi un software può leggerlo. Ma quelli a più colonne portano con sé il rischio sull'ordine di lettura descritto nella <1>pagina dei modelli per ATS</1>, e quel rischio non è zero.
+
+= The practical approach is to keep two versions. Your content lives independently of the design here, so switching is one click: send the modern one to people, send <1>ATS Friendly</1> or <2>Chronological</2> to portals. That is not indecision, it is just matching the file to the reader.
+L'approccio pratico è tenere due versioni. Qui i contenuti sono indipendenti dalla grafica, quindi basta un clic: quello moderno alle persone, <1>ATS Friendly</1> o <2>Cronologico</2> ai portali. Non è indecisione, è adattare il file a chi legge.
+
+= Midnight dark resume template
+Modello di CV scuro – Midnight
+
+= Gradient colorful resume template
+Modello di CV colorato – Sfumato
+
+= Aurora gradient resume template
+Modello di CV con sfumature – Aurora
+
+= Spectrum aesthetic resume template
+Modello di CV estetico – Spectrum
+
+= Terminal web developer resume template
+Modello di CV per web developer – Terminal
+
+= Swiss style resume template
+Modello di CV in stile svizzero
+
+= Vogue fashion resume template
+Modello di CV per la moda – Vogue
+
+= Atelier architect resume template
+Modello di CV per architetti – Atelier
+
+= Try the newest layout on the site
+Prova il layout più recente del sito
+
+= Switch between all thirteen without retyping a word.
+Passa tra tutti e tredici senza riscrivere una parola.
+
+= Creative Resume Templates for Designers | ResumeElite
+Modelli di CV creativi per designer | ResumeElite
+
+= Free creative resume templates for designers, writers, marketers and freelancers. Editorial grids, bold blocks and portfolio layouts with real selectable PDF text.
+Modelli di CV creativi gratuiti per designer, autori, marketer e freelance. Griglie editoriali, blocchi audaci e layout da portfolio con testo PDF selezionabile.
+
+= Creative resume templates
+Modelli di CV creativi
+
+= Creative resume templates for people whose work is visual
+Modelli di CV creativi per chi fa un lavoro visivo
+
+= Creative resume and portfolio CV design
+Design di CV creativi e portfolio
+
+= Should designers use a creative resume template?
+I designer dovrebbero usare un modello di CV creativo?
+
+= Yes, when a person reviews it -- the document is a work sample. Keep a plain single-column version for large-company upload portals, where a multi-column layout can be parsed in the wrong reading order.
+Sì, quando lo valuta una persona: il documento è un campione del tuo lavoro. Tieni anche una versione semplice a una colonna per i portali delle grandi aziende, dove un layout a più colonne può essere letto nell'ordine sbagliato.
+
+= Do creative resume templates pass ATS checks?
+I CV creativi superano i controlli ATS?
+
+= Every template here exports real selectable text, so nothing is invisible to a parser. The multi-column ones still carry a reading-order risk, so use a single-column layout when software screens first.
+Ogni modello esporta testo reale e selezionabile, quindi nulla è invisibile a un software. Quelli a più colonne hanno comunque un rischio sull'ordine di lettura: usa un layout a una colonna quando il primo filtro è automatico.
+
+= How much colour is too much on a resume?
+Quanto colore è troppo in un CV?
+
+= One accent colour applied two or three times is the working limit. More than that and the reader stops seeing hierarchy, which is the only job colour is doing.
+Un colore usato due o tre volte è il limite ragionevole. Oltre, chi legge smette di vedere la gerarchia, che è l'unico compito del colore.
+
+= Should I put my portfolio link on my resume?
+Devo inserire il link al portfolio nel CV?
+
+= Always, for any creative role. Links stay clickable in the exported PDF, so use the real URL rather than saying a portfolio is available on request.
+Sempre, per qualsiasi ruolo creativo. I link restano cliccabili nel PDF, quindi usa l'indirizzo reale invece di scrivere «portfolio su richiesta».
+
+= Are skill rating dots a bad idea?
+I pallini per valutare le competenze sono una cattiva idea?
+
+= Yes. Four out of five at Photoshop is unverifiable and invites a question you cannot answer well. Name the tools and let the work carry the claim.
+Sì. Quattro su cinque in Photoshop non è verificabile e invita a una domanda a cui è difficile rispondere bene. Nomina gli strumenti e lascia parlare il lavoro.
+
+= If you are applying for a job where taste is part of the assessment, a plain resume is a wasted opportunity. The document is the first sample of your work anyone sees. Sending a Times New Roman single column to an art director is its own kind of answer.
+Se ti candidi per un lavoro in cui si valuta il gusto, un CV spoglio è un'occasione sprecata. Il documento è il primo campione del tuo lavoro che qualcuno vede. Mandare una colonna in Times New Roman a un art director è già una risposta.
+
+= These layouts are for designers, art directors, writers, marketers, photographers, architects and freelancers — people whose resume is read by a human with an eye.
+Questi layout sono per designer, art director, autori, marketer, fotografi, architetti e freelance: persone il cui CV viene letto da un occhio allenato.
+
+= Start with Bento
+Inizia con Bento
+
+= Creative layouts
+Layout creativi
+
+= 30 designs that treat the resume as a piece of work rather than a form to fill in.
+30 design che trattano il CV come un lavoro, non come un modulo da compilare.
+
+= Choosing by what your work actually is
+Scegliere in base al tuo lavoro
+
+= <1>Typographic and restrained</1> — when you want the craft to show in the setting rather than the colour. <2>Swiss</2> (numbered sections, hairline rules), <3>Editorial</3> (rotated section label, wide serif nameplate), <4>Vogue</4> (fashion masthead, two columns, drop cap), <5>Luxe</5> (ivory and gold, wide tracking), <6>Atelier</6> (vertical name spine).
+<1>Tipografici e misurati</1> — quando vuoi che il mestiere si veda nella composizione più che nel colore. <2>Svizzero</2> (sezioni numerate, filetti sottili), <3>Editoriale</3> (etichetta ruotata, ampio nome con grazie), <4>Vogue</4> (testata di moda, due colonne, capolettera), <5>Luxe</5> (avorio e oro, ampia spaziatura), <6>Atelier</6> (nome in verticale).
+
+= <1>Bold and interruptive</1> — when the brief is to be noticed. <2>Brutalist</2> (thick borders, hard offset shadows), <3>Bold</3> (high-contrast filled header), <4>Creative</4> (colour-blocked header with playful section markers).
+<1>Audaci</1> — quando l'obiettivo è farsi notare. <2>Brutalista</2> (bordi spessi, ombre nette), <3>Audace</3> (intestazione piena ad alto contrasto), <4>Creativo</4> (blocchi di colore e segni di sezione giocosi).
+
+= <1>Portfolio-shaped</1> — when the work matters more than the chronology. <2>Portfolio</2> (deep navy sidebar, rounded avatar), <3>Freelancer</3> (warm light sheet with a service rail), <4>Infographic</4> (dual-column tinted grid), <5>Startup</5> (projects before history).
+<1>A forma di portfolio</1> — quando il lavoro conta più della cronologia. <2>Portfolio</2> (barra blu scuro, foto tonda), <3>Freelance</3> (foglio caldo con barra dei servizi), <4>Infografica</4> (griglia a due colonne), <5>Startup</5> (progetti prima dello storico).
+
+= <1>Colourful but calm</1> — contemporary without shouting. <2>Aurora</2> (gradient mesh masthead), <3>Spectrum</3> (colour spine, gradient rules), <4>Nordic</4> (hairline boxes on warm paper), <5>Timeline</5> (connected career spine), <6>Mono</6> (typewriter on warm paper).
+<1>Colorati ma calmi</1> — contemporanei senza gridare. <2>Aurora</2> (testata sfumata), <3>Spectrum</3> (dorso colorato, filetti sfumati), <4>Nordico</4> (riquadri sottili su carta calda), <5>Timeline</5> (carriera collegata), <6>Mono</6> (macchina da scrivere su carta calda).
+
+= Five rules that keep a creative resume employable
+Cinque regole per un CV creativo che trova lavoro
+
+= <1>One idea, executed properly.</1> A gradient masthead <2>or</2> a vertical name spine <3>or</3> thick brutalist borders. Two of those in one document reads as indecision, and the templates here each commit to one.
+<1>Un'idea, eseguita bene.</1> Una testata sfumata <2>oppure</2> un nome in verticale <3>oppure</3> bordi brutalisti. Due insieme nello stesso documento sembrano indecisione: ogni modello qui ne sceglie una.
+
+= <1>Restrict the palette.</1> One accent, applied two or three times. The accent colour control in the editor changes every template at once, so try your portfolio colour and see it land in the right places.
+<1>Limita la tavolozza.</1> Un accento, due o tre volte. Il controllo del colore nell'editor cambia tutti i modelli insieme: prova il colore del tuo portfolio e guardalo cadere nei punti giusti.
+
+= <1>Never put words inside a graphic.</1> Not your name, not your title, not your skills. If a parser ever touches it, that text does not exist. This is also why none of these templates render text as an image.
+<1>Mai parole dentro una grafica.</1> Né il nome, né il ruolo, né le competenze. Se passa da un software, quel testo non esiste. Per questo nessun modello trasforma il testo in immagine.
+
+= <1>Do not rate your own skills.</1> Four-out-of-five dots for Illustrator is unverifiable and slightly odd. Name the tools, then show the work.
+<1>Non darti i voti.</1> Quattro pallini su cinque per Illustrator non sono verificabili e suonano strani. Nomina gli strumenti, poi mostra il lavoro.
+
+= <1>Give it somewhere to go.</1> A portfolio URL on a creative resume is the whole point. The editor keeps links live and clickable in the exported PDF, so put the real URL in rather than "portfolio available on request".
+<1>Dagli un posto dove andare.</1> Il link al portfolio è il senso stesso di un CV creativo. L'editor mantiene i link attivi nel PDF: inserisci l'indirizzo reale invece di «portfolio su richiesta».
+
+= Where creative layouts backfire
+Dove i layout creativi si ritorcono contro
+
+= Two situations, and both are about the reader.
+Due situazioni, ed entrambe riguardano chi legge.
+
+= <1>Large-company application portals.</1> If you upload to a system rather than email a person, a sidebar layout can be read across instead of down. See the <2>ATS templates</2> page for what that actually looks like.
+<1>I portali delle grandi aziende.</1> Se lo carichi in un sistema invece di inviarlo a una persona, un layout con barra laterale può essere letto in orizzontale. Vedi la pagina dei <2>modelli per ATS</2> per capire cosa succede davvero.
+
+= <1>In-house recruiting at a non-design company.</1> A marketing role at an insurer is still an insurer. Something like <2>Elegant</2> or <3>Impact</3> gets you contemporary without asking anyone to have taste.
+<1>La selezione interna in un'azienda non di design.</1> Un ruolo marketing in una compagnia assicurativa resta in una compagnia assicurativa. Qualcosa come <2>Elegante</2> o <3>Impact</3> è contemporaneo senza pretendere gusto da nessuno.
+
+= The workable pattern: your content is stored separately from the design here, so keep the creative version for people and switch to a plain one for portals. Same content, one click.
+Lo schema che funziona: qui i contenuti sono separati dalla grafica, quindi tieni la versione creativa per le persone e passa a una semplice per i portali. Stessi contenuti, un clic.
+
+= What to include that a normal resume would not
+Cosa inserire che un CV normale non avrebbe
+
+= <1>Two or three named projects with the outcome.</1> Not "redesigned the website" — "rebuilt the checkout, cut abandonment 22%".
+<1>Due o tre progetti con nome e risultato.</1> Non «ho rifatto il sito», ma «checkout riprogettato, abbandoni ridotti del 22%».
+
+= <1>The tools, named plainly.</1> Figma, After Effects, Blender, InDesign. No ratings.
+<1>Gli strumenti, detti con semplicità.</1> Figma, After Effects, Blender, InDesign. Senza voti.
+
+= <1>Clients or brands, if you can name them.</1> Recognition does work here.
+<1>Clienti o marchi, se puoi nominarli.</1> Qui la notorietà funziona davvero.
+
+= <1>A live link.</1> Portfolio, Behance, Dribbble, GitHub, personal site.
+<1>Un link attivo.</1> Portfolio, Behance, Dribbble, GitHub, sito personale.
+
+= <1>What you actually want to do next</1>, in one line, if your history is varied.
+<1>Cosa vuoi fare adesso</1>, in una riga, se il tuo percorso è vario.
+
+= Leave out: hobbies unless they are relevant, "references on request", and any personal logo or monogram. That last one is the most common self-inflicted wound on a creative resume — branding yourself with a mark nobody knows reads as a student exercise.
+Lascia fuori: gli hobby se non pertinenti, «referenze su richiesta» e qualsiasi logo o monogramma personale. Quest'ultimo è l'autogol più comune di un CV creativo: un marchio che nessuno conosce sembra un esercizio da studente.
+
+= Gazette newspaper resume template
+Modello di CV stile giornale – Gazzetta
+
+= Creative CV template
+Modello di CV creativo
+
+= Portfolio resume template for graphic designers
+Modello di CV portfolio per graphic designer
+
+= Editorial journalist resume template
+Modello di CV per giornalisti – Editoriale
+
+= Make the resume part of the portfolio
+Fai del CV una parte del portfolio
+
+= Pick a layout, set your accent colour, export the PDF.
+Scegli un layout, imposta il tuo colore, esporta il PDF.
+
+= Software Engineer Resume Templates | ResumeElite
+Modelli di CV per sviluppatori software | ResumeElite
+
+= Free resume templates for software engineers, QA, DevOps and data roles. Stack and projects up front, real PDF text, and a dark terminal layout. No signup.
+Modelli di CV gratuiti per sviluppatori software, QA, DevOps e ruoli data. Tecnologie e progetti in evidenza, testo PDF reale e un layout scuro da terminale. Senza registrazione.
+
+= Software engineer resume templates built around the stack
+Modelli di CV per sviluppatori costruiti attorno allo stack
+
+= Software engineering resume formatting
+Formattazione del CV per sviluppatori software
+
+= How long should a software engineer resume be?
+Quanto deve essere lungo il CV di uno sviluppatore?
+
+= One page for under about eight years of experience, two after that. Engineering hiring managers skim fast, and a tight page reads as better judgement than a padded two.
+Una pagina sotto gli otto anni circa di esperienza, due oltre. I responsabili tecnici leggono in fretta, e una pagina densa dimostra più giudizio di due gonfiate.
+
+= Should I list every technology I have used?
+Devo elencare ogni tecnologia che ho usato?
+
+= No. Group four or five categories with five or six items each, and only include things you would happily be interviewed on. A listed skill is an invitation to be tested on it.
+No. Raggruppa quattro o cinque categorie con cinque o sei voci ciascuna e inserisci solo ciò su cui affronteresti volentieri un colloquio. Una competenza scritta è un invito a verificarla.
+
+= Do I need a GitHub link on my resume?
+Serve il link a GitHub nel CV?
+
+= Only if the profile shows something. An active repository or a project with a readable README helps; an empty profile with three forks is worse than no link at all.
+Solo se il profilo mostra qualcosa. Un repository attivo o un progetto con un README leggibile aiuta; un profilo vuoto con tre fork è peggio di nessun link.
+
+= Where do side projects go on an engineering resume?
+Dove vanno i progetti personali?
+
+= Above employment if you are early-career or changing direction, below it once you have shipped production work professionally. Two or three, described like job entries.
+Sopra le esperienze se sei agli inizi o cambi direzione, sotto quando hai già portato lavoro in produzione. Due o tre, descritti come esperienze.
+
+= Is a dark or terminal-style resume a good idea for developers?
+Un CV scuro o in stile terminale è una buona idea per uno sviluppatore?
+
+= For an engineering team where a person reads it, it lands well. For a large-company application portal use a plain single-column template instead, and remember dark layouts use a lot of ink if printed.
+Per un team tecnico in cui lo legge una persona, funziona bene. Per il portale di una grande azienda usa un modello semplice a una colonna, e ricorda che i layout scuri consumano molto inchiostro.
+
+= How do I show impact without sharing confidential numbers?
+Come mostro l'impatto senza rivelare numeri riservati?
+
+= Give the shape rather than the figure: request volume in orders of magnitude, team size, number of regions, relative improvement as a percentage. Relative change is almost never confidential.
+Dai l'ordine di grandezza invece della cifra: volume di richieste, dimensione del team, numero di regioni, miglioramento in percentuale. La variazione relativa non è quasi mai riservata.
+
+= Tech templates
+Modelli tech
+
+= Engineering resumes have a specific failure mode: a wall of technologies at the top, then job entries that describe the team's roadmap rather than what you built. The reader learns your stack and nothing about your judgement.
+I CV tecnici falliscono in un modo preciso: un muro di tecnologie in cima, poi esperienze che descrivono la roadmap del team invece di ciò che hai costruito tu. Chi legge impara il tuo stack e nulla del tuo giudizio.
+
+= These templates give the stack a proper home so the experience section can be about work. Two of them — Software Engineer and Terminal — were designed for this specifically.
+Questi modelli danno allo stack un posto suo, così l'esperienza può parlare del lavoro. Due di loro — Sviluppatore software e Terminal — sono stati progettati apposta.
+
+= Start with Glass
+Inizia con Glass
+
+= Templates for engineering roles
+Modelli per ruoli tecnici
+
+= 14 layouts that give the stack, the projects and the impact somewhere sensible to live.
+14 layout che danno a stack, progetti e impatto un posto sensato.
+
+= What an engineering hiring manager is looking for
+Cosa cerca un responsabile tecnico
+
+= Roughly in order:
+Più o meno in quest'ordine:
+
+= <1>Can they do the job we are hiring for?</1> Stack overlap, and how recent it is.
+<1>Sa fare il lavoro per cui assumiamo?</1> Quanto coincide lo stack e quanto è recente.
+
+= <1>Have they shipped something that ran in production?</1> Scale, traffic, uptime, data volume — anything that implies real constraints.
+<1>Ha portato qualcosa in produzione?</1> Scala, traffico, uptime, volume di dati: tutto ciò che implica vincoli reali.
+
+= <1>Did they make decisions or execute tickets?</1> The difference between "worked on the payments service" and "moved payments off the monolith, cut p99 from 900ms to 210ms".
+<1>Ha preso decisioni o eseguito ticket?</1> La differenza tra «ho lavorato sul servizio pagamenti» e «pagamenti estratti dal monolite, p99 da 900ms a 210ms».
+
+= <1>Can they write?</1> The resume is the sample. Vague bullets read as vague thinking.
+<1>Sa scrivere?</1> Il CV è il campione. Frasi vaghe fanno pensare a un ragionamento vago.
+
+= The templates handle the layout; that list is what the words have to do.
+Al layout pensano i modelli; quell'elenco è ciò che devono fare le parole.
+
+= Which template
+Quale modello
+
+= <1><2>Software Engineer</2></1> is the default. Tinted sidebar for languages, frameworks, tooling and certifications, wide main column for experience and projects. Everything has a place, which is the main thing.
+<1><2>Sviluppatore software</2></1> è la scelta di partenza. Barra colorata per linguaggi, framework, strumenti e certificazioni, colonna larga per esperienza e progetti. Ogni cosa ha il suo posto, ed è ciò che conta.
+
+= <1>Tech</1> is a two-column variant that puts projects higher. Good early-career, when side projects are doing more work than employment history.
+<1>Tech</1> è una variante a due colonne che porta più in alto i progetti. Ottimo a inizio carriera, quando i progetti personali dicono più delle esperienze.
+
+= <1>Terminal</1> is the dark one — monospace, <2>// section</2> headings, a window chrome bar at the top. Sending it to an engineering team where a person reads it is a good signal. Sending it to a large-company HR portal is not, and it uses a lot of ink on paper.
+<1>Terminal</1> è quello scuro: monospazio, titoli <2>// section</2>, la barra di una finestra in cima. Inviarlo a un team tecnico in cui lo legge una persona è un buon segnale. Al portale HR di una grande azienda no, e su carta consuma molto inchiostro.
+
+= <1>Impact</1> is worth considering if your titles and numbers are strong. Oversized role titles, heavy accent bars, summary in a tinted block.
+<1>Impact</1> merita attenzione se i tuoi ruoli e i tuoi numeri sono forti. Ruoli in grande, barre spesse, profilo in un blocco colorato.
+
+= <1>QA Engineer</1> has room for test tooling, frameworks and coverage detail, which a generic template makes awkward.
+<1>QA Engineer</1> ha spazio per strumenti di test, framework e copertura, che in un modello generico stanno scomodi.
+
+= <1>Startup</1> puts projects before employment entirely. Right for founders, bootcamp graduates and anyone whose best work was not a job.
+<1>Startup</1> mette i progetti prima delle esperienze. Giusto per founder, diplomati di bootcamp e chiunque abbia fatto il suo lavoro migliore fuori da un impiego.
+
+= For plain-parse insurance, <1>ATS Friendly</1> and <2>Chronological</2> from the <3>ATS collection</3> are the safe pair.
+Come assicurazione per una lettura semplice, <1>ATS Friendly</1> e <2>Cronologico</2> dalla <3>raccolta ATS</3> sono la coppia sicura.
+
+= Writing the skills section
+Scrivere la sezione competenze
+
+= The most common mistake is one undifferentiated list of thirty items, which forces the reader to guess what you are actually good at.
+L'errore più comune è un unico elenco di trenta voci, che costringe chi legge a indovinare in cosa sei davvero bravo.
+
+= Group it and order it by strength:
+Raggruppale e ordinale per forza:
+
+= Languages Python, Go, TypeScript, SQL Frameworks Django, FastAPI, React, Next.js Data Postgres, Redis, Kafka, dbt, Snowflake Infra AWS, Docker, Kubernetes, Terraform, GitHub Actions
+Linguaggi Python, Go, TypeScript, SQL Framework Django, FastAPI, React, Next.js Dati Postgres, Redis, Kafka, dbt, Snowflake Infra AWS, Docker, Kubernetes, Terraform, GitHub Actions
+
+= Four or five groups, five or six items each. Leave out anything you would not want to be interviewed on — a listed skill is an invitation. And drop the version numbers unless they matter (Python 3 is not a differentiator; Java 8 versus 21 sometimes is).
+Quattro o cinque gruppi, cinque o sei voci ciascuno. Lascia fuori ciò su cui non vorresti domande: una competenza scritta è un invito. E togli i numeri di versione, a meno che contino (Python 3 non ti distingue; Java 8 rispetto a 21 a volte sì).
+
+= Writing the experience bullets
+Scrivere i punti dell'esperienza
+
+= Structure that works: <1>what you built, the constraint, the measured result.</1>
+La struttura che funziona: <1>cosa hai costruito, il vincolo, il risultato misurato.</1>
+
+= Weak:
+Debole:
+
+= Worked on the payments service. Used Go and Kafka. Participated in code reviews.
+Ho lavorato sul servizio pagamenti. Ho usato Go e Kafka. Ho partecipato alle code review.
+
+= Strong:
+Forte:
+
+= Extracted payments from the Rails monolith into a Go service handling 4k req/s, keeping a zero-downtime cutover across 11 regions. Cut p99 latency from 900ms to 210ms and dropped failed-charge retries 38%.
+Pagamenti estratti dal monolite Rails in un servizio Go da 4.000 richieste al secondo, con passaggio senza interruzioni in 11 regioni. Latenza p99 da 900ms a 210ms e nuovi tentativi per addebiti falliti ridotti del 38%.
+
+= Same job. The second one shows scale, a real constraint, and two numbers. It is also harder to write, which is why most resumes do not.
+Stesso lavoro. Il secondo mostra la scala, un vincolo reale e due numeri. È anche più difficile da scrivere, ed è per questo che la maggior parte dei CV non lo fa.
+
+= If you genuinely cannot share numbers, give shape instead: "a service used by every internal team", "a migration across eleven regions", "a codebase of about 400k lines".
+Se davvero non puoi condividere numeri, dai la forma: «un servizio usato da ogni team interno», «una migrazione in undici regioni», «una base di codice di circa 400.000 righe».
+
+= Projects, and how many
+Progetti, e quanti
+
+= Two or three, with the same structure as a job entry: what it is, what it is built with, why it exists, what happened. A link if it is public.
+Due o tre, con la stessa struttura di un'esperienza: cos'è, con cosa è fatto, perché esiste, cosa è successo. Con un link se è pubblico.
+
+= Early career, projects can be your strongest section and should sit above education. Ten years in, one project is enough and only if it is genuinely interesting — a to-do app on a senior resume actively works against you.
+A inizio carriera i progetti possono essere la tua sezione più forte e stare sopra la formazione. Dopo dieci anni ne basta uno, e solo se è davvero interessante: un'app di promemoria nel CV di un senior gioca contro di te.
+
+= More on phrasing in the <1>action verbs guide</1> and <2>how to write a resume</2>.
+Altro sulla formulazione nella <1>guida ai verbi d'azione</1> e in <2>come scrivere un CV</2>.
+
+= Blueprint civil engineer resume template
+Modello di CV per ingegnere civile – Blueprint
+
+= Tech IT resume template
+Modello di CV per IT – Tech
+
+= Ship the resume
+Manda in produzione il tuo CV
+
+= Pick a layout, paste in your work, export the PDF.
+Scegli un layout, inserisci il tuo lavoro, esporta il PDF.
+
+= Academic CV Templates, Free | ResumeElite
+Modelli di CV accademico, gratis | ResumeElite
+
+= Free academic CV and student resume templates with hanging-indent publication lists, Europass structure and education-first layouts. Live preview, instant PDF.
+Modelli gratuiti di CV accademico e per studenti con elenchi di pubblicazioni, struttura Europass e formazione in testa. Anteprima dal vivo, PDF immediato.
+
+= Academic CV templates for research, teaching and study
+Modelli di CV accademico per ricerca, insegnamento e studio
+
+= Academic CV and student resume formatting
+Formattazione del CV accademico e da studente
+
+= How long should an academic CV be?
+Quanto deve essere lungo un CV accademico?
+
+= As long as the record needs. Two to four pages early on, ten or more for an established researcher. Unlike a resume there is no page limit, but every line still has to be information rather than filler.
+Quanto richiede il percorso. Da due a quattro pagine all'inizio, dieci o più per un ricercatore affermato. A differenza del CV aziendale non c'è un limite di pagine, ma ogni riga deve essere informazione e non riempitivo.
+
+= What is the difference between a CV and a resume?
+Qual è la differenza tra CV accademico e resume?
+
+= A CV is a complete scholarly record with no length limit, ordered education-first. A resume is a one or two page argument for a specific job, ordered experience-first. Applying to industry with a long CV usually hurts you.
+Il CV accademico è un registro scientifico completo, senza limiti di lunghezza, con la formazione in testa. Il resume è un argomento di una o due pagine per un lavoro preciso, con l'esperienza in testa. Candidarsi in azienda con un CV lunghissimo di solito penalizza.
+
+= Should a student resume include a GPA?
+Uno studente deve indicare la media o il voto di laurea?
+
+= Include it if it is strong -- roughly a 3.5 out of 4 or a UK 2:1 and above -- and leave it off otherwise. A cohort rank or a specific module grade is often more persuasive than an average.
+Sì se è alto, indicativamente da 105/110 in su o una media dal 28, altrimenti meglio ometterlo. Il voto di un esame specifico o della tesi spesso convince più della media.
+
+= What order should sections go in for a recent graduate?
+In che ordine vanno le sezioni per un neolaureato?
+
+= Education, then projects, then relevant coursework, then internships, then skills. Put whatever is genuinely strongest first, and keep unrelated part-time work at the bottom.
+Formazione, poi progetti, esami pertinenti, stage e competenze. Metti prima ciò che è davvero più forte e lascia in fondo i lavoretti non attinenti.
+
+= Do I need a Europass CV for European applications?
+Serve il CV Europass per candidarsi in Europa?
+
+= Only when an institution or public body asks for it by name. It is a verbose format, and for private-sector applications in Europe a normal well-formatted CV is usually received better.
+Solo quando un ente o un'istituzione pubblica lo chiede espressamente, cosa non rara nei concorsi e nei bandi italiani. È un formato prolisso, e nel settore privato un normale CV ben impaginato viene di solito accolto meglio.
+
+= How do I list publications where I am not first author?
+Come elenco le pubblicazioni di cui non sono primo autore?
+
+= Keep the real author order and bold your own name so a reader can find you. Never reorder authors to move yourself up -- it is checkable and it ends the application.
+Mantieni l'ordine reale degli autori e metti in grassetto il tuo nome, così si trova subito. Non riordinare mai gli autori per salire: è verificabile e chiude la candidatura.
+
+= Academic templates
+Modelli accademici
+
+= An academic CV is a different document from a resume, and treating them the same is the usual mistake. A resume argues that you can do a job in one or two pages. A CV records a scholarly record completely — publications, funding, teaching, service, conferences — and it grows for your whole career.
+Un CV accademico è un documento diverso da un CV per l'azienda, e trattarli allo stesso modo è l'errore tipico. Il secondo dimostra in una o due pagine che sai fare un lavoro. Il primo registra per intero un percorso scientifico — pubblicazioni, finanziamenti, didattica, incarichi, convegni — e cresce per tutta la carriera.
+
+= This collection covers both ends: full research CVs, and the education-first layouts that make sense when your degree is the strongest thing you have.
+Questa raccolta copre entrambi gli estremi: CV di ricerca completi e layout con la formazione in testa, sensati quando il titolo di studio è la cosa più forte che hai.
+
+= Start with Entry Level
+Inizia con Primo impiego
+
+= Academic and student layouts
+Layout accademici e per studenti
+
+= 8 templates for research CVs, graduate applications and first resumes.
+8 modelli per CV di ricerca, candidature post laurea e primi curriculum.
+
+= CV or resume?
+CV accademico o CV aziendale?
+
+= Resume
+CV aziendale
+
+= Length
+Lunghezza
+
+= As long as the record requires
+Quanto richiede il percorso
+
+= One or two pages
+Una o due pagine
+
+= Goal
+Obiettivo
+
+= Complete scholarly record
+Registro scientifico completo
+
+= Argument for one job
+Argomento per un lavoro
+
+= Publications
+Pubblicazioni
+
+= Full list, formatted citations
+Elenco completo, citazioni formattate
+
+= Selected, or omitted
+Selezionate o assenti
+
+= Teaching
+Didattica
+
+= Courses, levels, enrolment
+Corsi, livelli, numero di studenti
+
+= Rarely
+Raramente
+
+= Funding
+Finanziamenti
+
+= Grants, amounts, role
+Bandi, importi, ruolo
+
+= Ordering
+Ordine
+
+= Education first
+Prima la formazione
+
+= Experience first, usually
+Di solito prima l'esperienza
+
+= If you are applying for a postdoc, a fellowship, a lectureship or a PhD place, you want a CV. If you are a graduate applying to industry, you want a resume — and industry recruiters do get put off by an eight-page CV for a junior role.
+Se ti candidi per un assegno di ricerca, una borsa, una docenza universitaria o un dottorato, ti serve un CV accademico. Se sei neolaureato e ti candidi in azienda, ti serve un CV breve: i recruiter si scoraggiano davvero davanti a otto pagine per un ruolo junior.
+
+= <1><2>Academic CV</2></1> is the research layout. Georgia serif, small-caps section headings with rules that only span the heading, and hanging indents on every entry — the shape a publication list is supposed to have, where the first line sits out and continuations tuck under. It runs to as many pages as you need.
+<1><2>CV accademico</2></1> è il layout per la ricerca. Georgia, titoli in maiuscoletto con filetto lungo quanto il titolo e rientri sporgenti su ogni voce: la forma che dovrebbe avere un elenco di pubblicazioni, con la prima riga che sporge e le altre rientrate. Occupa tutte le pagine che servono.
+
+= <1>Harvard Style</1> is the centred Garamond convention with a double rule under the name. Standard for finance, consulting and law, and common for academic job letters in the US.
+<1>Stile Harvard</1> è la convenzione in Garamond centrato con doppia linea sotto il nome. Standard per finanza, consulenza e diritto, e comune per le candidature accademiche negli Stati Uniti.
+
+= <1>LaTeX Style</1> looks like a CV set in a LaTeX class — Times, thin section rules, light name weight. Familiar in maths, physics and CS, and it parses cleanly.
+<1>Stile LaTeX</1> sembra un CV composto in LaTeX: Times, filetti sottili, nome leggero. Familiare in matematica, fisica e informatica, e leggibile dai software.
+
+= <1>Traditional Serif</1> is book typography for the humanities, law and public institutions.
+<1>Tradizionale con grazie</1> è tipografia da libro per discipline umanistiche, diritto ed enti pubblici.
+
+= <1>Europass</1> follows the EU structured convention with labelled personal-detail rows. Some European institutions and public bodies still ask for it specifically. Use it when asked for, not by default — it is verbose.
+<1>Europass</1> segue la struttura dell'UE con dati personali etichettati. In Italia molti bandi, concorsi ed enti pubblici lo chiedono ancora espressamente. Usalo quando è richiesto, non per abitudine: è prolisso.
+
+= <1>Graduate</1> is education-first with a double-rule header, for a first or second job after a degree.
+<1>Neolaureato</1> mette la formazione in testa con doppia linea, per il primo o secondo lavoro dopo la laurea.
+
+= <1>Student</1> is the friendliest layout on the site: rounded cards with colour-coded sections, built to make coursework, projects and activities look substantial when employment history is thin.
+<1>Studente</1> è il layout più amichevole del sito: schede arrotondate con sezioni a colori, fatte per dare peso a esami, progetti e attività quando le esperienze di lavoro sono poche.
+
+= Sections a normal resume does not have
+Sezioni che un CV normale non ha
+
+= The editor lets you add and reorder sections, which matters more for academic CVs than anything else. The ones you are likely to want:
+L'editor permette di aggiungere e riordinare le sezioni, cosa che per i CV accademici conta più che altrove. Quelle che probabilmente ti serviranno:
+
+= <1>Publications</1> — reverse-chronological, consistent citation style, your name bolded so a reader can find you in a nine-author list. Split peer-reviewed from preprints and chapters if there are enough of them.
+<1>Pubblicazioni</1> — in ordine cronologico inverso, stile di citazione coerente, il tuo nome in grassetto per trovarti in un elenco di nove autori. Separa gli articoli con revisione tra pari da preprint e capitoli se sono abbastanza.
+
+= <1>Conferences</1> — talks and posters separately; note invited talks explicitly.
+<1>Convegni</1> — relazioni e poster separati; segnala esplicitamente gli interventi su invito.
+
+= <1>Funding</1> — grant, funder, amount, your role, dates. Do not be shy about amounts.
+<1>Finanziamenti</1> — bando, ente, importo, ruolo, date. Non essere timido sugli importi.
+
+= <1>Teaching</1> — course, level, your role, enrolment size.
+<1>Didattica</1> — corso, livello, ruolo, numero di studenti.
+
+= <1>Supervision</1> — students supervised, level, completion year.
+<1>Tesi seguite</1> — studenti, livello, anno di conclusione.
+
+= <1>Service</1> — reviewing, committees, editorial roles.
+<1>Incarichi</1> — revisioni, commissioni, ruoli editoriali.
+
+= <1>Courses</1> — for students, relevant modules with grades if they are good.
+<1>Esami</1> — per gli studenti, quelli pertinenti con il voto se è buono.
+
+= Ordering, for students
+L'ordine, per gli studenti
+
+= Whatever is strongest goes first, and early on that is almost never employment.
+La cosa più forte va per prima, e all'inizio quasi mai è il lavoro.
+
+= A sensible order for a recent graduate: Education, Projects, Relevant Coursework, Internships, Skills, Activities, Employment. If a summer job is genuinely relevant, move it up. If it was retail and you are applying to a lab, it belongs at the bottom as evidence you can hold a job, not as a headline.
+Un ordine sensato per un neolaureato: Formazione, Progetti, Esami pertinenti, Stage, Competenze, Attività, Lavoro. Se un impiego estivo è davvero pertinente, spostalo in alto. Se era in un negozio e ti candidi a un laboratorio, sta in fondo come prova che sai tenere un lavoro, non come titolo.
+
+= Two things students under-use: <1>a specific project section</1> (a dissertation with a one-line result is stronger than three bullets about a supermarket job), and <2>numbers</2> (a cohort rank, a grade average, a society you grew from 12 to 60 members).
+Due cose che gli studenti sfruttano poco: <1>una sezione progetti specifica</1> (una tesi con il risultato in una riga vale più di tre punti su un lavoro al supermercato) e <2>i numeri</2> (il voto, la media, un'associazione cresciuta da 12 a 60 iscritti).
+
+= More in our guide to writing a <1>resume with no experience</1>.
+Altro nella nostra guida al <1>CV senza esperienza</1>.
+
+= Formatting the publication list
+Formattare l'elenco delle pubblicazioni
+
+= Pick one style — APA, Chicago, Vancouver, whatever your field uses — and be consistent to the punctuation. Inconsistent citations are the fastest way to look careless to an academic reader.
+Scegli uno stile — APA, Chicago, Vancouver, quello del tuo settore — e rispettalo fino alla punteggiatura. Citazioni incoerenti sono il modo più rapido per apparire trascurati a un lettore accademico.
+
+= Bold your own name in the author list. In a nine-author paper, that one detail is the difference between a reader finding you and giving up.
+Metti in grassetto il tuo nome nell'elenco degli autori. In un articolo a nove firme, quel dettaglio decide se chi legge ti trova o rinuncia.
+
+= Number entries if the list is long: a hiring committee referring to "publication 14" is a good sign, and it is impossible without numbers.
+Numera le voci se l'elenco è lungo: una commissione che cita «la pubblicazione 14» è un buon segno, ed è impossibile senza numeri.
+
+= Build the CV
+Crea il CV
+

@@ -7,7 +7,8 @@ the browser from building the markup of every card.
 
 Needs Playwright + Pillow:  pip install playwright pillow && playwright install chromium
 Run from the repo root:      python build/render_thumbs.py   (then python build/build.py)
-Re-run whenever a template's design changes.
+Re-run whenever a template's design changes. The same run also writes the translated
+previews to /img/templates/<lang>/; limit it with --lang=en, --lang=sq or --lang=it.
 """
 import functools
 import http.server
@@ -25,8 +26,17 @@ SIZES = {"": 1000, "-400": 400}   # suffix -> pixel width
 OG_W, OG_H = 1200, 630
 
 
-def main(only):
-    os.makedirs(OUT, exist_ok=True)
+def main(args):
+    langs = [a[7:] for a in args if a.startswith("--lang=")] or ["en", "sq", "it"]
+    only = [a for a in args if not a.startswith("--")]
+    for lang in langs:
+        render(lang, only)
+
+
+def render(lang, only):
+    out = OUT if lang == "en" else os.path.join(OUT, lang)
+    prefix = "" if lang == "en" else "/" + lang
+    os.makedirs(out, exist_ok=True)
     handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=ROOT)
     handler.log_message = lambda *a: None
     srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
@@ -36,10 +46,10 @@ def main(only):
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page(viewport={"width": 1000, "height": 1300}, device_scale_factor=1000 / 794)
-        page.goto(base + "/editor.html")          # the template picker lists every id
+        page.goto(base + prefix + "/editor.html")          # the template picker lists every id
         page.wait_for_function("document.querySelectorAll('.tmpl-btn').length > 0")
         ids = page.evaluate("getTemplateIds()")
-        page.goto(base + "/ats-resume-templates/")
+        page.goto(base + prefix + "/ats-resume-templates/")
         page.wait_for_function("typeof buildTemplateThumbnailHtml === 'function'")
         if only:
             ids = [i for i in ids if i in only]
@@ -61,14 +71,14 @@ def main(only):
             for suffix, width in SIZES.items():
                 h = round(width * 1122 / 794)
                 img.resize((width, h), Image.LANCZOS).save(
-                    os.path.join(OUT, "%s%s.webp" % (tid, suffix)), "WEBP", quality=82, method=6)
+                    os.path.join(out, "%s%s.webp" % (tid, suffix)), "WEBP", quality=82, method=6)
             # Social card: the top of the resume on a soft backdrop, 1200x630.
             card = Image.new("RGB", (OG_W, OG_H), (226, 232, 240))
             w = 560
             top = img.resize((w, round(w * 1122 / 794)), Image.LANCZOS).crop((0, 0, w, OG_H - 50))
             card.paste(top, ((OG_W - w) // 2, 50))
-            card.save(os.path.join(OUT, "%s-og.jpg" % tid), "JPEG", quality=84, optimize=True)
-            print(tid)
+            card.save(os.path.join(out, "%s-og.jpg" % tid), "JPEG", quality=84, optimize=True)
+            print(lang, tid)
         browser.close()
     srv.shutdown()
 

@@ -18,6 +18,9 @@
 
   var STORE_KEY = 're_consent_v1';
   var CONFIG = window.RE_CONFIG || {};
+  var L10N = window.RE_L10N || {};
+  var LANG = (document.documentElement.lang || 'en').slice(0, 2);
+  function tr(str) { return L10N[str] || str; }
   var adsClient = (CONFIG.adsenseClient || '').trim();
   var gaId = (CONFIG.ga4Id || '').trim();
 
@@ -129,19 +132,19 @@
     banner.className = 'consent-bar';
     banner.setAttribute('role', 'dialog');
     banner.setAttribute('aria-live', 'polite');
-    banner.setAttribute('aria-label', 'Cookie consent');
+    banner.setAttribute('aria-label', tr('Cookie consent'));
     banner.innerHTML =
       '<div class="consent-inner">' +
         '<div class="consent-copy">' +
-          '<h2>Cookies on this site</h2>' +
-          '<p>Your resume never leaves your browser. Separately, we would like to use ' +
+          '<h2>' + tr('Cookies on this site') + '</h2>' +
+          '<p>' + tr('Your resume never leaves your browser. Separately, we would like to use ' +
           'cookies for advertising and anonymous analytics so the site can stay free. ' +
-          'You can change this at any time. ' +
-          '<a href="/cookies.html">Cookie policy</a></p>' +
+          'You can change this at any time.') +
+          ' <a href="' + (LANG === 'en' ? '' : '/' + LANG) + '/cookies.html">' + tr('Cookie policy') + '</a></p>' +
         '</div>' +
         '<div class="consent-actions">' +
-          '<button type="button" class="btn-consent-ghost" data-consent="reject">Reject non-essential</button>' +
-          '<button type="button" class="btn-consent-primary" data-consent="accept">Accept all</button>' +
+          '<button type="button" class="btn-consent-ghost" data-consent="reject">' + tr('Reject non-essential') + '</button>' +
+          '<button type="button" class="btn-consent-primary" data-consent="accept">' + tr('Accept all') + '</button>' +
         '</div>' +
       '</div>';
     document.body.appendChild(banner);

@@ -1,5 +1,15 @@
 /* ===== ResumeElite app.js ===== */
 
+// ---- Language ----
+// The /sq/ and /it/ pages load /i18n/<lang>.js first, which maps the English
+// strings below to that language. English pages have no map and pass straight through.
+// Stored values (levels, months, "Present") stay English; only what is shown changes.
+const L10N = window.RE_L10N || {};
+const PAGE_LANG = (document.documentElement.lang || 'en').slice(0, 2);
+const EDITOR_URL = (PAGE_LANG === 'en' ? '' : '/' + PAGE_LANG) + '/editor.html';
+function tr(str) { return Object.prototype.hasOwnProperty.call(L10N, str) ? L10N[str] : str; }
+function trDate(str) { return String(str || '').replace(/^[A-Z][a-z]+/, m => tr(m)); }
+
 // ---- State ----
 const state = {
   template: 'classic',
@@ -157,7 +167,7 @@ function initLanding() {
     card.addEventListener('click', (e) => {
       if (e.target.closest('a')) return;
       const t = card.dataset.template;
-      if (t) window.location.href = `editor.html?template=${t}`;
+      if (t) window.location.href = `${EDITOR_URL}?template=${t}`;
     });
   });
   initMobileNav();
@@ -192,13 +202,13 @@ function initHeroShowcase() {
     const slide = slides[index];
     if (label) {
       label.textContent = slide.dataset.label || slide.dataset.liveThumb;
-      label.href = `editor.html?template=${slide.dataset.liveThumb}`;
+      label.href = `${EDITOR_URL}?template=${slide.dataset.liveThumb}`;
     }
   };
   go(0);
 
   root.querySelector('.lp-show-front')?.addEventListener('click', () => {
-    window.location.href = `editor.html?template=${slides[index].dataset.liveThumb}`;
+    window.location.href = `${EDITOR_URL}?template=${slides[index].dataset.liveThumb}`;
   });
 
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -504,7 +514,7 @@ function bindClearBtn() {
   const btn = document.getElementById('clear-btn');
   if (!btn) return;
   btn.addEventListener('click', () => {
-    if (!confirm('Clear all resume data?')) return;
+    if (!confirm(tr('Clear all resume data?'))) return;
     localStorage.removeItem('rf_state');
     location.reload();
   });
@@ -573,8 +583,8 @@ function makeEntry(title, subtitle, content, removeCallback, type, index) {
       card.innerHTML = `
         <div class="entry-summary">
           <div class="entry-summary-text">
-            <div class="entry-summary-title">${esc(title) || 'Untitled'}</div>
-            <div class="entry-summary-subtitle">${esc(subtitle) || 'Click to edit'}</div>
+            <div class="entry-summary-title">${esc(tr(title)) || tr('Untitled')}</div>
+            <div class="entry-summary-subtitle">${esc(tr(subtitle)) || tr('Click to edit')}</div>
           </div>
           <button class="btn-edit-entry">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
@@ -599,7 +609,7 @@ function makeEntry(title, subtitle, content, removeCallback, type, index) {
 
       const btnDone = document.createElement('button');
       btnDone.className = 'btn-done';
-      btnDone.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Done';
+      btnDone.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> ' + tr('Done');
       btnDone.onclick = (e) => { 
         e.stopPropagation(); 
         card.classList.remove('expanded'); 
@@ -646,7 +656,7 @@ function makeEntry(title, subtitle, content, removeCallback, type, index) {
 function makeInput(label, val, onInput, placeholder = '') {
   const g = document.createElement('div');
   g.className = 'form-group';
-  g.innerHTML = `<label>${label}</label><input type="text" value="${esc(val)}" placeholder="${placeholder}" />`;
+  g.innerHTML = `<label>${tr(label)}</label><input type="text" value="${esc(val)}" placeholder="${esc(tr(placeholder))}" />`;
   g.querySelector('input').addEventListener('input', e => onInput(e.target.value));
   return g;
 }
@@ -675,20 +685,20 @@ function makeDateDropdowns(label, value, onInput, includePresent = false) {
 
   g.innerHTML = `
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;">
-      <label style="margin:0;">${label}</label>
+      <label style="margin:0;">${tr(label)}</label>
       ${includePresent ? `
         <div class="present-toggle">
           <label class="switch">
             <input type="checkbox" ${isPresent ? 'checked' : ''} />
             <span class="slider"></span>
           </label>
-          <span>Present</span>
+          <span>${tr('Present')}</span>
         </div>
       ` : ''}
     </div>
     <div class="date-select-row">
-      <select class="m-select"><option value="">Month</option>${months.map(m => `<option value="${m}" ${m === mVal ? 'selected' : ''}>${m}</option>`).join('')}</select>
-      <select class="y-select"><option value="">Year</option>${years.map(y => `<option value="${y}" ${String(y) === String(yVal) ? 'selected' : ''}>${y}</option>`).join('')}</select>
+      <select class="m-select"><option value="">${tr('Month')}</option>${months.map(m => `<option value="${m}" ${m === mVal ? 'selected' : ''}>${tr(m)}</option>`).join('')}</select>
+      <select class="y-select"><option value="">${tr('Year')}</option>${years.map(y => `<option value="${y}" ${String(y) === String(yVal) ? 'selected' : ''}>${y}</option>`).join('')}</select>
     </div>
   `;
 
@@ -720,22 +730,22 @@ function makeRichText(label, val, onInput, placeholder = '') {
   const g = document.createElement('div');
   g.className = 'form-group';
   g.innerHTML = `
-    <label>${label}</label>
+    <label>${tr(label)}</label>
     <div class="rt-toolbar">
-      <button class="rt-btn" title="Bold"><b>B</b></button>
-      <button class="rt-btn" title="Italic" style="font-style:italic">I</button>
-      <button class="rt-btn" title="Underline" style="text-decoration:underline">U</button>
+      <button class="rt-btn" title="${tr('Bold')}"><b>B</b></button>
+      <button class="rt-btn" title="${tr('Italic')}" style="font-style:italic">I</button>
+      <button class="rt-btn" title="${tr('Underline')}" style="text-decoration:underline">U</button>
       <div class="rt-divider"></div>
-      <button class="rt-btn" title="Link">🔗</button>
+      <button class="rt-btn" title="${tr('Link')}">🔗</button>
       <div class="rt-divider"></div>
-      <button class="rt-btn" title="Bulleted List">⁝≡</button>
-      <button class="rt-btn" title="Numbered List">1≡</button>
+      <button class="rt-btn" title="${tr('Bulleted List')}">⁝≡</button>
+      <button class="rt-btn" title="${tr('Numbered List')}">1≡</button>
       <div class="rt-divider"></div>
-      <button class="rt-btn" title="Align Left">≡</button>
-      <button class="rt-btn" title="Align Center">⌄</button>
-      <button class="rt-btn btn-ai-spark">✨ AI Suggestions</button>
+      <button class="rt-btn" title="${tr('Align Left')}">≡</button>
+      <button class="rt-btn" title="${tr('Align Center')}">⌄</button>
+      <button class="rt-btn btn-ai-spark">✨ ${tr('AI Suggestions')}</button>
     </div>
-    <textarea class="rt-area" rows="4" placeholder="${placeholder}">${esc(val)}</textarea>
+    <textarea class="rt-area" rows="4" placeholder="${esc(tr(placeholder))}">${esc(val)}</textarea>
   `;
   g.querySelector('textarea').addEventListener('input', e => onInput(e.target.value));
   return g;
@@ -743,7 +753,7 @@ function makeRichText(label, val, onInput, placeholder = '') {
 function makeTextarea(label, val, onInput, placeholder = '', rows = 3) {
   const g = document.createElement('div');
   g.className = 'form-group';
-  g.innerHTML = `<label>${label}</label><textarea rows="${rows}" placeholder="${placeholder}">${esc(val)}</textarea>`;
+  g.innerHTML = `<label>${tr(label)}</label><textarea rows="${rows}" placeholder="${esc(tr(placeholder))}">${esc(val)}</textarea>`;
   g.querySelector('textarea').addEventListener('input', e => onInput(e.target.value));
   return g;
 }
@@ -757,9 +767,9 @@ function makeSelect(label, val, options, onInput) {
   const g = document.createElement('div');
   g.className = 'form-group';
   const sel = document.createElement('select');
-  options.forEach(o => { const opt = document.createElement('option'); opt.value = o; opt.textContent = o; if (o === val) opt.selected = true; sel.appendChild(opt); });
+  options.forEach(o => { const opt = document.createElement('option'); opt.value = o; opt.textContent = tr(o); if (o === val) opt.selected = true; sel.appendChild(opt); });
   sel.addEventListener('change', e => onInput(e.target.value));
-  g.innerHTML = `<label>${label}</label>`;
+  g.innerHTML = `<label>${tr(label)}</label>`;
   g.appendChild(sel);
   return g;
 }
@@ -1106,7 +1116,7 @@ function renderAllDynamic() {
   if (sigTextEl) sigTextEl.value = state.signature.text || '';
 
   const customTitleEl = document.getElementById('customTitle');
-  if (customTitleEl) customTitleEl.value = state.custom.title || '';
+  if (customTitleEl) customTitleEl.value = tr(state.custom.title || '');
 
   const customContentEl = document.getElementById('customContent');
   if (customContentEl) customContentEl.value = state.custom.content || '';
@@ -1145,7 +1155,7 @@ function renderPreview() {
   const html = isSample ? buildSamplePreviewHtml(tmpl) : buildTemplateHtml(tmpl);
   preview.dataset.sample = isSample ? '1' : '';
   const label = document.getElementById('preview-label-text');
-  if (label) label.textContent = isSample ? 'Example preview' : 'Live preview';
+  if (label) label.textContent = tr(isSample ? 'Example preview' : 'Live preview');
 
   preview.className = `resume-page ${templateRootClass(tmpl)}`;
   preview.innerHTML = html;
@@ -1773,13 +1783,13 @@ function cvLevel(value) {
 
 function cvLevelLabel(value) {
   if (value === undefined || value === null || value === '') return '';
-  return Number.isNaN(Number(value)) ? esc(value) : '';
+  return Number.isNaN(Number(value)) ? esc(tr(value)) : '';
 }
 
 function cvRange(start, end) {
   if (!start && !end) return '';
-  if (!start) return esc(end);
-  return `${esc(start)} – ${esc(end) || 'Present'}`;
+  if (!start) return esc(trDate(end));
+  return `${esc(trDate(start))} – ${esc(trDate(end)) || tr('Present')}`;
 }
 
 function cvDesc(str) {
@@ -1808,8 +1818,8 @@ function cvItem({ role = '', org = '', loc = '', date = '', desc = '', orgFirst 
 }
 
 function cvTitle(id, cfg) {
-  if (id === 'custom') return esc(state.custom.title || 'Custom Section');
-  return cfg.titles[id] || CV_TITLES[id] || id;
+  if (id === 'custom') return esc(tr(state.custom.title || 'Custom Section'));
+  return tr(cfg.titles[id] || CV_TITLES[id] || id);
 }
 
 function cvSec(id, cfg, body, num, keep = false) {
@@ -1866,7 +1876,7 @@ function cvSectionHtml(id, cfg, num) {
     case 'education': {
       const list = s.education.filter(e => e.degree || e.institution);
       return cvSec(id, cfg, list.map(e => cvItem({
-        role: esc(e.degree) + (e.field ? ` in ${esc(e.field)}` : ''), org: esc(e.institution), loc: esc(e.location),
+        role: esc(e.degree) + (e.field ? `${tr(' in ')}${esc(e.field)}` : ''), org: esc(e.institution), loc: esc(e.location),
         date: cvRange(e.startDate, e.endDate), desc: cvDesc(e.description), orgFirst: cfg.orgFirst
       })).join(''), num);
     }
@@ -1880,18 +1890,18 @@ function cvSectionHtml(id, cfg, num) {
     case 'certifications': {
       const list = s.certifications.filter(c => c.name && c.name.trim());
       return cvSec(id, cfg, list.map(c => cvItem({
-        role: esc(c.name), org: esc(c.issuer), date: esc(c.date), desc: cvDesc(c.description)
+        role: esc(c.name), org: esc(c.issuer), date: esc(trDate(c.date)), desc: cvDesc(c.description)
       })).join(''), num);
     }
     case 'activities': {
       const list = s.activities.filter(a => a.name || a.organization);
       return cvSec(id, cfg, list.map(a => cvItem({
-        role: esc(a.name), org: esc(a.organization), date: esc(a.date), desc: cvDesc(a.description)
+        role: esc(a.name), org: esc(a.organization), date: esc(trDate(a.date)), desc: cvDesc(a.description)
       })).join(''), num);
     }
     case 'courses': {
       const list = s.courses.filter(c => c.name || c.institution);
-      return cvSec(id, cfg, list.map(c => cvItem({ role: esc(c.name), org: esc(c.institution), date: esc(c.date) })).join(''), num);
+      return cvSec(id, cfg, list.map(c => cvItem({ role: esc(c.name), org: esc(c.institution), date: esc(trDate(c.date)) })).join(''), num);
     }
     case 'references': {
       const list = s.references.filter(r => r.name || r.company);
@@ -1921,7 +1931,7 @@ function cvSectionHtml(id, cfg, num) {
       if (!sig.text && !sig.image) return '';
       return `<div class="cv-signature cv-keep">
           ${sig.image ? `<img class="cv-sig-img" src="${sig.image}" alt="Signature" />` : `<div class="cv-sig-text">${esc(sig.text)}</div>`}
-          <div class="cv-sig-label">Signature</div>
+          <div class="cv-sig-label">${tr('Signature')}</div>
         </div>`;
     }
     case 'footer':
@@ -1958,7 +1968,7 @@ function cvContacts(cfg) {
     return `<div class="cv-contacts cv-contacts-plain">${entries.map(([k, v]) => `<span class="cv-c cv-c-${k}">${v}</span>`).join('<span class="cv-c-sep"> | </span>')}</div>`;
   }
   if (cfg.contactStyle === 'labels') {
-    return `<div class="cv-contacts cv-contacts-labels">${entries.map(([k, v]) => `<div class="cv-c cv-c-${k}"><span class="cv-cl">${CV_CONTACT_LABELS[k]}</span><span class="cv-cv">${v}</span></div>`).join('')}</div>`;
+    return `<div class="cv-contacts cv-contacts-labels">${entries.map(([k, v]) => `<div class="cv-c cv-c-${k}"><span class="cv-cl">${tr(CV_CONTACT_LABELS[k])}</span><span class="cv-cv">${v}</span></div>`).join('')}</div>`;
   }
   const iconTmpl = cfg.solidIcons ? 'bold' : 'modern';
   const iconKey = { license: 'license', civil: 'civil' };
@@ -1975,12 +1985,12 @@ function cvHeader(cfg) {
   const first = esc(p.firstName), last = esc(p.lastName);
   const name = (first || last)
     ? `<span class="cv-first">${first}</span>${first && last ? ' ' : ''}<span class="cv-last">${last}</span>`
-    : '<span class="cv-first">Your</span> <span class="cv-last">Name</span>';
+    : `<span class="cv-first">${tr('Your')}</span> <span class="cv-last">${tr('Name')}</span>`;
   const title = state.showJobTitle === false ? '' : esc(p.jobTitle);
   return `<header class="cv-head">
       ${cvPhoto(cfg, 'header')}
       <div class="cv-id">
-        ${cfg.kicker ? `<div class="cv-kicker">${cfg.kicker}</div>` : ''}
+        ${cfg.kicker ? `<div class="cv-kicker">${tr(cfg.kicker)}</div>` : ''}
         <h1 class="cv-name">${name}</h1>
         ${title ? `<div class="cv-title">${title}</div>` : ''}
       </div>
@@ -2189,6 +2199,26 @@ function applyThumbnailState(tmpl) {
   state.custom = { title: 'Selected Work', content: 'Available portfolio case studies on request.' };
   state.visibleSections = ['summary', 'experience', 'education', 'skills', 'languages', 'projects', 'certifications'];
   applyThumbnailSample(CV_SAMPLES[tmpl]);
+  translateSampleState();
+}
+
+// Example content in the page language. Levels, dates and "Present" are stored
+// values, so they stay English here and are translated when shown.
+function translateSampleState() {
+  if (PAGE_LANG === 'en') return;
+  ['jobTitle', 'city', 'country'].forEach(k => { state.personal[k] = tr(state.personal[k]); });
+  ['summary', 'hobbies', 'footer'].forEach(k => { state[k] = tr(state[k]); });
+  state.custom = { title: tr(state.custom.title), content: tr(state.custom.content) };
+  ['experience', 'education', 'skills', 'languages', 'projects', 'certifications', 'internships',
+    'activities', 'courses', 'qualities', 'achievements'].forEach(id => {
+    state[id] = state[id].map(item => {
+      const out = { ...item };
+      ['name', 'position', 'degree', 'description', 'tech', 'location', 'organization'].forEach(k => {
+        if (out[k]) out[k] = tr(out[k]);
+      });
+      return out;
+    });
+  });
 }
 
 function applyThumbnailSample(sample) {
@@ -2273,8 +2303,8 @@ function hexToRgba(hex, a) {
   const r = parseInt(hex.slice(1, 3), 16), g = parseInt(hex.slice(3, 5), 16), b = parseInt(hex.slice(5, 7), 16);
   return `rgba(${r},${g},${b},${a})`;
 }
-function getName() { const f = state.personal.firstName, l = state.personal.lastName; return (f || l) ? esc(f) + ' ' + esc(l) : 'Your Name'; }
-function getTitle() { return esc(state.personal.jobTitle) || 'Job Title'; }
+function getName() { const f = state.personal.firstName, l = state.personal.lastName; return (f || l) ? esc(f) + ' ' + esc(l) : tr('Your Name'); }
+function getTitle() { return esc(state.personal.jobTitle) || tr('Job Title'); }
 function formatBullets(str = '') {
   if (!str) return '';
   // Split by newline and filter empty
@@ -2358,7 +2388,7 @@ function getIcon(type, tmpl) {
   return emojis[type] || '';
 }
 
-function sectionTitle(label) { return `<div class="r-section-title">${label}</div>`; }
+function sectionTitle(label) { return `<div class="r-section-title">${tr(label)}</div>`; }
 
 function orderedVisibleSectionIds(ids) {
   const requested = Array.isArray(ids) ? ids : [];
@@ -2438,7 +2468,7 @@ function profSectionWrapper(label, content, extraClass = '') {
   if (!content) return '';
   return `
     <div class="prof-section ${extraClass}">
-      <div class="prof-section-label">${label}</div>
+      <div class="prof-section-label">${tr(label)}</div>
       ${content}
     </div>
   `;
@@ -2456,7 +2486,7 @@ function profExpSection() {
   if (!list.length) return '';
   const rows = list.map(e => `
     <div class="prof-item-row">
-      <div class="prof-date-side">${e.startDate ? esc(e.startDate) + ' - ' + (esc(e.endDate) || 'Present') : ''}</div>
+      <div class="prof-date-side">${e.startDate ? esc(trDate(e.startDate)) + ' - ' + (esc(trDate(e.endDate)) || tr('Present')) : ''}</div>
       <div class="prof-bullet-side"><span class="prof-sq"></span></div>
       <div class="prof-content-side">
         <div class="prof-item-title">${esc(e.position)}</div>
@@ -2472,7 +2502,7 @@ function profEduSection() {
   if (!list.length) return '';
   const rows = list.map(e => `
     <div class="prof-item-row">
-      <div class="prof-date-side">${e.startDate ? esc(e.startDate) + ' - ' + (esc(e.endDate) || 'Present') : ''}</div>
+      <div class="prof-date-side">${e.startDate ? esc(trDate(e.startDate)) + ' - ' + (esc(trDate(e.endDate)) || tr('Present')) : ''}</div>
       <div class="prof-bullet-side"><span class="prof-sq"></span></div>
       <div class="prof-content-side">
         <div class="prof-item-title">${esc(e.degree)}${e.field ? ', ' + esc(e.field) : ''}</div>
@@ -2502,7 +2532,7 @@ function profCertSection() {
   if (!list.length) return '';
   const rows = list.map(c => `
     <div class="prof-item-row">
-      <div class="prof-date-side">${esc(c.date || '')}</div>
+      <div class="prof-date-side">${esc(trDate(c.date))}</div>
       <div class="prof-bullet-side"><span class="prof-sq"></span></div>
       <div class="prof-content-side">
         <div class="prof-item-title">${esc(c.name)}</div>
@@ -2535,7 +2565,7 @@ function profInternshipSection() {
   if (!list.length) return '';
   const rows = list.map(e => `
     <div class="prof-item-row">
-      <div class="prof-date-side">${e.startDate ? esc(e.startDate) + ' - ' + (esc(e.endDate) || 'Present') : ''}</div>
+      <div class="prof-date-side">${e.startDate ? esc(trDate(e.startDate)) + ' - ' + (esc(trDate(e.endDate)) || tr('Present')) : ''}</div>
       <div class="prof-bullet-side"><span class="prof-sq"></span></div>
       <div class="prof-content-side">
         <div class="prof-item-title">${esc(e.position)}</div>
@@ -2551,7 +2581,7 @@ function profActivitySection() {
   if (!list.length) return '';
   const rows = list.map(a => `
     <div class="prof-item-row">
-      <div class="prof-date-side">${esc(a.date || '')}</div>
+      <div class="prof-date-side">${esc(trDate(a.date))}</div>
       <div class="prof-bullet-side"><span class="prof-sq"></span></div>
       <div class="prof-content-side">
         <div class="prof-item-title">${esc(a.name)}</div>
@@ -2575,7 +2605,7 @@ function profCourseSection() {
   if (!list.length) return '';
   const rows = list.map(c => `
     <div class="prof-item-row">
-      <div class="prof-date-side">${esc(c.date || '')}</div>
+      <div class="prof-date-side">${esc(trDate(c.date))}</div>
       <div class="prof-bullet-side"><span class="prof-sq"></span></div>
       <div class="prof-content-side">
         <div class="prof-item-title">${esc(c.name)}</div>
@@ -2590,7 +2620,7 @@ function profReferenceSection() {
   if (!list.length) return '';
   const rows = list.map(r => `
     <div class="prof-item-row">
-      <div class="prof-date-side">Reference</div>
+      <div class="prof-date-side">${tr('Reference')}</div>
       <div class="prof-bullet-side"><span class="prof-sq"></span></div>
       <div class="prof-content-side">
         <div class="prof-item-title">${esc(r.name)}</div>
@@ -2615,7 +2645,7 @@ function profAchievementSection() {
   if (!list.length) return '';
   const rows = list.map(a => `
     <div class="prof-item-row">
-      <div class="prof-date-side">Award</div>
+      <div class="prof-date-side">${tr('Award')}</div>
       <div class="prof-bullet-side"><span class="prof-sq"></span></div>
       <div class="prof-content-side">
         <div class="prof-item-title">${esc(a.name)}</div>
@@ -2629,7 +2659,7 @@ function profSignatureSection() {
   if (!state.signature.text) return '';
   const content = `<div class="prof-content-side" style="grid-column:3;text-align:right;margin-top:20px;">
     <div style="font-family:'Playfair Display', serif;font-size:1.8rem;font-style:italic;color:#3b82f6;">${esc(state.signature.text)}</div>
-    <div style="border-top:1px solid #e2e8f0;display:inline-block;padding-top:4px;margin-top:4px;min-width:150px;font-size:0.8rem;text-transform:uppercase;">Signature</div>
+    <div style="border-top:1px solid #e2e8f0;display:inline-block;padding-top:4px;margin-top:4px;min-width:150px;font-size:0.8rem;text-transform:uppercase;">${tr('Signature')}</div>
   </div>`;
   return profSectionWrapper('Signature', content);
 }
@@ -2987,7 +3017,7 @@ function bindDownloadBtn() {
       applyZoom();
     }
 
-    btn.innerHTML = `<span style="display:inline-block;animation:spin 1s linear infinite;">⏳</span> Generating...`;
+    btn.innerHTML = `<span style="display:inline-block;animation:spin 1s linear infinite;">⏳</span> ${tr('Generating...')}`;
     btn.disabled = true;
 
     const element = document.getElementById('resume-preview');
@@ -3010,7 +3040,7 @@ function bindDownloadBtn() {
         zoom = oldZoom;
         applyZoom();
       }
-      btn.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" /></svg> Download PDF`;
+      btn.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" /></svg> ${tr('Download PDF')}`;
       btn.disabled = false;
     };
 
@@ -3079,7 +3109,7 @@ function bindDownloadBtn() {
       pdf.save(fn);
     } catch (err) {
       console.error('PDF export failed', err);
-      alert(`PDF export failed: ${err.message || 'Please refresh the page and try again.'}`);
+      alert(`${tr('PDF export failed')}: ${err.message || tr('Please refresh the page and try again.')}`);
     } finally {
       resetDownloadButton();
     }
@@ -3470,7 +3500,7 @@ function askForDetails() {
   const start = document.getElementById('ed-start');
   if (start) {
     start.classList.add('is-asking');
-    start.querySelector('p').textContent = 'Add your details before downloading. The preview is only an example.';
+    start.querySelector('p').textContent = tr('Add your details before downloading. The preview is only an example.');
   }
   const first = document.getElementById('firstName');
   if (first) first.focus();
@@ -3501,12 +3531,12 @@ function updateResumeScore() {
   const score = checks.reduce((sum, [done, pts]) => sum + (done ? pts : 0), 0);
   const next = checks.find(([done]) => !done);
   box.dataset.level = score >= 80 ? 'great' : score >= 50 ? 'good' : 'low';
-  box.querySelector('.ed-score-value').textContent = score + '% complete';
+  box.querySelector('.ed-score-value').textContent = score + tr('% complete');
   box.querySelector('.ed-score-fill').style.width = score + '%';
   box.querySelector('.ed-score-bar').setAttribute('aria-valuenow', String(score));
   box.querySelector('.ed-score-tip').innerHTML = next
-    ? 'Next: ' + next[2]
-    : 'Looks complete. Tailor the summary and skills to each job before you send it.';
+    ? tr('Next: ') + tr(next[2])
+    : tr('Looks complete. Tailor the summary and skills to each job before you send it.');
 }
 
 function updateSectionCounts() {
@@ -3521,7 +3551,7 @@ function scheduleEditorMeta() {
   const status = document.getElementById('ed-save-status');
   if (status) {
     status.classList.add('is-saving');
-    status.querySelector('span').textContent = 'Saving…';
+    status.querySelector('span').textContent = tr('Saving…');
   }
   clearTimeout(editorMetaTimer);
   editorMetaTimer = setTimeout(() => {
@@ -3529,7 +3559,7 @@ function scheduleEditorMeta() {
     updateSectionCounts();
     if (status) {
       status.classList.remove('is-saving');
-      status.querySelector('span').textContent = 'Saved in this browser';
+      status.querySelector('span').textContent = tr('Saved in this browser');
     }
     const start = document.getElementById('ed-start');
     if (start && !resumeIsBlank()) start.remove();
@@ -3550,7 +3580,7 @@ function fillWithExample() {
   // full-length summary and five skills so it shows what a finished resume looks like.
   if (plainLength(state.summary) < 120) {
     state.summary = state.summary.replace(/\.?$/, '. ')
-      + 'Known for turning complex requirements into simple, well-tested solutions that teams and customers rely on.';
+      + tr('Known for turning complex requirements into simple, well-tested solutions that teams and customers rely on.');
   }
   // Projects and certifications always show in the editor, so sample entries that
   // do not belong to this person (a nurse's "Figma" project) must be removed, not hidden.
@@ -3559,7 +3589,7 @@ function fillWithExample() {
   state.signature = { text: '', image: null };
   state.custom = { title: 'Custom Section', content: '' };
   const extraSkills = ['Communication', 'Project Planning', 'Stakeholder Management'];
-  while (state.skills.length < 5 && extraSkills.length) state.skills.push({ name: extraSkills.shift(), level: 80 });
+  while (state.skills.length < 5 && extraSkills.length) state.skills.push({ name: tr(extraSkills.shift()), level: 80 });
   try { localStorage.setItem('rf_state', JSON.stringify(state)); } catch (e) { }
   location.reload();
 }
@@ -3582,14 +3612,14 @@ function initEditorPro() {
   status.className = 'ed-save-status';
   status.id = 'ed-save-status';
   status.setAttribute('role', 'status');
-  status.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Saved in this browser</span>';
+  status.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>' + tr('Saved in this browser') + '</span>';
   actions.insertBefore(status, actions.firstChild);
 
   // Resume score.
   const score = document.createElement('section');
   score.className = 'ed-score';
   score.id = 'ed-score';
-  score.setAttribute('aria-label', 'Resume completeness');
+  score.setAttribute('aria-label', tr('Resume completeness'));
   score.innerHTML = '<div class="ed-score-top"><p class="ed-score-tip"></p><span class="ed-score-value">0%</span></div>'
     + '<div class="ed-score-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="ed-score-fill"></div></div>';
   scroll.insertBefore(score, scroll.firstChild);
@@ -3599,8 +3629,8 @@ function initEditorPro() {
     const start = document.createElement('section');
     start.className = 'ed-start';
     start.id = 'ed-start';
-    start.innerHTML = '<p>The preview shows an example. Start typing to make it yours.</p>'
-      + '<button type="button" class="ed-btn" id="ed-fill-example">Edit the example</button>';
+    start.innerHTML = '<p>' + tr('The preview shows an example. Start typing to make it yours.') + '</p>'
+      + '<button type="button" class="ed-btn" id="ed-fill-example">' + tr('Edit the example') + '</button>';
     scroll.insertBefore(start, score);
     start.querySelector('#ed-fill-example').addEventListener('click', fillWithExample);
   }

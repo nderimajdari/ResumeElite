@@ -1,0 +1,1410 @@
+= Will applicant tracking systems read the sidebar?
+A e lexojnë sistemet kolonën anësore?
+
+= Yes. The text is real; parsers usually read the main column and then the sidebar. For very strict portals, use a single-column template.
+Po. Teksti është i vërtetë; sistemet zakonisht lexojnë kolonën kryesore dhe pastaj anësoren. Për portale shumë të rrepta përdor një shabllon me një kolonë.
+
+= A colourful resume that stays tidy: a colour-wash sidebar holds your name, photo and contact details, and the main column is clean white for your experience. You get a bold first impression on the left and easy reading on the right.
+Një CV me ngjyra që mbetet e rregullt: kolona me ngjyrë mban emrin, foton dhe kontaktet, dhe kolona kryesore është e bardhë për përvojën. Përshtypje e fortë majtas, lexim i lehtë djathtas.
+
+= Marketing, hospitality, sales, design, events
+Marketing, hoteleri, shitje, dizajn, ngjarje
+
+= Colour sidebar with photo, white main column
+Kolonë me ngjyrë dhe foto, kolonë kryesore e bardhë
+
+= Real text; sidebar is read after the main column
+Tekst i vërtetë; anësorja lexohet pas kryesores
+
+= Colour without the clutter
+Ngjyrë pa rrëmujë
+
+= Most "colorful" resume templates put colour everywhere: headings, icons, bars, backgrounds. The result is hard to read. This template keeps all the colour in one place, the sidebar, and leaves the main column clean. The page looks bright, but the part a recruiter reads is as calm as a plain resume.
+Shumica e shablloneve me ngjyra e vënë ngjyrën kudo: tituj, ikona, shirita, sfonde. Rezultati lexohet me vështirësi. Ky e mban të gjithën në një vend, te kolona anësore, dhe e lë kryesoren të pastër. Faqja duket e gjallë, por pjesa që lexon rekrutuesi është e qetë si te një CV e thjeshtë.
+
+= <1>Sidebar</1> — photo (optional), name, job title, contact details, skills, languages. Short items only.
+<1>Kolona anësore</1> — foto (sipas dëshirës), emri, titulli, kontaktet, aftësitë, gjuhët. Vetëm gjëra të shkurtra.
+
+= <1>Main column</1> — profile, experience, education. This is where your sentences go.
+<1>Kolona kryesore</1> — profili, përvoja, arsimi. Këtu shkojnë fjalitë.
+
+= The sidebar colour follows the accent you choose in the editor. Navy, teal and burgundy look professional; coral and violet feel more creative.
+Ngjyra e kolonës ndjek ngjyrën që zgjedh në editor. Blu e thellë, tirkuaz dhe bordo duken profesionale; korali dhe vjollca duken më kreative.
+
+= With or without a photo
+Me ose pa foto
+
+= The sidebar is designed around a photo but looks complete without one. Leave the photo out for the US, UK, Canada and Australia, where employers usually prefer resumes without them. In much of Europe, the Gulf and Asia a photo is still common; see <1>should you put a photo on your resume</1>.
+Kolona është dizajnuar rreth një fotoje, por duket e plotë edhe pa të. Lëre jashtë për SHBA, Mbretëri të Bashkuar, Kanada dhe Australi, ku punëdhënësit zakonisht i duan CV-të pa foto. Në një pjesë të madhe të Evropës, Gjirit dhe Azisë fotoja është ende e zakonshme; shiko <1>a duhet foto në CV</1>.
+
+= Similar designs
+Dizajne të ngjashme
+
+= <1>Modern</1> uses the same sidebar idea with a solid colour. <2>Pastel</2> is softer.
+<1>Modern</1> ka të njëjtën ide kolone me një ngjyrë të plotë. <2>Pastel</2> është më i butë.
+
+= Gradient Resume Template, Free Mesh Gradient CV | ResumeElite
+Shabllon CV me gradient, falas | ResumeElite
+
+= A free gradient resume template with a mesh-gradient masthead and a glass side rail. Built for design, marketing and product roles. Live editor, PDF download.
+Shabllon CV me gradient falas, me kokë shumëngjyrëshe dhe kolonë anësore si xham. Për role dizajni, marketingu dhe produkti. Shkarkim në PDF.
+
+= Aurora resume template
+Shabllon CV Aurora
+
+= The Aurora gradient resume template
+Shablloni i CV-së me gradient Aurora
+
+= What is a gradient resume?
+Çfarë është një CV me gradient?
+
+= A resume that uses a smooth blend of colours, here in the masthead behind your name, to give a modern, brand-led first impression.
+Një CV që përdor një kalim të butë ngjyrash, këtu në kokë pas emrit, për një përshtypje moderne si e një marke.
+
+= Is a gradient resume too much?
+A është tepër një CV me gradient?
+
+= Not for design, marketing and product roles. The gradient is limited to the masthead, so the content stays easy to read.
+Jo për role dizajni, marketingu dhe produkti. Gradienti kufizohet te koka, ndaj përmbajtja mbetet e lexueshme.
+
+= Can I print it?
+A mund ta printoj?
+
+= Yes. Only the masthead carries strong colour; the body is light, so it prints well.
+Po. Vetëm koka ka ngjyrë të fortë; trupi është i çelët, ndaj printohet mirë.
+
+= A mesh-gradient masthead, the soft multi-colour blend used across current brand sites, with a frosted glass side rail below it. The top of the page is eye-catching; everything under it is clean and structured.
+Kokë me përzierje të butë shumëngjyrëshe, si te faqet e markave të sotme, me një kolonë si xham i mjegullt poshtë. Kreu i faqes bie në sy; gjithçka poshtë tij është e pastër dhe e strukturuar.
+
+= Brand, product design, marketing, content, UX
+Marka, dizajn produkti, marketing, përmbajtje, UX
+
+= Gradient masthead, main column, glass rail
+Kokë me gradient, kolonë kryesore, kolonë si xham
+
+= Real text; use Simple for portals
+Tekst i vërtetë; I thjeshtë për portale
+
+= Who it is for
+Për kë është
+
+= Designers, brand and content marketers, product people and anyone applying to a company with a strong visual identity. A gradient masthead shows you follow current design without needing a portfolio-style layout.
+Dizajnerë, marketerë marke dhe përmbajtjeje, njerëz të produktit dhe kushdo që aplikon te një kompani me identitet të fortë pamor. Koka me gradient tregon se e ndjek dizajnin e sotëm pa pasur nevojë për pamje portofoli.
+
+= Using the masthead well
+Si ta përdorësh mirë kokën
+
+= The masthead holds your name and job title. Keep the title specific to the job: "Brand designer, packaging and identity" beats "Creative professional". The gradient takes its main colour from your accent, so choose one that suits the employer's brand without copying it.
+Koka mban emrin dhe titullin e punës. Bëje titullin konkret: "Dizajner marke, ambalazh dhe identitet" fiton ndaj "Profesionist kreativ". Gradienti merr ngjyrën tënde kryesore, ndaj zgjidh një që i shkon markës së punëdhënësit pa e kopjuar.
+
+= The rest of the page
+Pjesa tjetër e faqes
+
+= <1>Main column</1> — a two-line profile, then experience with measurable bullets ("Redesigned onboarding emails; activation up 18%").
+<1>Kolona kryesore</1> — profil me dy rreshta, pastaj përvoja me pika të matshme ("Ridizajnova emailet e hyrjes; aktivizimi +18%").
+
+= <1>Glass rail</1> — tools, skills, languages and links.
+<1>Kolona si xham</1> — mjete, aftësi, gjuhë dhe lidhje.
+
+= <1>Projects</1> — for designers, a short "Selected work" section with two or three named projects and a link often beats a longer job history.
+<1>Projektet</1> — për dizajnerët, një seksion i shkurtër "Punë të zgjedhura" me dy a tri projekte dhe një lidhje shpesh fiton ndaj një historiku të gjatë.
+
+= When to use something calmer
+Kur të përdorësh diçka më të qetë
+
+= Large corporate portals, finance and public sector. Switch to <1>Modern</1> or <2>Simple</2>; your text comes with you.
+Portale të mëdha korporate, financë dhe sektor publik. Kalo te <1>Modern</1> ose <2>I thjeshtë</2>; teksti vjen me ty.
+
+= Aesthetic Resume Template, Free Colour-Spine CV | ResumeElite
+Shabllon CV estetik, falas | ResumeElite
+
+= A free aesthetic resume template with a colour spine, gradient section rules and a soft card rail for skills. Live editor, accent colours and PDF download.
+Shabllon CV estetik falas, me shirit ngjyre, vija me gradient dhe kolonë kartash të buta për aftësitë. Editor i drejtpërdrejtë dhe shkarkim në PDF.
+
+= Spectrum resume template
+Shabllon CV Spectrum
+
+= The Spectrum aesthetic resume template
+Shablloni i CV-së estetik Spectrum
+
+= What is an aesthetic resume?
+Çfarë është një CV estetike?
+
+= A resume designed to look visually pleasing, usually with soft colours, thin lines and careful typography, popular with students and early-career creatives.
+Një CV e dizajnuar të jetë e këndshme për syrin, zakonisht me ngjyra të buta, vija të holla dhe tipografi të kujdesshme, e pëlqyer nga studentët dhe kreativët e rinj.
+
+= Will recruiters take an aesthetic resume seriously?
+A e marrin seriozisht rekrutuesit?
+
+= In creative, social media and content roles, yes, if the content is specific. For corporate roles, choose a classic layout.
+Në role kreative, rrjete sociale dhe përmbajtje, po, nëse përmbajtja është konkrete. Për role korporative zgjidh një pamje klasike.
+
+= Is this template good for students?
+A është i mirë për studentë?
+
+= Yes. It gives room to part-time work, projects and tools, which is what most student resumes have.
+Po. U jep vend punëve me kohë të pjesshme, projekteve dhe mjeteve, që i kanë shumica e CV-ve të studentëve.
+
+= An aesthetic resume that is still a working document: a thin colour spine down the page, gradient rules under each section heading and a soft card rail for your skills. Pretty enough to share, structured enough to get read.
+Një CV estetike që mbetet dokument pune: shirit i hollë ngjyre përgjatë faqes, vija me gradient nën çdo titull dhe një kolonë kartash të buta për aftësitë. Mjaft e bukur për ta ndarë, mjaft e strukturuar për t'u lexuar.
+
+= Social media, content, design students, creative juniors
+Rrjete sociale, përmbajtje, studentë dizajni, kreativë të rinj
+
+= Colour spine, main column, card rail
+Shirit ngjyre, kolonë kryesore, kolonë kartash
+
+= What "aesthetic" should mean on a resume
+Çfarë duhet të thotë "estetike" në një CV
+
+= Searches for aesthetic resume templates are mostly from students and people early in creative careers who want a resume that feels like them. The risk is a design so decorative that the reader cannot find your experience. This template puts the style in thin lines and soft colour, not in boxes and icons, so the content stays in charge.
+CV-të estetike i kërkojnë kryesisht studentë dhe njerëz në fillim të karrierës kreative që duan një CV që u ngjan. Rreziku është një dizajn aq dekorativ sa lexuesi nuk e gjen përvojën. Ky shabllon e vë stilin te vijat e holla dhe ngjyrat e buta, jo te kutitë dhe ikonat, ndaj përmbajtja mbetet në krye.
+
+= <1>Profile</1> — two lines in your own voice. What you make, and what you want to make next.
+<1>Profili</1> — dy rreshta me zërin tënd. Çfarë krijon dhe çfarë do të krijosh më tej.
+
+= <1>Experience</1> — part-time jobs, internships, freelance work and society roles all count. Two bullets each, with something concrete: followers grown, events run, posts made.
+<1>Përvoja</1> — vlejnë punët me kohë të pjesshme, praktikat, puna e pavarur dhe rolet në shoqata. Nga dy pika, me diçka konkrete: ndjekës të shtuar, ngjarje të drejtuara, postime të bëra.
+
+= <1>Card rail</1> — tools (Canva, CapCut, Figma, Lightroom), languages, links.
+<1>Kolona e kartave</1> — mjete (Canva, CapCut, Figma, Lightroom), gjuhë, lidhje.
+
+= <1>Projects</1> — a short section with your best two or three pieces and where to see them.
+<1>Projektet</1> — seksion i shkurtër me dy a tri punët më të mira dhe ku mund të shihen.
+
+= Growing out of it
+Kur ta lësh pas
+
+= Once you have two or three years of experience, a calmer layout often suits you better. <1>Modern</1> or <2>Professional</2> keep a little colour and give experience more room.
+Pas dy a tre vjetësh përvojë shpesh të shkon më mirë një pamje më e qetë. <1>Modern</1> ose <2>Profesional</2> mbajnë pak ngjyrë dhe i japin përvojës më shumë vend.
+
+= Achievement-Based Resume Template, Free | ResumeElite
+Shabllon CV me arritje, falas | ResumeElite
+
+= A free achievement-based resume template with oversized role titles, accent bars and a highlighted summary. Built for recruiters who scan for results.
+Shabllon CV falas me arritjet në qendër: tituj rolesh të mëdhenj, shirita theksues dhe përmbledhje e nxjerrë në pah. Për rekrutues që kërkojnë rezultate.
+
+= Impact resume template
+Shabllon CV Impact
+
+= The Impact achievement resume template
+Shablloni i CV-së me arritje Impact
+
+= What is an achievement-based resume?
+Çfarë është një CV me arritje?
+
+= A resume that leads each role with measurable results rather than a list of duties, so the reader sees what you achieved before what you were responsible for.
+Një CV që e nis çdo rol me rezultate të matshme dhe jo me listë detyrash, ndaj lexuesi sheh çfarë arrite para se të shohë për çfarë përgjigjeshe.
+
+= What if my job has no numbers?
+Po nëse puna ime nuk ka numra?
+
+= Use scale and comparison: how many people, customers, projects or locations; how much faster or better than before; what changed because of you.
+Përdor përmasën dhe krahasimin: sa njerëz, klientë, projekte ose vende; sa më shpejt ose më mirë se më parë; çfarë ndryshoi falë teje.
+
+= Is the Impact template ATS-friendly?
+A është Impact i përshtatshëm për ATS?
+
+= Yes. The main content runs in one column with standard headings, so parsers read it in order.
+Po. Përmbajtja kryesore është në një kolonë me tituj standardë, ndaj lexohet me radhë.
+
+= A layout built for the six-second scan. Role titles are oversized, heavy accent bars separate jobs, and a highlighted summary block at the top states your best results before anything else. It suits anyone whose numbers are their strongest argument.
+Pamje e ndërtuar për leximin e shpejtë. Titujt e roleve janë të mëdhenj, shirita të fortë ndajnë punët, dhe një bllok përmbledhjeje në krye tregon rezultatet më të mira para çdo gjëje. U shkon atyre që argumentin më të fortë e kanë te numrat.
+
+= Sales, operations, growth, managers, engineers
+Shitje, operacione, rritje, menaxherë, inxhinierë
+
+= Highlighted summary, large role titles, accent bars
+Përmbledhje e theksuar, tituj të mëdhenj, shirita
+
+= Single main column, reads in order
+Një kolonë kryesore, lexohet me radhë
+
+= Results first
+Rezultatet të parat
+
+= An achievement-based resume leads with outcomes, not duties. Recruiters read the top third of a page and the first word of each line; this template makes sure what they see there is a result. The highlighted summary holds your two or three strongest numbers, and the large role titles make your career path obvious at a glance.
+Një CV me arritje nis me rezultate, jo detyra. Rekrutuesit lexojnë të tretën e sipërme të faqes dhe fjalën e parë të çdo rreshti; ky shabllon siguron që aty të shohin një rezultat. Përmbledhja e theksuar mban dy a tre numrat më të fortë, dhe titujt e mëdhenj e bëjnë të qartë rrugën e karrierës me një shikim.
+
+= Writing achievement bullets
+Si të shkruash pika me arritje
+
+= Use the pattern <1>verb + what + measurable result</1>:
+Përdor modelin <1>folje + çfarë + rezultat i matshëm</1>:
+
+= Rebuilt the lead-routing process; response time fell from 9 hours to 40 minutes.
+Rindërtova procesin e shpërndarjes së klientëve të mundshëm; koha e përgjigjes ra nga 9 orë në 40 minuta.
+
+= Cut warehouse picking errors 31% by redesigning shelf labelling.
+Ula gabimet e mbledhjes në magazinë me 31% duke ridizajnuar etiketat e rafteve.
+
+= Grew the partner channel from 4 to 22 accounts, $1.3M in new annual revenue.
+Rrita kanalin e partnerëve nga 4 në 22 llogari, me 1,3 mln $ të ardhura të reja vjetore.
+
+= If you have no exact number, use scale: team size, budget, number of customers, locations or projects. "Managed a team of 12 across two shifts" is still concrete.
+Nëse nuk ke numër të saktë, përdor përmasën: ekipi, buxheti, numri i klientëve, vendeve ose projekteve. "Drejtova një ekip prej 12 vetash në dy ndërrime" është gjithsesi konkrete.
+
+= The summary block
+Blloku i përmbledhjes
+
+= Three lines. Who you are, your strongest result, what you want next. For example: "Operations manager with 8 years in e-commerce logistics. Took on-time delivery from 86% to 98% across three warehouses. Looking for a regional operations role."
+Tre rreshta. Kush je, rezultati më i fortë, çfarë do më tej. Për shembull: "Menaxher operacionesh me 8 vjet në logjistikën e tregtisë online. E çova dorëzimin në kohë nga 86% në 98% në tri magazina. Kërkoj një rol rajonal operacionesh."
+
+= <1>Sales</1> adds KPI cards above experience. <2>Chronological</2> is the plain version of the same results-first idea for strict portals.
+<1>Shitje</1> shton karta KPI mbi përvojën. <2>Kronologjik</2> është versioni i thjeshtë i së njëjtës ide për portale të rrepta.
+
+= Manager Resume Template, Free and Easy to Scan | ResumeElite
+Shabllon CV për menaxher, falas | ResumeElite
+
+= A free manager resume template with a diagonal two-tone header and ribbon section titles. Confident, easy to scan and ready as a PDF in minutes.
+Shabllon CV falas për menaxher, me kokë diagonale dyngjyrëshe dhe tituj si shirita. I sigurt, i lehtë për t'u lexuar dhe gati në PDF për pak minuta.
+
+= Metro resume template
+Shabllon CV Metro
+
+= The Metro manager resume template
+Shablloni i CV-së për menaxher Metro
+
+= What should a manager resume include?
+Çfarë duhet të ketë CV-ja e një menaxheri?
+
+= The scope of each role (team size, budget, revenue), measurable improvements, how you developed people, the systems you used, and relevant training.
+Shtrirjen e çdo roli (ekipi, buxheti, të ardhurat), përmirësime të matshme, si i zhvillove njerëzit, sistemet që përdore dhe trajnimet përkatëse.
+
+= How long should a manager resume be?
+Sa e gjatë duhet të jetë CV-ja e një menaxheri?
+
+= One page up to about ten years of experience, two pages beyond that. Older roles can be reduced to one line each.
+Një faqe deri në rreth dhjetë vjet përvojë, dy faqe më pas. Rolet e vjetra mund të ulen në një rresht.
+
+= I have never been a manager. Can I still apply?
+Nuk kam qenë kurrë menaxher. A mund të aplikoj?
+
+= Yes. Supervising shifts, training new staff, leading projects and covering for a manager are all evidence of management ability. Name them clearly.
+Po. Mbikëqyrja e ndërrimeve, trajnimi i të rinjve, drejtimi i projekteve dhe zëvendësimi i menaxherit janë të gjitha dëshmi të aftësisë drejtuese. Emërtoji qartë.
+
+= A confident layout for people who run teams: a diagonal two-tone header, ribbon section titles and clear spacing between roles. It looks decisive without being loud, which is the tone most management roles call for.
+Pamje e sigurt për kë drejton ekipe: kokë diagonale dyngjyrëshe, tituj si shirita dhe hapësirë e qartë mes roleve. Duket e vendosur pa bujë, siç e duan shumica e roleve drejtuese.
+
+= Team leads, store, office, operations and general managers
+Drejtues ekipi, dyqani, zyre, operacionesh dhe të përgjithshëm
+
+= Two-tone header, ribbon headings, one main column
+Kokë dyngjyrëshe, tituj si shirita, një kolonë kryesore
+
+= Real text in one main column
+Tekst i vërtetë në një kolonë kryesore
+
+= What hiring managers look for in a manager
+Çfarë kërkojnë punëdhënësit te një menaxher
+
+= Three things: <1>the size of what you ran, what improved because of you, and how you develop people.</1> Most manager resumes describe responsibilities ("Responsible for a team of 15"). The good ones describe change.
+Tri gjëra: <1>sa e madhe ishte ajo që drejtove, çfarë u përmirësua falë teje dhe si i zhvillon njerëzit.</1> Shumica e CV-ve të menaxherëve përshkruajnë përgjegjësi ("Përgjegjës për një ekip prej 15 vetash"). Ato të mirat përshkruajnë ndryshim.
+
+= Writing each role
+Si të shkruash çdo rol
+
+= Start every role with one line of scope, then bullets about results:
+Nise çdo rol me një rresht për shtrirjen, pastaj pika me rezultate:
+
+= Store Manager, Northside branch -- 24 staff, $6.2M annual sales
+Menaxher dyqani, dega Northside -- 24 punonjës, 6,2 mln $ shitje vjetore
+
+= Lifted sales per labour hour 14% by rebuilding the weekly rota around footfall data.
+Rrita shitjet për orë pune me 14% duke e rindërtuar orarin javor sipas fluksit të klientëve.
+
+= Promoted 5 team members to supervisor in two years; staff turnover fell from 48% to 27%.
+Ngrita 5 punonjës në mbikëqyrës për dy vjet; largimet e stafit ranë nga 48% në 27%.
+
+= Passed every head-office audit with no actions for three years running.
+Kalova çdo auditim të zyrës qendrore pa asnjë vërejtje për tre vjet rresht.
+
+= Sections that help managers
+Seksionet që i ndihmojnë menaxherët
+
+= <1>Profile</1> — three lines: years managing, type of team, best result.
+<1>Profili</1> — tre rreshta: vite drejtimi, lloji i ekipit, rezultati më i mirë.
+
+= <1>Key skills</1> — budgeting, hiring, scheduling, performance reviews, the systems you use.
+<1>Aftësitë kryesore</1> — buxhetim, punësim, orare, vlerësim performance, sistemet që përdor.
+
+= <1>Training</1> — management courses or certifications, briefly.
+<1>Trajnimet</1> — kurse ose certifikime menaxhimi, shkurt.
+
+= First-time managers
+Menaxher për herë të parë
+
+= If you are applying for your first management role, use team-lead, supervisor, training and project work as evidence. "Trained 8 new starters" and "covered the manager's shifts during leave" are real management experience.
+Nëse aplikon për rolin e parë drejtues, përdor si dëshmi drejtimin e ekipit, mbikëqyrjen, trajnimet dhe projektet. "Trajnova 8 punonjës të rinj" dhe "zëvendësova menaxherin gjatë pushimeve" janë përvojë e vërtetë drejtuese.
+
+= <1>Executive</1> is more formal for senior roles. <2>Impact</2> puts even more weight on numbers.
+<1>Drejtues</1> është më formal për role të larta. <2>Impact</2> u jep edhe më shumë peshë numrave.
+
+= LinkedIn-Style Resume Template, Free Profile CV | ResumeElite
+Shabllon CV në stilin LinkedIn, falas | ResumeElite
+
+= A free profile-style resume template: cover banner, overlapping photo and card sections everyone already knows how to read. Live editor and PDF download.
+Shabllon CV falas si profil: banderolë në krye, foto e mbivendosur dhe seksione si karta që të gjithë dinë t'i lexojnë. Editor dhe shkarkim në PDF.
+
+= The Profile resume template
+Shablloni i CV-së Profil
+
+= Can I just send my LinkedIn profile instead of a resume?
+A mund ta dërgoj thjesht profilin tim LinkedIn në vend të CV-së?
+
+= Most employers still ask for a resume file. This template lets you keep the familiar profile layout in a PDF you can attach to any application.
+Shumica e punëdhënësve kërkojnë ende një skedar CV. Ky shabllon e ruan pamjen e njohur të profilit në një PDF që e bashkëngjit kudo.
+
+= Should my resume match my online profile?
+A duhet të përputhet CV-ja me profilin tim online?
+
+= Job titles, employers and dates should match exactly. The resume can be shorter and more tailored to each job.
+Titujt, punëdhënësit dhe datat duhet të jenë saktësisht njësoj. CV-ja mund të jetë më e shkurtër dhe më e përshtatur për çdo punë.
+
+= Do I need a photo for this template?
+A më duhet foto për këtë shabllon?
+
+= No. The layout adjusts if you leave the photo out, which is recommended for the US, UK, Canada and Australia.
+Jo. Pamja rregullohet pa foto, siç rekomandohet për SHBA, Mbretëri të Bashkuar, Kanada dhe Australi.
+
+= A resume laid out like a professional social profile: a cover banner across the top, your photo overlapping it, then your headline, about section and experience as cards. Everyone already knows how to read this layout, so recruiters find what they need at once.
+Një CV e vendosur si profil profesional: banderolë në krye, fotoja e mbivendosur, pastaj titulli, seksioni për ty dhe përvoja si karta. Të gjithë dinë ta lexojnë këtë pamje, ndaj rekrutuesit e gjejnë menjëherë atë që u duhet.
+
+= Recruiting, sales, marketing, consulting, networking roles
+Rekrutim, shitje, marketing, konsulencë, role me kontakte
+
+= Cover banner, overlapping photo, card sections
+Banderolë, foto e mbivendosur, seksione si karta
+
+= Real text; card sections read in order
+Tekst i vërtetë; kartat lexohen me radhë
+
+= Why the profile layout works
+Pse funksionon pamja e profilit
+
+= Recruiters spend much of their day on professional networking profiles. A resume that follows the same order — headline, about, experience, education, skills — is instantly familiar. They know exactly where to look for your current role, your location and your skills.
+Rekrutuesit kalojnë një pjesë të madhe të ditës te profilet profesionale. Një CV me të njëjtën radhë — titulli, për mua, përvoja, arsimi, aftësitë — është menjëherë e njohur. E dinë saktë ku ta gjejnë rolin tënd aktual, vendndodhjen dhe aftësitë.
+
+= It is also an easy way to keep your resume and your online profile consistent, which recruiters notice when they check both.
+Është edhe një mënyrë e lehtë për t'i mbajtur njësoj CV-në dhe profilin online, gjë që rekrutuesit e vërejnë kur i shohin të dyja.
+
+= <1>Headline</1> — not just your job title. "B2B account executive, SaaS, closing $40-120K deals" tells the reader far more.
+<1>Titulli</1> — jo vetëm emri i punës. "Shitës B2B, SaaS, me marrëveshje 40-120 mijë $" i thotë lexuesit shumë më tepër.
+
+= <1>About</1> — three or four lines in the first person if you like: what you do, your strongest result and what you want next.
+<1>Për mua</1> — tre a katër rreshta, edhe në vetën e parë: çfarë bën, rezultati më i fortë dhe çfarë do më tej.
+
+= <1>Experience cards</1> — title, company, dates and location, then two to four bullets each.
+<1>Kartat e përvojës</1> — titulli, kompania, datat dhe vendi, pastaj dy deri në katër pika.
+
+= <1>Skills</1> — ten to fifteen, matching the words in the job advert.
+<1>Aftësitë</1> — dhjetë deri në pesëmbëdhjetë, me fjalët e shpalljes.
+
+= Keep it a resume, not a copy of your profile
+Mbaje CV, jo kopje të profilit
+
+= Your online profile can be long; your resume should not. Cut older roles to one line, remove endorsements and anything you would not say in an interview, and tailor the headline to each job.
+Profili online mund të jetë i gjatë; CV-ja jo. Uli rolet e vjetra në një rresht, hiq rekomandimet dhe çdo gjë që nuk do ta thoshe në intervistë, dhe përshtate titullin për çdo punë.
+
+= The overlapping photo is part of this design, but the template rebalances if you leave it out. See <1>photos on resumes</1> for country norms.
+Fotoja e mbivendosur është pjesë e dizajnit, por shablloni rregullohet nëse e heq. Shiko <1>fotot në CV</1> për zakonet sipas vendit.
+
+= Elite Resume Template, Free Premium CV Design | ResumeElite
+Shabllon CV Elite, dizajn premium falas | ResumeElite
+
+= Our flagship free resume template: an asymmetric premium layout with a dark gold-accented header band and sidebar. For senior and high-stakes applications.
+Shablloni ynë kryesor falas: pamje premium asimetrike me kokë të errët, detaje ari dhe kolonë anësore. Për aplikime të larta dhe me rëndësi.
+
+= The Elite Flagship resume template
+Shablloni i CV-së Elite Flagship
+
+= What is the Elite resume template?
+Çfarë është shablloni Elite?
+
+= ResumeElite's flagship design: an asymmetric premium layout with a dark header band, gold accents and a sidebar, made for senior applications.
+Dizajni kryesor i ResumeElite: pamje premium asimetrike me kokë të errët, detaje ari dhe kolonë anësore, për aplikime të larta.
+
+= Is the Elite template free?
+A është falas shablloni Elite?
+
+= Yes. You can fill it in, preview it and download it as a PDF without signing up or paying.
+Po. Mund ta plotësosh, ta shohësh dhe ta shkarkosh në PDF pa u regjistruar dhe pa paguar.
+
+= How long should a senior resume be?
+Sa e gjatë duhet të jetë një CV e nivelit të lartë?
+
+= Two pages is normal for senior roles. Older roles can be summarised in a short 'Earlier career' section.
+Dy faqe janë normale. Rolet e vjetra mund të përmblidhen në një seksion të shkurtër 'Karriera e mëparshme'.
+
+= The text is real and selectable. For executive search databases and strict portals, the Executive template is the quieter, safer option.
+Teksti është i vërtetë dhe përzgjidhet. Për bazat e firmave të kërkimit të drejtuesve dhe portale të rrepta, shablloni Drejtues është zgjedhja më e qetë dhe më e sigurt.
+
+= The flagship design of ResumeElite: an asymmetric layout with a dark header band, fine gold accents and a structured sidebar. It is made for applications where the resume has to look as senior as the role — director, partner, senior consultant, executive search.
+Dizajni kryesor i ResumeElite: pamje asimetrike me kokë të errët, detaje të holla ari dhe kolonë anësore të strukturuar. Bërë për aplikime ku CV-ja duhet të duket aq e lartë sa roli — drejtor, partner, konsulent i lartë, kërkim drejtuesish.
+
+= Senior managers, directors, consultants, finance
+Menaxherë të lartë, drejtorë, konsulentë, financë
+
+= Dark header band, asymmetric sidebar, main column
+Kokë e errët, kolonë asimetrike, kolonë kryesore
+
+= Two pages
+Dy faqe
+
+= Real text; use Executive for strict portals
+Tekst i vërtetë; Drejtues për portale të rrepta
+
+= What makes a resume look senior
+Çfarë e bën një CV të duket e nivelit të lartë
+
+= Senior resumes are not longer or louder; they are more selective. They show scope (budget, headcount, markets), they show a few large results instead of many small tasks, and they use space generously. The Elite layout is built around that: a strong header, a sidebar for credentials and a main column with room for fewer, bigger statements.
+CV-të e larta nuk janë më të gjata ose më të zhurmshme; janë më përzgjedhëse. Tregojnë shtrirjen (buxhet, staf, tregje), pak rezultate të mëdha në vend të shumë detyrave të vogla, dhe e përdorin hapësirën lirshëm. Elite është ndërtuar rreth kësaj: kokë e fortë, kolonë për kualifikimet dhe kolonë kryesore për pak pohime, por të mëdha.
+
+= <1>Header band</1> — name, the title you are targeting and a one-line positioning statement, such as "Commercial director, consumer goods, EMEA".
+<1>Koka</1> — emri, titulli që synon dhe një rresht pozicionimi, si "Drejtor tregtar, mallra konsumi, EMEA".
+
+= <1>Sidebar</1> — contact, core competencies, board or advisory roles, education and languages.
+<1>Kolona anësore</1> — kontaktet, kompetencat, rolet në borde ose këshilluese, arsimi dhe gjuhët.
+
+= <1>Executive summary</1> — four lines: scope, specialism, two signature results.
+<1>Përmbledhja drejtuese</1> — katër rreshta: shtrirja, specializimi, dy rezultate që të përfaqësojnë.
+
+= <1>Experience</1> — for each role, a scope line, then three or four results with numbers. Roles older than fifteen years can be grouped as "Earlier career".
+<1>Përvoja</1> — për çdo rol një rresht shtrirjeje, pastaj tre a katër rezultate me numra. Rolet mbi pesëmbëdhjetë vjet mund të grupohen si "Karriera e mëparshme".
+
+= Why a dark header with gold
+Pse kokë e errët me ar
+
+= Dark navy or charcoal with a restrained metallic accent signals quality the same way a well-made business card does. Keep the accent subtle: it should frame your name, not compete with it.
+Bluja e thellë ose grija me një detaj metalik të përmbajtur tregon cilësi, njësoj si një kartëvizitë e bërë mirë. Mbaje detajin të lehtë: duhet ta kornizojë emrin, jo të garojë me të.
+
+= When to choose Executive instead
+Kur të zgjedhësh Drejtues
+
+= Executive search firms and board appointments often run resumes through a database. <1>Executive</1> and <2>Modern Executive</2> are quieter and parse even more predictably; your content moves across in one click.
+Firmat e kërkimit të drejtuesve dhe emërimet në borde shpesh i kalojnë CV-të në një bazë të dhënash. <1>Drejtues</1> dhe <2>Drejtues modern</2> janë më të qetë dhe lexohen edhe më sigurt; përmbajtja kalon me një klik.
+
+= Bauhaus Resume Template, Free Geometric CV | ResumeElite
+Shabllon CV Bauhaus, falas, gjeometrik | ResumeElite
+
+= A free Bauhaus resume template with primary-colour shapes, heavy black rules and stacked uppercase type. Design-school confident. Edit online, download a PDF.
+Shabllon CV Bauhaus falas, me forma në ngjyra themelore, vija të trasha të zeza dhe shkronja të mëdha. Me siguri shkolle dizajni. Shkarkim në PDF.
+
+= The Bauhaus resume template
+Shablloni i CV-së Bauhaus
+
+= What is a Bauhaus resume?
+Çfarë është një CV Bauhaus?
+
+= A resume designed in the style of the Bauhaus school: primary colours, simple geometric shapes, heavy rules and sans-serif uppercase type.
+Një CV në stilin e shkollës Bauhaus: ngjyra themelore, forma të thjeshta gjeometrike, vija të trasha dhe shkronja të mëdha pa serife.
+
+= Is a Bauhaus resume a good idea for designers?
+A është ide e mirë për dizajnerë?
+
+= Yes. It shows a clear grasp of grid and hierarchy. Pair it with a strong portfolio link.
+Po. Tregon se i kupton rrjetën dhe hierarkinë. Shoqëroje me një lidhje të fortë portofoli.
+
+= Can I use it for non-design jobs?
+A mund ta përdor për punë jashtë dizajnit?
+
+= It is not recommended. For other industries, choose Modern, Professional or Simple.
+Nuk rekomandohet. Për sektorë të tjerë zgjidh Modern, Profesional ose I thjeshtë.
+
+= Primary-colour circles and squares, heavy black rules and stacked uppercase type. The Bauhaus style is a century old and still the backbone of modern graphic design; on a resume it says you know where design comes from.
+Rrathë dhe katrorë në ngjyra themelore, vija të trasha të zeza dhe shkronja të mëdha të renditura. Stili Bauhaus është njëshekullor dhe ende shtylla e dizajnit grafik modern; në një CV thotë se e di nga vjen dizajni.
+
+= Graphic design, architecture students, art direction
+Dizajn grafik, studentë arkitekture, drejtim artistik
+
+= Geometric header, heavy rules, grid body
+Kokë gjeometrike, vija të trasha, trup në rrjetë
+
+= A design reference people recognise
+Një referencë dizajni që njihet
+
+= Bauhaus geometry — red, yellow and blue shapes, black bars, sans-serif capitals — is instantly recognisable to anyone with a design education. For a graphic designer, an art director or an architecture graduate, it is a confident visual reference that shows you understand grid, hierarchy and colour.
+Gjeometria Bauhaus — forma të kuqe, të verdha e blu, shirita të zinj, kapitale pa serife — njihet menjëherë nga kushdo me arsim dizajni. Për një dizajner grafik, drejtor arti ose të diplomuar në arkitekturë është referencë e sigurt që tregon se i kupton rrjetën, hierarkinë dhe ngjyrën.
+
+= Keep the content strict
+Mbaje përmbajtjen të rreptë
+
+= Bauhaus was about function. Follow that rule:
+Bauhaus kishte në qendër funksionin. Ndiqe atë rregull:
+
+= <1>Few sections.</1> Profile, experience, selected projects, skills, education.
+<1>Pak seksione.</1> Profili, përvoja, projekte të zgjedhura, aftësi, arsim.
+
+= <1>Short lines.</1> One-line bullets with a clear result.
+<1>Rreshta të shkurtër.</1> Pika njërreshtore me rezultat të qartë.
+
+= <1>A portfolio link in the header.</1> The resume introduces you; the portfolio gets you the interview.
+<1>Portofoli në kokë.</1> CV-ja të prezanton; portofoli të sjell intervistën.
+
+= Who should not use it
+Kush nuk duhet ta përdorë
+
+= Anyone applying outside design. The geometry is a strong statement, and to a non-design reader it can look like decoration. For in-house design roles at large companies, <1>Graphic Designer</1> is a calmer choice.
+Kushdo që aplikon jashtë dizajnit. Gjeometria është deklaratë e fortë dhe një lexuesi tjetër mund t'i duket zbukurim. Për role dizajni brenda kompanive të mëdha, <1>Dizajner grafik</1> është zgjedhje më e qetë.
+
+= Similar templates
+Shabllone të ngjashme
+
+= <1>Swiss</1> uses the same modernist ideas with almost no colour. <2>Brutalist</2> is louder and more web-native.
+<1>Zviceran</1> ka të njëjtat ide moderniste gati pa ngjyrë. <2>Brutalist</2> është më i zhurmshëm dhe më afër web-it.
+
+= Zen Minimalist Resume Template, Free | ResumeElite
+Shabllon CV Zen, minimalist dhe falas | ResumeElite
+
+= A free Japanese-minimal resume template: one red sun, wide margins and quiet serif type. Calm, senior and easy to read. Live editor and PDF download.
+Shabllon CV falas në stilin minimal japonez: një diell i kuq, anë të gjera dhe serife të qeta. I qetë, i pjekur dhe i lexueshëm. Shkarkim në PDF.
+
+= The Zen resume template
+Shablloni i CV-së Zen
+
+= What is a Japanese minimalist resume?
+Çfarë është një CV minimaliste japoneze?
+
+= A resume that uses wide margins, restrained typography and a single accent mark, inspired by Japanese design ideas of space and simplicity.
+Një CV me anë të gjera, tipografi të përmbajtur dhe një shenjë të vetme theksi, e frymëzuar nga idetë japoneze për hapësirën dhe thjeshtësinë.
+
+= Not for experienced candidates. A minimal design puts all the attention on your results, which is a strength if they are strong.
+Jo për kandidatë me përvojë. Dizajni minimal e vë gjithë vëmendjen te rezultatet, dhe kjo është përparësi nëse janë të forta.
+
+= Is the Zen template ATS-friendly?
+A është Zen i përshtatshëm për ATS?
+
+= Yes. It is one column of real text with standard headings.
+Po. Një kolonë teksti të vërtetë me tituj standardë.
+
+= One red sun, wide margins and quiet serif type. Zen takes the ideas of Japanese minimal design — space, restraint, a single accent — and applies them to a resume. The result is calm and very senior.
+Një diell i kuq, anë të gjera dhe serife të qeta. Zen i merr idetë e dizajnit minimal japonez — hapësirë, masë, një theks i vetëm — dhe i sjell te CV-ja. Rezultati është i qetë dhe shumë i pjekur.
+
+= Senior professionals, architects, writers, consultants
+Profesionistë të lartë, arkitektë, shkrimtarë, konsulentë
+
+= Single column, wide margins, one accent mark
+Një kolonë, anë të gjera, një shenjë theksi
+
+= Space as a signal
+Hapësira si sinjal
+
+= Most resumes try to fit as much as possible on the page. Zen does the opposite: wide margins and generous line spacing tell the reader that what is there was chosen carefully. It suits experienced people whose record speaks for itself, and anyone whose work is about clarity — architects, editors, strategists, researchers.
+Shumica e CV-ve përpiqen të fusin sa më shumë. Zen bën të kundërtën: anët e gjera dhe hapësira mes rreshtave i thonë lexuesit se çdo gjë aty është zgjedhur me kujdes. U shkon njerëzve me përvojë, puna e të cilëve flet vetë, dhe atyre që punojnë me qartësinë — arkitektë, redaktorë, strategë, kërkues.
+
+= Writing for a minimal layout
+Si të shkruash për një pamje minimale
+
+= <1>Cut ruthlessly.</1> If a bullet does not show a result or a skill the job needs, delete it.
+<1>Shkurto pa mëshirë.</1> Nëse një pikë nuk tregon rezultat ose aftësi që i duhet punës, fshije.
+
+= <1>One idea per line.</1> Long sentences break the calm of the page.
+<1>Një ide për rresht.</1> Fjalitë e gjata e prishin qetësinë.
+
+= <1>No skill bars or icons.</1> List skills as plain words, grouped by type.
+<1>Pa shirita aftësish dhe pa ikona.</1> Shkruaji aftësitë me fjalë, të grupuara.
+
+= The red sun
+Dielli i kuq
+
+= The single red circle is the only decoration. It is drawn in your accent colour, so you can change it to deep blue or forest green for a more conservative look.
+Rrethi i kuq është i vetmi zbukurim. Merr ngjyrën tënde theksuese, ndaj mund ta bësh blu të thellë ose jeshile pylli për pamje më konservatore.
+
+= <1>Minimalist</1> is minimal without the accent mark. <2>Elegant</2> keeps the calm and adds thin serif headings.
+<1>Minimal</1> është minimal pa shenjën. <2>Elegant</2> e ruan qetësinë dhe shton tituj të hollë me serife.
+
+= Newspaper Resume Template, Free Editorial CV | ResumeElite
+Shabllon CV si gazetë, falas | ResumeElite
+
+= A free newspaper resume template with a broadsheet masthead, ruled columns and a drop cap. Your career as front-page news. Edit online and download a PDF.
+Shabllon CV falas si gazetë, me kokë gazete, kolona me vija dhe shkronjë të madhe nisëse. Karriera jote në faqen e parë. Shkarkim në PDF.
+
+= The Gazette newspaper resume template
+Shablloni i CV-së si gazetë: Gazetë
+
+= Is a newspaper-style resume professional?
+A është profesionale një CV në stilin e gazetës?
+
+= For media, PR, publishing and copywriting, yes; it shows editorial thinking. For other industries, choose a conventional layout.
+Për media, marrëdhënie me publikun, botime dhe tekste reklame, po; tregon mendim redaksional. Për sektorë të tjerë zgjidh një pamje të zakonshme.
+
+= What should I put in the headlines?
+Çfarë të shkruaj te titujt?
+
+= Your strongest result in each role, written as a short headline, alongside your real job title.
+Rezultatin më të fortë në çdo rol, si titull të shkurtër, pranë titullit të vërtetë të punës.
+
+= Will an ATS read the columns?
+A i lexon kolonat një ATS?
+
+= Modern systems usually do, but older ones can mix the order. Keep a single-column copy for portals.
+Sistemet moderne zakonisht po, por të vjetrat mund ta ngatërrojnë radhën. Mbaj një kopje me një kolonë për portalet.
+
+= A broadsheet masthead with your name as the title, ruled columns, a drop cap on your profile and headlines for your roles. The Gazette turns your career into a front page, and it is a memorable way to apply for media, writing and communications jobs.
+Kokë gazete me emrin tënd si titull, kolona me vija, shkronjë e madhe nisëse te profili dhe tituj për rolet. Gazetë e kthen karrierën në faqe të parë, dhe është mënyrë që mbahet mend për të aplikuar në media, shkrim dhe komunikim.
+
+= Journalism, PR, communications, copywriting, publishing
+Gazetari, PR, komunikim, tekste reklame, botime
+
+= Masthead, multi-column body, drop cap
+Kokë gazete, trup me shumë kolona, shkronjë nisëse
+
+= Columns can confuse old parsers; keep a plain copy
+Kolonat mund t'i ngatërrojnë sistemet e vjetra; mbaj një kopje të thjeshtë
+
+= Who a newspaper resume is for
+Për kë është një CV si gazetë
+
+= People who write for a living: reporters, editors, PR and communications officers, copywriters, content strategists, publishing assistants. The format shows you think in headlines and know how a page is structured, which is part of the job.
+Për njerëz që jetojnë nga shkrimi: gazetarë, redaktorë, punonjës PR-i dhe komunikimi, shkrues reklamash, strategë përmbajtjeje, ndihmës botimesh. Formati tregon se mendon me tituj dhe e di si ndërtohet një faqe, që është pjesë e punës.
+
+= Write it like a front page
+Shkruaje si faqe të parë
+
+= <1>Headlines for roles.</1> Instead of only "Communications Officer", add a short headline of what you achieved there: "Took the city's newsletter from 8,000 to 31,000 readers".
+<1>Tituj për rolet.</1> Përveç "Punonjës komunikimi", shto një titull të shkurtër për atë që arrite: "E çoi buletinin e qytetit nga 8.000 në 31.000 lexues".
+
+= <1>Lead paragraph.</1> Your profile is the opening paragraph of the story: who, what, where, in three lines.
+<1>Paragrafi hyrës.</1> Profili është hyrja e lajmit: kush, çfarë, ku, në tre rreshta.
+
+= <1>Short columns.</1> Newspaper columns are narrow; keep bullets short so they do not turn into blocks of text.
+<1>Kolona të shkurtra.</1> Kolonat e gazetës janë të ngushta; mbaji pikat të shkurtra që të mos bëhen blloqe teksti.
+
+= <1>Clips.</1> Add a "Selected clips" section with two or three links to published work.
+<1>Shkrime.</1> Shto një seksion "Shkrime të zgjedhura" me dy a tri lidhje te punët e botuara.
+
+= Portals and plain copies
+Portalet dhe kopjet e thjeshta
+
+= Multi-column layouts can be read in the wrong order by older applicant tracking systems. Keep this design for direct applications, editors and agencies, and use <1>Simple</1> for large-company portals.
+Pamjet me shumë kolona mund të lexohen në radhë të gabuar nga sistemet e vjetra. Mbaje këtë dizajn për aplikime të drejtpërdrejta, redaktorë dhe agjenci, dhe përdor <1>I thjeshtë</1> për portalet e kompanive të mëdha.
+
+= Brutalist Resume Template, Free Neo-Brutalism CV | ResumeElite
+Shabllon CV brutalist, falas | ResumeElite
+
+= A free neo-brutalist resume template with thick rules, solid blocks and hard offset shadows. For portfolios that need to stand out. Live editor, PDF download.
+Shabllon CV neo-brutalist falas, me vija të trasha, blloqe të plota dhe hije të forta. Për portofole që duhet të bien në sy. Shkarkim në PDF.
+
+= The Brutalist resume template
+Shablloni i CV-së Brutalist
+
+= What is a neo-brutalist resume?
+Çfarë është një CV neo-brutaliste?
+
+= A resume in the neo-brutalism style: thick black borders, flat colour blocks, hard offset shadows and bold type, popular in current web and product design.
+Një CV në stilin neo-brutalist: korniza të trasha të zeza, blloqe ngjyrash të sheshta, hije të forta të zhvendosura dhe shkronja të trasha, i njohur në dizajnin e sotëm të web-it dhe produkteve.
+
+= Who should use a brutalist resume?
+Kush duhet ta përdorë një CV brutaliste?
+
+= Web and product designers, creative developers, indie makers and anyone applying to studios and startups that use this style themselves.
+Dizajnerë web-i dhe produkti, zhvillues kreativë, krijues të pavarur dhe kushdo që aplikon te studio dhe startup që e përdorin vetë këtë stil.
+
+= The text is real. For automated portals use a single-column template.
+Teksti është i vërtetë. Për portale automatike përdor një shabllon me një kolonë.
+
+= Neo-brutalism: thick black outlines, flat colour blocks and hard offset shadows. It is the style of many current indie product sites and design portfolios, and it is the opposite of polite. Use it when standing out is the point.
+Neo-brutalizëm: korniza të trasha të zeza, blloqe ngjyrash të sheshta dhe hije të forta. Është stili i shumë faqeve të pavarura dhe portofoleve të sotme, dhe e kundërta e së përmbajturës. Përdore kur qëllimi është të biesh në sy.
+
+= Web designers, indie makers, creative developers
+Dizajnerë web-i, krijues të pavarur, zhvillues kreativë
+
+= Bordered blocks, offset shadows, bold headings
+Blloqe me kornizë, hije të zhvendosura, tituj të trashë
+
+= Real text; send a plain copy to portals
+Tekst i vërtetë; në portale dërgo kopje të thjeshtë
+
+= Why brutalism
+Pse brutalizëm
+
+= Neo-brutalist design is loud, honest and a little rough on purpose. It is popular with indie developers, product designers and studios that want to look different from polished corporate sites. A resume in this style tells those employers you share their taste.
+Dizajni neo-brutalist është i zhurmshëm, i sinqertë dhe pak i ashpër me qëllim. E duan zhvilluesit e pavarur, dizajnerët e produkteve dhe studiot që s'duan të ngjajnë me faqet e lëmuara korporative. Një CV e tillë u thotë se e ndan shijen e tyre.
+
+= Making it work
+Si ta bësh të funksionojë
+
+= <1>Strong content.</1> A loud design with weak content looks like a costume. Lead with real shipped work: products, sites, open-source projects, clients.
+<1>Përmbajtje e fortë.</1> Një dizajn i zhurmshëm me përmbajtje të dobët duket si kostum. Nis me punë të vërteta: produkte, faqe, projekte me kod të hapur, klientë.
+
+= <1>Few blocks.</1> Each bordered block should hold one section. Five or six is enough.
+<1>Pak blloqe.</1> Çdo bllok me kornizë mban një seksion. Pesë a gjashtë mjaftojnë.
+
+= <1>High-contrast accent.</1> Yellow, lime, hot pink or electric blue against black outlines. One colour.
+<1>Ngjyrë me kontrast të lartë.</1> E verdhë, limoni, rozë e fortë ose blu elektrike mbi korniza të zeza. Një ngjyrë.
+
+= <1>Links.</1> Portfolio, GitHub, live projects.
+<1>Lidhje.</1> Portofol, GitHub, projekte të gjalla.
+
+= Anywhere conservative, and any application through an automated portal. Use <1>Simple</1> or <2>Modern</2> there, and keep this one for direct messages, studios and startups.
+Kudo ku ambienti është konservator dhe për çdo aplikim në portal automatik. Aty përdor <1>I thjeshtë</1> ose <2>Modern</2>, dhe mbaje këtë për mesazhe të drejtpërdrejta, studio dhe startup.
+
+= Swiss Style Resume Template, Free Typographic CV | ResumeElite
+Shabllon CV në stilin zviceran, falas | ResumeElite
+
+= A free Swiss-style resume template in the International Typographic Style: numbered sections, hairline rules and a huge uppercase name. Edit online, download a PDF.
+Shabllon CV falas në stilin zviceran të tipografisë: seksione të numëruara, vija të holla dhe emër i madh me kapitale. Shkarkim në PDF.
+
+= Swiss resume template
+Shabllon CV zviceran
+
+= The Swiss style resume template
+Shablloni i CV-së në stilin Zviceran
+
+= What is a Swiss-style resume?
+Çfarë është një CV në stilin zviceran?
+
+= A resume based on the International Typographic Style: a strict grid, sans-serif type, numbered sections and almost no decoration.
+Një CV e bazuar te Stili Tipografik Ndërkombëtar: rrjetë e rreptë, shkronja pa serife, seksione të numëruara dhe gati asnjë zbukurim.
+
+= Is the Swiss style only for designers?
+A është vetëm për dizajnerë?
+
+= No. Its clarity suits engineers, analysts, consultants and anyone who wants a precise, modern resume.
+Jo. Qartësia u shkon inxhinierëve, analistëve, konsulentëve dhe kujtdo që do një CV të saktë e moderne.
+
+= Can I remove the section numbers?
+A mund t'i heq numrat e seksioneve?
+
+= The numbering is part of this design. For unnumbered headings with a similar feel, use Minimalist.
+Numërimi është pjesë e dizajnit. Për tituj pa numra me ndjesi të ngjashme përdor Minimal.
+
+= The International Typographic Style, or Swiss style: a strict grid, numbered sections, hairline rules and a very large uppercase name. It is the most rational way to design a page, and on a resume it looks precise and confident.
+Stili Tipografik Ndërkombëtar, ose stili zviceran: rrjetë e rreptë, seksione të numëruara, vija të holla dhe një emër shumë i madh me kapitale. Është mënyra më racionale për ta ndërtuar një faqe, dhe në një CV duket e saktë dhe e sigurt.
+
+= Designers, architects, engineers, UX, strategists
+Dizajnerë, arkitektë, inxhinierë, UX, strategë
+
+= Grid, numbered sections, hairline rules
+Rrjetë, seksione të numëruara, vija të holla
+
+= Real text in a clear order
+Tekst i vërtetë me radhë të qartë
+
+= The ideas behind Swiss design
+Idetë pas dizajnit zviceran
+
+= Grid, alignment and type do all the work; decoration does none. Headings are numbered, everything aligns to a few strong vertical lines, and the only contrast is size. A reader can follow the page without thinking about it.
+Rrjeta, rreshtimi dhe shkronjat e bëjnë gjithë punën; zbukurimi asnjë. Titujt numërohen, gjithçka rreshtohet te pak vija vertikale të forta, dhe i vetmi kontrast është madhësia. Lexuesi e ndjek faqen pa menduar.
+
+= That makes the style useful far beyond design. Engineers, analysts and strategists can use it for a resume that looks considered without looking artistic.
+Prandaj stili vlen shumë përtej dizajnit. Inxhinierë, analistë dhe strategë mund ta përdorin për një CV të menduar pa u dukur artistike.
+
+= <1>Name</1> — set very large in uppercase. Keep the job title beneath it short.
+<1>Emri</1> — shumë i madh, me kapitale. Mbaje të shkurtër titullin poshtë.
+
+= <1>01 Profile</1> — two lines.
+<1>01 Profili</1> — dy rreshta.
+
+= <1>02 Experience</1> — role, organisation, dates, then two to four results.
+<1>02 Përvoja</1> — roli, organizata, datat, pastaj dy deri në katër rezultate.
+
+= <1>03 Skills</1> — grouped, one line per group.
+<1>03 Aftësitë</1> — të grupuara, një rresht për grup.
+
+= <1>04 Education</1> — degree, institution, year.
+<1>04 Arsimi</1> — diploma, institucioni, viti.
+
+= The section numbers are added automatically in the order you arrange sections.
+Numrat shtohen vetë sipas radhës që u jep seksioneve.
+
+= <1>Bauhaus</1> adds primary colour and shapes. <2>Minimalist</2> keeps the restraint with conventional headings.
+<1>Bauhaus</1> shton ngjyra themelore dhe forma. <2>Minimal</2> e ruan masën me tituj të zakonshëm.
+
+= Fashion Resume Template, Free Editorial CV | ResumeElite
+Shabllon CV për modë, falas | ResumeElite
+
+= A free fashion resume template with an editorial magazine masthead, two-column body and drop-cap profile. For fashion, beauty and luxury retail. PDF download.
+Shabllon CV falas për modë, me kokë reviste, dy kolona dhe profil me shkronjë nisëse. Për modë, bukuri dhe dyqane luksi. Shkarkim në PDF.
+
+= Vogue resume template
+Shabllon CV Vogue
+
+= The Vogue fashion resume template
+Shablloni i CV-së për modë Vogue
+
+= What should a fashion resume include?
+Çfarë duhet të ketë një CV për modë?
+
+= Brands or stores you have worked with, measurable results such as sales or clients, styling or merchandising skills, software, languages and a portfolio or lookbook link.
+Markat ose dyqanet ku ke punuar, rezultate të matshme si shitjet ose klientët, aftësi stilimi e ekspozimi, programe, gjuhë dhe një lidhje portofoli ose lookbook-u.
+
+= Is a magazine-style resume a good idea?
+A është ide e mirë një CV si revistë?
+
+= For fashion, beauty and luxury retail, yes. For other industries, use a conventional layout.
+Për modë, bukuri dhe dyqane luksi, po. Për sektorë të tjerë përdor një pamje të zakonshme.
+
+= Does it work with a photo?
+A punon me foto?
+
+= The design works without a photo. Some fashion employers expect one; add it only if the advert asks.
+Dizajni punon pa foto. Disa punëdhënës në modë e presin; shtoje vetëm nëse e kërkon shpallja.
+
+= An editorial magazine masthead, a two-column body and a drop-cap profile. This template borrows the language of fashion publishing, and it suits people who want to work in fashion, beauty, styling and luxury retail.
+Kokë reviste, trup me dy kolona dhe profil me shkronjë nisëse. Ky shabllon e merr gjuhën nga revistat e modës dhe u shkon atyre që duan të punojnë në modë, bukuri, stilim dhe dyqane luksi.
+
+= Fashion, styling, beauty, luxury retail, merchandising
+Modë, stilim, bukuri, dyqane luksi, ekspozim
+
+= Masthead, two-column body, drop cap
+Kokë reviste, dy kolona, shkronjë nisëse
+
+= Real text; keep a plain copy for portals
+Tekst i vërtetë; mbaj kopje të thjeshtë për portale
+
+= Why a fashion resume should look like fashion
+Pse CV-ja për modë duhet të duket si modë
+
+= Fashion employers judge taste from the first glance. A resume that looks like a magazine page shows you understand their visual world before they have read your experience. It works for design assistants, stylists, buyers, merchandisers, beauty advisers and luxury sales associates.
+Punëdhënësit e modës e gjykojnë shijen me shikimin e parë. Një CV si faqe reviste tregon se e kupton botën e tyre pamore para se ta lexojnë përvojën. Funksionon për asistentë dizajni, stilistë, blerës, ekspozues, këshilltarë bukurie dhe shitës luksi.
+
+= <1>Profile</1> — a short paragraph with a drop cap. Your specialism and the brands or type of house you have worked with.
+<1>Profili</1> — paragraf i shkurtër me shkronjë nisëse. Specializimi dhe markat ose lloji i shtëpive ku ke punuar.
+
+= <1>Experience</1> — brand or store, role, dates and results: sales targets, VIP clients, window displays, shoots.
+<1>Përvoja</1> — marka ose dyqani, roli, datat dhe rezultatet: objektiva shitjeje, klientë VIP, vitrina, fotosesione.
+
+= <1>Skills</1> — styling, visual merchandising, CRM tools, languages, software such as Photoshop or Illustrator.
+<1>Aftësitë</1> — stilim, ekspozim pamor, CRM, gjuhë, programe si Photoshop ose Illustrator.
+
+= <1>Portfolio or lookbook</1> — a link in the header if your work is visual.
+<1>Portofoli ose lookbook-u</1> — lidhje në kokë nëse puna është pamore.
+
+= Fashion retail resumes
+CV për dyqane mode
+
+= For a luxury sales role, numbers still matter: "Top seller in a team of 9 for 4 consecutive quarters" beats any adjective. Add the languages you sell in.
+Për një rol shitjesh luksi numrat vlejnë ende: "Shitësi më i mirë në ekip prej 9 vetash për 4 tremujorë rresht" fiton ndaj çdo mbiemri. Shto gjuhët në të cilat shet.
+
+= <1>Luxe</1> is quieter and more refined. <2>Elegant</2> works for beauty and hospitality.
+<1>Luxe</1> është më i qetë dhe më i përpunuar. <2>Elegant</2> shkon për bukuri dhe hoteleri.
+
+= Luxury Resume Template, Free Ivory and Gold CV | ResumeElite
+Shabllon CV luksoz, falas në fildish dhe ar | ResumeElite
+
+= A free luxury resume template in ivory and gold with minimal serif type and wide letter-spacing, for senior and luxury-sector roles. Live editor, PDF download.
+Shabllon CV luksoz falas, në fildish dhe ar, me serife minimale dhe shkronja të hapura, për role të larta dhe sektorin e luksit. Shkarkim në PDF.
+
+= The Luxe resume template
+Shablloni i CV-së Luxe
+
+= What is a luxury resume template?
+Çfarë është një shabllon CV luksoz?
+
+= A refined resume design with neutral colours, fine metallic accents and elegant serif type, made for luxury retail, five-star hospitality, private banking and senior roles.
+Një dizajn i përpunuar me ngjyra neutrale, detaje të holla metalike dhe serife elegante, për dyqane luksi, hotele me pesë yje, banka private dhe role të larta.
+
+= Is the gold printed as metallic?
+A printohet ari si metalik?
+
+= No. It is a gold-coloured accent that prints as a warm tone on any printer.
+Jo. Është ngjyrë ari që printohet si ton i ngrohtë në çdo printer.
+
+= Yes. It is a single column of real text with standard headings.
+Po. Është një kolonë teksti të vërtetë me tituj standardë.
+
+= Ivory paper, fine gold details, minimal serif type and wide letter-spacing. Luxe is the quiet, expensive-looking resume: made for luxury hotels, jewellery and watch houses, private banking, high-end property and senior roles where restraint signals quality.
+Letër fildish, detaje të holla ari, serife minimale dhe shkronja të hapura. Luxe është CV-ja e qetë me pamje të shtrenjtë: për hotele luksi, bizhuteri e orë, banka private, prona të shtrenjta dhe role të larta ku masa tregon cilësi.
+
+= Luxury retail, five-star hospitality, private banking, property
+Dyqane luksi, hotele me pesë yje, banka private, prona
+
+= Centred header, single column, gold hairlines
+Kokë e qendërzuar, një kolonë, vija të holla ari
+
+= What luxury employers read for
+Çfarë kërkojnë punëdhënësit e luksit
+
+= Polish, discretion and clientele. In luxury retail, five-star hospitality, private banking and premium property, how you present yourself is part of the service. A resume that is calm, precise and beautifully spaced shows that before anyone reads it.
+Finesë, diskrecion dhe klientelë. Në dyqane luksi, hotele me pesë yje, banka private dhe prona të shtrenjta, mënyra si paraqitesh është pjesë e shërbimit. Një CV e qetë, e saktë dhe me hapësira të bukura e tregon këtë para se ta lexojë kush.
+
+= Writing for a luxury role
+Si të shkruash për një rol luksi
+
+= <1>Clients, not customers.</1> Describe the clientele you served and how: "Managed a book of 140 VIP clients across Europe and the Gulf."
+<1>Klientela, jo thjesht klientët.</1> Përshkruaj kë shërbeve dhe si: "Menaxhova 140 klientë VIP në Evropë dhe Gji."
+
+= <1>Results with discretion.</1> Sales figures and retention rates, without naming private clients.
+<1>Rezultate me diskrecion.</1> Shifra shitjesh dhe besnikërie, pa emra klientësh privatë.
+
+= <1>Languages.</1> In luxury sectors they are often decisive. List them with level.
+<1>Gjuhët.</1> Në luks shpesh vendosin ato. Shënoji me nivel.
+
+= <1>Brand names.</1> The houses, hotels or banks you have worked for carry weight; make them easy to see.
+<1>Emrat e markave.</1> Shtëpitë, hotelet ose bankat ku ke punuar kanë peshë; bëji të duken lehtë.
+
+= Design notes
+Shënime për dizajnin
+
+= The gold is a hairline, not a block. Keep the accent colour gold or a deep neutral such as charcoal or navy; bright colours break the effect.
+Ari është vijë e hollë, jo bllok. Mbaje ngjyrën ari ose neutrale të thellë si gri ose blu e errët; ngjyrat e ndezura e prishin efektin.
+
+= <1>Elegant</1> is similar without the gold. <2>Elite Flagship</2> is stronger and more corporate.
+<1>Elegant</1> është i ngjashëm pa arin. <2>Elite Flagship</2> është më i fortë dhe më korporativ.
+
+= Architect Resume Template, Free Editorial CV | ResumeElite
+Shabllon CV për arkitekt, falas | ResumeElite
+
+= A free architect resume template with a vertical name spine, asymmetric editorial column and small-caps section labels. For architects and interior designers.
+Shabllon CV falas për arkitekt, me emër vertikal, kolonë asimetrike dhe emërtime me kapitale të vogla. Për arkitektë dhe dizajnerë të brendshëm.
+
+= Atelier resume template
+Shabllon CV Atelier
+
+= The Atelier architect resume template
+Shablloni i CV-së për arkitekt Atelier
+
+= What should an architect resume include?
+Çfarë duhet të ketë CV-ja e një arkitekti?
+
+= Qualification level, practices worked at, projects with type, size and stages, software skills, education and a portfolio link.
+Niveli i kualifikimit, studiot ku ke punuar, projektet me llojin, madhësinë dhe fazat, programet, arsimin dhe lidhjen e portofolit.
+
+= How long should an architecture resume be?
+Sa e gjatë duhet të jetë CV-ja e një arkitekti?
+
+= One page for students and graduates, up to two pages for experienced architects. The portfolio carries the detail.
+Një faqe për studentë dhe të diplomuar, deri në dy për arkitektë me përvojë. Hollësitë i mban portofoli.
+
+= Should I list every project?
+A duhet t'i shënoj të gjitha projektet?
+
+= No. Choose the five or six most relevant to the practice you are applying to.
+Jo. Zgjidh pesë a gjashtë më të lidhurat me studion ku aplikon.
+
+= A vertical name spine, an asymmetric content column and small-caps section labels. Atelier is laid out like an architecture studio's monograph, which makes it a natural resume for architects, interior designers and landscape designers.
+Emër vertikal në anë, kolonë asimetrike dhe emërtime me kapitale të vogla. Atelier është ndërtuar si monografia e një studioje arkitekture, ndaj u shkon natyrshëm arkitektëve, dizajnerëve të brendshëm dhe të peizazhit.
+
+= Architects, interior designers, landscape, urban design
+Arkitektë, dizajnerë të brendshëm, peizazh, urbanistikë
+
+= Vertical name spine, asymmetric main column
+Emër vertikal, kolonë kryesore asimetrike
+
+= Real text; use Simple for large-firm portals
+Tekst i vërtetë; I thjeshtë për portale studiosh të mëdha
+
+= What an architecture practice reads for
+Çfarë kërkon një studio arkitekture
+
+= Projects, stage experience and software. A partner reviewing applications wants to know which project types you have worked on, at which RIBA or equivalent stages, with which tools, and whether your portfolio shows the quality they need.
+Projekte, përvojë nëpër faza dhe programe. Një partner që shqyrton aplikime do të dijë në ç'lloje projektesh ke punuar, në cilat faza (RIBA ose të barasvlershme), me ç'mjete, dhe nëse portofoli e ka cilësinë e duhur.
+
+= <1>Profile</1> — your qualification level (Part 1, Part 2, licensed architect), years of experience and specialism.
+<1>Profili</1> — niveli i kualifikimit (i diplomuar, praktikant, arkitekt i licencuar), vitet e përvojës dhe specializimi.
+
+= <1>Experience</1> — practice, role and dates, then the projects: type, size, stages you worked on and your contribution.
+<1>Përvoja</1> — studioja, roli dhe datat, pastaj projektet: lloji, madhësia, fazat dhe kontributi yt.
+
+= Residential, 48 units, 5,200 m2 -- stages 2-4, planning drawings and detailing
+Banim, 48 njësi, 5.200 m2 -- fazat 2-4, vizatime për leje dhe detaje
+
+= <1>Software</1> — Revit, ArchiCAD, Rhino, AutoCAD, SketchUp, Enscape, Adobe suite.
+<1>Programet</1> — Revit, ArchiCAD, Rhino, AutoCAD, SketchUp, Enscape, Adobe.
+
+= <1>Education</1> — school and the key design studio or thesis project.
+<1>Arsimi</1> — shkolla dhe studioja kryesore e projektimit ose diploma.
+
+= <1>Portfolio</1> — a link in the header. It matters more than the resume.
+<1>Portofoli</1> — lidhje në kokë. Vlen më shumë se CV-ja.
+
+= Keep it to two pages
+Mbaje në dy faqe
+
+= Architecture resumes grow long. Keep project lists to the most relevant five or six, and let the portfolio carry the rest.
+CV-të e arkitektëve zgjaten. Mbaj pesë a gjashtë projektet më të lidhura dhe lëri të tjerat te portofoli.
+
+= <1>Swiss</1> is more rigid and grid-based. <2>Blueprint</2> suits engineers and technical designers.
+<1>Zviceran</1> është më i rreptë dhe me rrjetë. <2>Blueprint</2> u shkon inxhinierëve dhe dizajnerëve teknikë.
+
+= Infographic Resume Template, Free Visual CV | ResumeElite
+Shabllon CV infografik, falas | ResumeElite
+
+= A free infographic resume template with a dual-column grid and a tinted sidebar for visual, data-led profiles. Live editor, accent colours and PDF download.
+Shabllon CV infografik falas, me rrjetë dykolonëshe dhe kolonë anësore me ngjyrë, për profile pamore dhe me të dhëna. Shkarkim në PDF.
+
+= The Infographic resume template
+Shablloni i CV-së Infografik
+
+= Are infographic resumes a good idea?
+A janë ide e mirë CV-të infografike?
+
+= For data visualisation, marketing and design roles, yes. For most other jobs, a conventional resume is clearer.
+Për vizualizim të dhënash, marketing dhe dizajn, po. Për shumicën e punëve të tjera një CV e zakonshme është më e qartë.
+
+= Should I use skill bars or percentages?
+A të përdor shirita aftësish ose përqindje?
+
+= No. They cannot be measured and recruiters tend to distrust them. List skills as words and show real numbers from your work.
+Jo. Nuk maten dot dhe rekrutuesit nuk u besojnë. Shkruaji aftësitë me fjalë dhe trego numra të vërtetë nga puna.
+
+= Can ATS read an infographic resume?
+A e lexon ATS-ja një CV infografike?
+
+= The text in this template is real, but anything shown only as a graphic is invisible to parsers. Keep key facts in words.
+Teksti në këtë shabllon është i vërtetë, por çdo gjë e treguar vetëm si grafik nuk shihet nga sistemet. Mbaji faktet kryesore me fjalë.
+
+= A visual resume for data-led profiles: a dual-column grid, a tinted sidebar and room to show skills and numbers at a glance. It suits people whose work is about making information easy to understand.
+Një CV pamore për profile me të dhëna: rrjetë dykolonëshe, kolonë anësore me ngjyrë dhe vend për aftësi e numra me një shikim. U shkon atyre që e bëjnë informacionin të kuptueshëm.
+
+= Marketing, data visualisation, design, communications
+Marketing, vizualizim të dhënash, dizajn, komunikim
+
+= Dual-column grid, tinted sidebar
+Rrjetë dykolonëshe, kolonë anësore me ngjyrë
+
+= When an infographic resume makes sense
+Kur ka kuptim një CV infografike
+
+= If your job is turning information into visuals — data visualisation, marketing analytics, information design, communications — an infographic resume demonstrates the skill directly. For most other jobs, the visuals distract from the content.
+Nëse puna jote është ta kthesh informacionin në pamje — vizualizim të dhënash, analitikë marketingu, dizajn informacioni, komunikim — kjo CV e tregon drejtpërdrejt aftësinë. Për shumicën e punëve të tjera pamjet e largojnë vëmendjen nga përmbajtja.
+
+= Use visuals for facts, not opinions
+Pamje për fakte, jo për mendime
+
+= The most common mistake with infographic resumes is a bar showing "Teamwork: 90%". Nobody can measure that, and recruiters know it. Use the visual space for real facts:
+Gabimi më i zakonshëm është një shirit "Punë në ekip: 90%". Askush nuk e mat dot, dhe rekrutuesit e dinë. Përdore vendin pamor për fakte të vërteta:
+
+= years in each role or industry
+vitet në çdo rol ose sektor
+
+= real numbers from your work: audience size, revenue, budget
+numra të vërtetë nga puna: audienca, të ardhurat, buxheti
+
+= tools grouped by type, as words, not percentages
+mjetet të grupuara, me fjalë dhe jo përqindje
+
+= languages with recognised levels (B2, C1)
+gjuhët me nivele të njohura (B2, C1)
+
+= Keep the words
+Ruaji fjalët
+
+= Every important piece of information should also be in text. Applicant tracking systems and screen readers cannot read a chart.
+Çdo informacion i rëndësishëm duhet të jetë edhe si tekst. Sistemet e përzgjedhjes dhe lexuesit e ekranit nuk lexojnë grafikë.
+
+= <1>Data Analyst</1> is a role-specific version with chart-mark headings. <2>Creative</2> is visual without the data focus.
+<1>Analist të dhënash</1> është versioni për rolin, me shenja grafiku te titujt. <2>Kreativ</2> është pamor pa fokusin te të dhënat.
+
+= Creative CV Template, Free Colour-Block Design | ResumeElite
+Shabllon CV kreativ, falas | ResumeElite
+
+= A free creative CV template with a colour-blocked header and playful section markers for agency and creative roles. Edit online, choose your colour, download a PDF.
+Shabllon CV kreativ falas, me kokë me blloqe ngjyrash dhe shenja lozonjare, për role agjencie dhe kreative. Zgjidh ngjyrën dhe shkarko PDF-në.
+
+= Creative resume template
+Shabllon CV kreativ
+
+= The Creative CV template
+Shablloni i CV-së Kreativ
+
+= What makes a CV creative?
+Çfarë e bën kreative një CV?
+
+= A design that shows personality, usually in the header, colour or headings, combined with content that points to real creative work.
+Një dizajn me karakter, zakonisht te koka, ngjyra ose titujt, bashkë me përmbajtje që tregon punë të vërtetë kreative.
+
+= Is a creative CV ATS-friendly?
+A është e përshtatshme për ATS një CV kreative?
+
+= This one is: the main content is a single column of real text with standard headings.
+Kjo po: përmbajtja kryesore është një kolonë teksti të vërtetë me tituj standardë.
+
+= Should a creative CV be one page?
+A duhet të jetë një faqe?
+
+= Yes, usually. Your portfolio carries the detail; the CV introduces you.
+Zakonisht po. Hollësitë i mban portofoli; CV-ja të prezanton.
+
+= A colour-blocked header and playful section markers on a clean page. Creative is the all-round CV for agency, studio and in-house creative roles: it shows personality in the header and stays easy to read below.
+Kokë me blloqe ngjyrash dhe shenja lozonjare mbi një faqe të pastër. Kreativ është CV-ja e gjithanshme për agjenci, studio dhe ekipe kreative: karakterin e ka te koka dhe poshtë lexohet lehtë.
+
+= Agencies, content, junior designers, events, social media
+Agjenci, përmbajtje, dizajnerë të rinj, ngjarje, rrjete sociale
+
+= Colour-block header, single main column
+Kokë me blloqe ngjyrash, një kolonë kryesore
+
+= A creative CV that still gets read
+Një CV kreative që lexohet
+
+= Many creative CV designs put style before content: icons for every heading, colour on every line, skills as pie charts. This one keeps the creative part to the header and the section markers, so the page feels lively but your experience is as easy to find as on a plain CV.
+Shumë CV kreative e vënë stilin para përmbajtjes: ikona te çdo titull, ngjyrë në çdo rresht, aftësi si grafikë rrethorë. Kjo e mban kreativitetin te koka dhe shenjat e seksioneve, ndaj faqja është e gjallë, por përvoja gjendet lehtë si në një CV të thjeshtë.
+
+= What creative employers look for
+Çfarë kërkojnë punëdhënësit kreativë
+
+= <1>Work they can see.</1> A portfolio, showreel or social account link near the top.
+<1>Punë që shihet.</1> Portofol, video përmbledhëse ose llogari sociale afër majës.
+
+= <1>Briefs and results.</1> "Concepted and shot a 6-part social campaign for a regional bakery chain; engagement up 3x" tells an agency more than "creative and passionate".
+<1>Detyra dhe rezultate.</1> "Ideova dhe xhirova një fushatë me 6 pjesë për një zinxhir rajonal furrash; ndërveprimi u trefishua" i thotë agjencisë më shumë se "kreativ dhe i pasionuar".
+
+= <1>Tools.</1> Adobe suite, Figma, Canva, CapCut, Premiere, Blender — whatever you actually use.
+<1>Mjetet.</1> Adobe, Figma, Canva, CapCut, Premiere, Blender — ato që i përdor vërtet.
+
+= <1>Collaboration.</1> Agencies work in teams. Mention who you worked with.
+<1>Bashkëpunimi.</1> Agjencitë punojnë në ekip. Përmend me kë ke punuar.
+
+= Students and juniors
+Studentë dhe të rinj
+
+= Put projects, competitions, freelance work and university societies in Experience. A strong personal project is worth more than an unrelated part-time job.
+Vendos te Përvoja projektet, konkurset, punën e pavarur dhe shoqatat universitare. Një projekt i fortë personal vlen më shumë se një punë pa lidhje.
+
+= <1>Bold</1> is higher contrast for confident profiles. <2>Graphic Designer</2> has a portfolio-led sidebar.
+<1>I guximshëm</1> ka më shumë kontrast për profile të sigurta. <2>Dizajner grafik</2> ka kolonë me portofolin në qendër.
+
+= Bold Resume Template, Free High-Contrast CV | ResumeElite
+Shabllon CV i guximshëm, falas | ResumeElite
+
+= A free bold resume template with a high-contrast filled header and solid icons, for confident, senior profiles. Live editor, accent colours, instant PDF.
+Shabllon CV i guximshëm falas, me kokë të mbushur me kontrast të lartë dhe ikona të plota, për profile të sigurta. Zgjidh ngjyrën, PDF i menjëhershëm.
+
+= The Bold resume template
+Shablloni i CV-së I guximshëm
+
+= Who should use a bold resume?
+Kush duhet ta përdorë një CV të guximshme?
+
+= Candidates with strong, measurable results, especially in sales, marketing and business development, who want a confident first impression.
+Kandidatët me rezultate të forta e të matshme, sidomos në shitje, marketing dhe zhvillim biznesi, që duan një përshtypje të sigurt.
+
+= Do icons cause problems with ATS?
+A i pengojnë ikonat sistemet ATS?
+
+= Not here. The icons are decorative and the contact details next to them are real text.
+Këtu jo. Ikonat janë zbukurim dhe kontaktet pranë tyre janë tekst i vërtetë.
+
+= What accent colour works best?
+Cila ngjyrë shkon më mirë?
+
+= Deep, strong colours such as navy, deep red, black or emerald.
+Ngjyra të thella e të forta si blu e errët, e kuqe e thellë, e zezë ose smerald.
+
+= A filled, high-contrast header, solid icons and strong headings. Bold is for people who want their resume to look as confident as they are: experienced salespeople, marketers, team leads and anyone with a strong record to show.
+Kokë e mbushur me kontrast të lartë, ikona të plota dhe tituj të fortë. I guximshëm është për kë do një CV aq të sigurt sa vetë: shitës me përvojë, marketerë, drejtues ekipi dhe kushdo me rezultate të forta.
+
+= Sales, marketing, business development, team leads
+Shitje, marketing, zhvillim biznesi, drejtues ekipi
+
+= Filled header, icon contact row, main column
+Kokë e mbushur, kontakte me ikona, kolonë kryesore
+
+= Real text; headings are standard
+Tekst i vërtetë; tituj standardë
+
+= When bold is the right call
+Kur guximi është zgjedhja e duhur
+
+= A strong design raises expectations: the reader expects the content to be as strong as the header. That makes Bold a good choice when you have clear, measurable results — quota attainment, revenue, growth — and a risk if your experience is still thin.
+Një dizajn i fortë i rrit pritshmëritë: lexuesi pret që edhe përmbajtja të jetë po aq e fortë. Prandaj është zgjedhje e mirë kur ke rezultate të qarta — objektiva të tejkaluar, të ardhura, rritje — dhe rrezik nëse përvoja është ende e pakët.
+
+= Making the content match
+Si ta barazosh përmbajtjen
+
+= <1>Lead with numbers.</1> "142% of quota in 2025" is the kind of line this design is built for.
+<1>Nis me numra.</1> "142% e objektivit në 2025" është rreshti për të cilin është bërë ky dizajn.
+
+= <1>Keep it tight.</1> Two to four bullets per role. A bold header followed by long paragraphs feels unbalanced.
+<1>Mbaje të ngjeshur.</1> Dy deri në katër pika për rol. Një kokë e fortë me paragrafë të gjatë poshtë del pa ekuilibër.
+
+= <1>Choose a strong accent.</1> Deep red, navy, black or emerald. Pastel accents weaken the design.
+<1>Zgjidh ngjyrë të fortë.</1> E kuqe e thellë, blu e errët, e zezë ose smerald. Ngjyrat pastel e dobësojnë.
+
+= Icons and parsing
+Ikonat dhe leximi nga sistemet
+
+= The contact icons are decoration; the contact details beside them are real text. Parsers read the email, phone and links normally.
+Ikonat e kontaktit janë zbukurim; të dhënat pranë tyre janë tekst i vërtetë. Sistemet i lexojnë normalisht emailin, telefonin dhe lidhjet.
+
+= <1>Impact</1> is equally strong with less colour. <2>Executive</2> is more formal for senior leadership roles.
+<1>Impact</1> është po aq i fortë me më pak ngjyrë. <2>Drejtues</2> është më formal për role të larta.
+
+= Scandinavian Resume Template, Free Nordic CV | ResumeElite
+Shabllon CV skandinav, falas | ResumeElite
+
+= A free Scandinavian resume template: hairline boxed section blocks in two columns on warm paper. Calm, modern and easy to read. Edit online and download a PDF.
+Shabllon CV skandinav falas: seksione me kornizë të hollë në dy kolona mbi letër të ngrohtë. I qetë, modern dhe i lexueshëm. Shkarkim në PDF.
+
+= The Nordic resume template
+Shablloni i CV-së Nordik
+
+= What is a Scandinavian resume?
+Çfarë është një CV skandinave?
+
+= A resume in the Nordic design style: neutral colours, clean structure, lots of space and functional, boxed sections.
+Një CV në stilin nordik: ngjyra neutrale, strukturë e pastër, shumë hapësirë dhe seksione funksionale me korniza.
+
+= Should I include a photo when applying in Scandinavia?
+A të vë foto kur aplikoj në Skandinavi?
+
+= It is common but not required. The template works with or without one.
+Është e zakonshme, por jo e detyrueshme. Shablloni punon me ose pa të.
+
+= Can I use this template outside the Nordic countries?
+A mund ta përdor jashtë vendeve nordike?
+
+= Yes. The design is neutral enough for almost any industry and country.
+Po. Dizajni është mjaft neutral për pothuajse çdo sektor dhe vend.
+
+= Hairline-boxed sections in two columns on warm, paper-toned background. Nordic design is calm, functional and quietly modern, and this template brings that feel to a resume that works in almost any industry.
+Seksione me kornizë të hollë në dy kolona mbi sfond të ngrohtë letre. Dizajni nordik është i qetë, funksional dhe modern pa bujë, dhe ky shabllon e sjell atë ndjesi te një CV që shkon pothuajse kudo.
+
+= Design, sustainability, tech, education, healthcare
+Dizajn, qëndrueshmëri, teknologji, arsim, shëndetësi
+
+= Two columns of boxed sections, warm paper
+Dy kolona me seksione në korniza, letër e ngrohtë
+
+= Real text; boxed columns read in order
+Tekst i vërtetë; kolonat lexohen me radhë
+
+= Why Scandinavian design works on a resume
+Pse funksionon dizajni skandinav në CV
+
+= It is functional first. Clear boxes for each section, plenty of light, neutral colours and nothing that does not need to be there. The result looks modern without following a trend that will look dated next year.
+Sepse e para është funksioni. Kuti të qarta për çdo seksion, shumë dritë, ngjyra neutrale dhe asgjë e tepërt. Duket moderne pa ndjekur një modë që vitin tjetër do të duket e vjetër.
+
+= Applying in the Nordic countries
+Aplikimi në vendet nordike
+
+= If you are applying to employers in Sweden, Norway, Denmark or Finland, a few local habits help:
+Nëse aplikon te punëdhënës në Suedi, Norvegji, Danimarkë ose Finlandë, ndihmojnë disa zakone vendase:
+
+= <1>A personal profile matters.</1> Employers there often want a sense of who you are, not only what you have done. Three or four sentences are fine.
+<1>Profili personal ka rëndësi.</1> Punëdhënësit shpesh duan të kuptojnë kush je, jo vetëm çfarë ke bërë. Tre a katër fjali janë në rregull.
+
+= <1>Photos are common but optional.</1> Many applicants include one; it is not required.
+<1>Fotot janë të zakonshme, por sipas dëshirës.</1> Shumë kandidatë e vënë; nuk kërkohet.
+
+= <1>Keep it honest and modest.</1> Strong claims without evidence read badly. Let results speak.
+<1>Ji i sinqertë dhe modest.</1> Pohimet e mëdha pa prova lexohen keq. Lëri rezultatet të flasin.
+
+= <1>Languages.</1> List every language with a clear level; English and a Nordic language are often both relevant.
+<1>Gjuhët.</1> Shëno çdo gjuhë me nivel të qartë; shpesh vlejnë edhe anglishtja, edhe një gjuhë nordike.
+
+= Filling the boxes
+Si t'i mbushësh kutitë
+
+= Left column: profile, experience. Right column: contact, skills, languages, education, interests. Keep the right column to short items.
+Kolona majtas: profili, përvoja. Djathtas: kontaktet, aftësitë, gjuhët, arsimi, interesat. Mbaje të djathtën me gjëra të shkurtra.
+
+= <1>Zen</1> is even calmer. <2>Modern</2> is a familiar sidebar layout.
+<1>Zen</1> është edhe më i qetë. <2>Modern</2> është pamje e njohur me kolonë anësore.
+
+= Timeline Resume Template, Free Career Timeline CV | ResumeElite
+Shabllon CV me vijë kohore, falas | ResumeElite
+
+= A free timeline resume template with a connected spine that makes career progression obvious at a glance. Live editor, accent colours and PDF download.
+Shabllon CV falas me vijë kohore të lidhur që e bën përparimin në karrierë të dukshëm me një shikim. Zgjidh ngjyrën dhe shkarko PDF-në.
+
+= The Timeline resume template
+Shablloni i CV-së Vijë kohore
+
+= What is a timeline resume?
+Çfarë është një CV me vijë kohore?
+
+= A resume that shows your roles along a visual timeline, making the order and progression of your career easy to see.
+Një CV që i tregon rolet përgjatë një vije kohore, ndaj radha dhe përparimi i karrierës duken lehtë.
+
+= How do I show promotions on a resume?
+Si i tregoj ngritjet në detyrë?
+
+= List each position at the same employer as a separate entry with its own title and dates, most recent first.
+Shëno çdo pozicion te i njëjti punëdhënës si zë më vete me titullin dhe datat e tij, nga më i fundit.
+
+= Is a timeline resume good if I have gaps?
+A është e mirë nëse kam boshllëqe?
+
+= It makes gaps more visible. If you have significant gaps, a functional or plain chronological layout may serve you better.
+I bën më të dukshme. Nëse ke boshllëqe të mëdha, mund të të shkojë më mirë një pamje funksionale ose kronologjike e thjeshtë.
+
+= A connected timeline spine runs down the page, with each role as a point on it. The reader sees your career progression in one glance: where you started, how you moved up and how long you stayed.
+Një vijë kohore e lidhur zbret nëpër faqe, me çdo rol si pikë mbi të. Lexuesi e sheh karrierën me një shikim: ku nise, si u ngjite dhe sa qëndrove.
+
+= Steady career progression, promotions, long tenure
+Përparim i qëndrueshëm, ngritje, punë afatgjata
+
+= Vertical timeline spine, entries on one side
+Vijë kohore vertikale, zërat në një anë
+
+= Real text in date order
+Tekst i vërtetë sipas datave
+
+= When a timeline helps
+Kur ndihmon një vijë kohore
+
+= A timeline makes progression visible. If you were promoted from assistant to manager at one employer, or moved steadily up through bigger roles, the spine shows that story before anyone reads the details.
+Vija kohore e bën të dukshëm përparimin. Nëse je ngritur nga asistent në menaxher te një punëdhënës, ose je ngjitur vazhdimisht në role më të mëdha, vija e tregon historinë para se të lexohen hollësitë.
+
+= It is less helpful if your history has long gaps or many short roles; a visual timeline draws attention to both. In that case, a <1>functional resume</1> or a plain <2>chronological</2> layout is kinder.
+Ndihmon më pak nëse historiku ka boshllëqe të gjata ose shumë role të shkurtra; vija i nxjerr në pah të dyja. Atëherë është më e butë një <1>CV funksionale</1> ose një <2>kronologjike</2> e thjeshtë.
+
+= Showing promotions
+Si t'i tregosh ngritjet
+
+= List promotions at the same employer as separate points on the timeline, each with its own title and dates. That turns "8 years at one company" into a visible story of growth:
+Shënoji ngritjet te i njëjti punëdhënës si pika të ndara, secila me titullin dhe datat e saj. Kështu "8 vjet në një kompani" bëhet histori rritjeje:
+
+= 2024 - now Operations Manager 2021 - 2024 Shift Supervisor 2018 - 2021 Warehouse Associate
+2024 - tani Menaxher operacionesh 2021 - 2024 Mbikëqyrës ndërrimi 2018 - 2021 Punonjës magazine
+
+= Give the most recent role the most bullets and the earliest the fewest.
+Jepi rolit të fundit më shumë pika dhe më të vjetrit më pak.
+
+= <1>Professional</1> has a similar spine with dates in a left rail. <2>Chronological</2> is the portal-safe version.
+<1>Profesional</1> ka një vijë të ngjashme me datat majtas. <2>Kronologjik</2> është versioni i sigurt për portale.
+
+= Typewriter Resume Template, Free Monospace CV | ResumeElite
+Shabllon CV si makinë shkrimi, falas | ResumeElite
+
+= A free typewriter resume template in monospace on warm paper with a dashed rule. Distinctive but still plain-text safe. Edit online, download a PDF.
+Shabllon CV falas me shkronja makine shkrimi mbi letër të ngrohtë dhe vija të ndërprera. I veçantë, por i sigurt si tekst i thjeshtë. Shkarkim në PDF.
+
+= Mono resume template
+Shabllon CV Mono
+
+= The Mono typewriter resume template
+Shablloni i CV-së si makinë shkrimi Mono
+
+= What is a typewriter resume?
+Çfarë është një CV si makinë shkrimi?
+
+= A resume set in a monospace, typewriter-style font on a warm paper tone, giving a distinctive, literary look.
+Një CV me font monospace si të makinës së shkrimit mbi një ton të ngrohtë letre, me pamje të veçantë letrare.
+
+= Is a monospace resume ATS-friendly?
+A është e përshtatshme për ATS një CV monospace?
+
+= Yes. The font does not affect parsing, and this template is a single column of real text.
+Po. Fonti nuk ndikon te leximi, dhe ky shabllon është një kolonë teksti të vërtetë.
+
+= Is a typewriter font hard to read?
+A lexohet me vështirësi ky font?
+
+= Slightly slower than standard type in long blocks, so keep bullets short.
+Pak më ngadalë se shkronjat e zakonshme në blloqe të gjata, ndaj mbaji pikat të shkurtra.
+
+= Typewriter monospace on warm paper, with a dashed rule under each heading. Mono looks like a carefully typed page, which makes it distinctive, and because it is just text in one column, applicant tracking systems read it without trouble.
+Shkronja makine shkrimi mbi letër të ngrohtë, me vijë të ndërprerë nën çdo titull. Mono duket si faqe e shtypur me kujdes, ndaj është e veçantë, dhe meqë është vetëm tekst në një kolonë, sistemet e lexojnë pa problem.
+
+= Writers, editors, developers, researchers, archivists
+Shkrimtarë, redaktorë, zhvillues, kërkues, arkivistë
+
+= Single column, monospace type, dashed rules
+Një kolonë, shkronja monospace, vija të ndërprera
+
+= Very safe: plain text in one column
+Shumë e sigurt: tekst i thjeshtë në një kolonë
+
+= Distinctive and safe
+E veçantë dhe e sigurt
+
+= Most distinctive resumes trade readability for style. Mono does not: it is a single column of plain text, the format parsers like best. Only the typeface and the warm paper tone make it stand out.
+Shumica e CV-ve të veçanta e shkëmbejnë lexueshmërinë me stilin. Mono jo: është një kolonë teksti të thjeshtë, formati që sistemet e duan më shumë. Vetëm shkronjat dhe toni i ngrohtë i letrës e dallojnë.
+
+= It suits writers and editors (the typewriter reference), developers (monospace is the coding font), researchers, archivists and anyone who likes a quiet, literary look.
+U shkon shkrimtarëve e redaktorëve (makina e shkrimit), zhvilluesve (monospace është fonti i kodit), kërkuesve, arkivistëve dhe kujtdo që pëlqen një pamje të qetë letrare.
+

@@ -1,0 +1,333 @@
+= <1>PDF.</1> Fine everywhere. Send PDF unless asked for .docx.
+<1>PDF.</1> Në rregull kudo. Dërgo PDF, përveç kur kërkohet .docx.
+
+= <1>Any standard font.</1> Arial, Calibri, Georgia, Times, Helvetica — all fine.
+<1>Çdo font standard.</1> Arial, Calibri, Georgia, Times, Helvetica: të gjithë në rregull.
+
+= <1>Colour.</1> Ignored, harmless.
+<1>Ngjyra.</1> Shpërfillet, pa dëm.
+
+= <1>A photo.</1> Ignored by the parser. Whether to include one is a <2>regional question</2>, not a technical one.
+<1>Fotoja.</1> Sistemi e shpërfill. Nëse duhet vënë është <2>çështje vendi</2>, jo teknike.
+
+= <1>Two pages.</1> No parser cares.
+<1>Dy faqe.</1> Asnjë sistem nuk shqetësohet.
+
+= <1>Bullets.</1> Standard bullet or hyphen characters are fine. Only unusual decorative glyphs occasionally mangle.
+<1>Pikat e listës.</1> Pikat ose vizat standarde janë në rregull. Vetëm shenjat dekorative të pazakonta prishen ndonjëherë.
+
+= Better than any "ATS checker" tool:
+Më mirë se çdo mjet "kontroll ATS":
+
+= Open your exported PDF.
+Hap PDF-në e eksportuar.
+
+= Select all, copy.
+Përzgjidh gjithçka, kopjo.
+
+= Paste into a plain text editor — Notepad, TextEdit, anything with no formatting.
+Ngjite në një redaktues teksti të thjeshtë: Notepad, TextEdit, çdo gjë pa formatim.
+
+= Read it from the top.
+Lexoje nga fillimi.
+
+= What you see is approximately what the parser sees. If the reading order is wrong, if your phone number is missing, if two sections have run together, that is a real problem and you have just found it for free.
+Ajo që sheh është përafërsisht ajo që sheh sistemi. Nëse radha është e gabuar, nëse mungon telefoni, nëse dy seksione janë ngjitur, ky është problem i vërtetë dhe sapo e gjete falas.
+
+= Also check: does your name appear as text? If not, it is in an image.
+Kontrollo edhe: a del emri yt si tekst? Nëse jo, është brenda një figure.
+
+= Where it is switched on, it is cruder than people imagine: overlap between the requisition text and your resume, plus years of experience, plus sometimes location and education level.
+Kur është i ndezur, është më i thjeshtë sesa mendohet: përputhje mes tekstit të shpalljes dhe CV-së, plus vite përvojë, dhe ndonjëherë vendndodhja e niveli i arsimit.
+
+= Which means the sensible response is also crude. Use the posting's own vocabulary for things you genuinely did. If it says "stakeholder management", write that rather than "worked with people across the business". Spell an acronym out once, then use the posting's form.
+Prandaj edhe përgjigjja e arsyeshme është e thjeshtë. Përdor fjalorin e shpalljes për gjëra që i ke bërë vërtet. Nëse thotë "menaxhim i palëve të interesit", shkruaj atë dhe jo "punova me njerëz nga gjithë kompania". Shkruaje shkurtesën një herë të plotë, pastaj përdor formën e shpalljes.
+
+= What not to do:
+Çfarë të mos bësh:
+
+= <1>Keyword lists at the bottom.</1> Obvious to a human, and humans decide.
+<1>Lista fjalësh kyçe në fund.</1> Një njeri i sheh menjëherë, dhe vendosin njerëzit.
+
+= <1>White text.</1> Detectable by the same paste test above. This gets people blacklisted, not just rejected.
+<1>Tekst i bardhë.</1> Zbulohet me të njëjtën provë ngjitjeje. Kjo të fut në listë të zezë, jo thjesht të refuzon.
+
+= <1>Claiming tools you have not used.</1> It works until the interview, which is worse than not getting the interview.
+<1>Mjete që nuk i ke përdorur.</1> Funksionon deri te intervista, gjë që është më keq se të mos e marrësh intervistën.
+
+= There is a fuller method in <1>resume keywords</1>.
+Metoda më e plotë është te <1>fjalët kyçe në CV</1>.
+
+= In rough order of impact:
+Përafërsisht sipas ndikimit:
+
+= <1>Genuinely matching the role.</1> No formatting rescues a real mismatch.
+<1>Përputhja e vërtetë me rolin.</1> Asnjë formatim nuk e shpëton një mospërputhje reale.
+
+= <1>Applying early.</1> Recruiters read from the top of a list that is often sorted by date, and stop when they have enough. Week one beats week three substantially.
+<1>Aplikimi herët.</1> Rekrutuesit lexojnë nga maja e një liste që shpesh renditet sipas datës, dhe ndalen kur kanë mjaft. Java e parë fiton dukshëm ndaj së tretës.
+
+= <1>A clean, well-ordered document,</1> so nothing is lost in parsing.
+<1>Një dokument i pastër dhe i renditur mirë,</1> që të mos humbasë asgjë gjatë leximit.
+
+= <1>The posting's vocabulary,</1> for things you actually did.
+<1>Fjalori i shpalljes,</1> për gjëra që i ke bërë vërtet.
+
+= <1>A referral,</1> which usually skips the queue entirely.
+<1>Një rekomandim,</1> që zakonisht e kapërcen krejt radhën.
+
+= Formatting is number three, and it is the only one on the list that people spend all their time on.
+Formatimi është i treti, dhe është i vetmi në listë për të cilin njerëzit harxhojnë gjithë kohën.
+
+= Keep two versions. A single-column plain layout for portals — see <1>ATS resume templates</1> — and a designed one for when a person opens the file.
+Mbaj dy versione. Një pamje të thjeshtë me një kolonë për portalet — shiko <1>shabllonet ATS</1> — dhe një të dizajnuar për kur skedarin e hap një njeri.
+
+= Because content is stored separately from design in the builder, that is one click rather than two documents to keep in sync.
+Meqë këtu përmbajtja ruhet veçmas nga dizajni, kjo është një klik dhe jo dy dokumente për t'u mbajtur njësoj.
+
+= Use a layout that parses cleanly
+Përdor një pamje që lexohet pastër
+
+= Single column, standard headings, real selectable PDF text.
+Një kolonë, tituj standardë, tekst i vërtetë që përzgjidhet në PDF.
+
+= Open the ATS template
+Hap shabllonin ATS
+
+= 17 Common Resume Mistakes and Their Fixes | ResumeElite
+17 gabime të zakonshme në CV dhe si rregullohen | ResumeElite
+
+= The resume mistakes that actually cost interviews, ordered by how much damage they do, with a specific fix for each one and a five-minute pre-send checklist.
+Gabimet në CV që vërtet kushtojnë intervista, të renditura sipas dëmit, me nga një zgjidhje konkrete dhe një kontroll pesëminutësh para dërgimit.
+
+= Common resume mistakes
+Gabimet e zakonshme në CV
+
+= What is the biggest mistake on a resume?
+Cili është gabimi më i madh në CV?
+
+= Listing duties instead of results. Almost every weak resume describes what the job involved rather than what the person achieved, and fixing that improves a resume more than any formatting change.
+Renditja e detyrave në vend të rezultateve. Pothuajse çdo CV e dobët përshkruan çfarë kërkonte puna dhe jo çfarë arriti personi, dhe rregullimi i kësaj e përmirëson CV-në më shumë se çdo ndryshim formatimi.
+
+= Do typos really matter on a resume?
+A kanë vërtet rëndësi gabimet e shtypit?
+
+= A typo in body text is survivable. A typo in your email address, your phone number or the company's name is not, because the first two make you uncontactable and the third looks like carelessness about them specifically.
+Një gabim në tekst kalon. Një gabim te emaili, telefoni ose emri i kompanisë jo: dy të parët të bëjnë të paarritshëm, dhe i treti duket si pakujdesi pikërisht ndaj tyre.
+
+= Should I explain an employment gap on my resume?
+A duhet ta shpjegoj një boshllëk në punësim?
+
+= State it briefly and factually -- caring responsibilities, study, illness, redundancy and a search. An unexplained gap invites a worse assumption than the truth almost always is.
+Thuaje shkurt dhe me fakte: kujdes familjar, studime, sëmundje, shkurtim nga puna dhe kërkim. Një boshllëk pa shpjegim ngjall një hamendje më të keqe se sa është pothuajse gjithmonë e vërteta.
+
+= Is it a mistake to use a template?
+A është gabim të përdorësh shabllon?
+
+= No. Recruiters do not object to templates; they object to documents where nothing is quantified. A template fixes the spacing so you can spend your attention on the words.
+Jo. Rekrutuesit nuk kanë gjë kundër shablloneve; kanë kundër dokumenteve ku asgjë nuk matet. Shablloni i rregullon hapësirat që ti të merresh me fjalët.
+
+= 1. Duties instead of results
+1. Detyra në vend të rezultateve
+
+= 2. No numbers anywhere
+2. Asnjë numër askund
+
+= 3. A typo in the contact block
+3. Gabim shtypi te kontaktet
+
+= 4. The wrong company name
+4. Emër i gabuar kompanie
+
+= 5. A summary made of adjectives
+5. Përmbledhje e bërë me mbiemra
+
+= 6. Inconsistent dates
+6. Data të parregullta
+
+= 7. Skill rating dots
+7. Rrathë vlerësimi për aftësitë
+
+= 8. Text inside an image
+8. Tekst brenda një figure
+
+= 9. Contact details only in the header
+9. Kontakte vetëm në kokën e faqes
+
+= 10. A two-column layout for a portal application
+10. Pamje me dy kolona për një aplikim në portal
+
+= 11. A second page of padding
+11. Faqe e dytë me mbushje
+
+= 12. Nine-point type and no margins
+12. Shkronjë nëntë pikë dhe pa anë të bardha
+
+= 13. An unexplained gap
+13. Boshllëk pa shpjegim
+
+= 14. Every skill you have ever touched
+14. Çdo aftësi që ke prekur ndonjëherë
+
+= 16. Sending a Word document with tracked changes or comments
+16. Dokument Word me ndryshime ose komente të dukshme
+
+= 17. An objective statement
+17. Një deklaratë objektivi
+
+= The five-minute pre-send check
+Kontrolli pesëminutësh para dërgimit
+
+= Ordered by how much damage each one actually does, which is not the order these usually get listed in.
+Të renditura sipas dëmit që bën vërtet secili, gjë që nuk është radha në të cilën zakonisht jepen.
+
+= The one that costs the most, and the most common.
+Ai që kushton më shumë dhe më i zakonshmi.
+
+= Responsible for managing the company's social media presence.
+Përgjegjës për menaxhimin e pranisë së kompanisë në rrjetet sociale.
+
+= The reader learned nothing they could not guess from your job title.
+Lexuesi nuk mësoi asgjë që nuk e merrte me mend nga titulli yt.
+
+= <1>Fix:</1> what changed, by how much.
+<1>Zgjidhja:</1> çfarë ndryshoi dhe sa.
+
+= Grew Instagram from 4k to 31k in 14 months by moving to short-form video; became the second-largest source of trial signups.
+Rrita Instagramin nga 4 mijë në 31 mijë për 14 muaj duke kaluar te videot e shkurtra; u bë burimi i dytë më i madh i regjistrimeve provë.
+
+= Every bullet should survive the question <1>so what?</1> If it does not, cut it or add the outcome. There is a method for this in <2>resume action verbs</2>.
+Çdo pikë duhet t'i përballojë pyetjes <1>e çfarë pastaj?</1> Nëse jo, hiqe ose shto rezultatin. Metoda është te <2>foljet e veprimit për CV</2>.
+
+= A resume with no figures is a set of claims. One with figures is a record.
+Një CV pa shifra është grumbull pretendimesh. Një me shifra është dëshmi.
+
+= <1>Fix:</1> volume, money, time, people, or percentage change. Confidential? Give the shape — "a seven-figure budget", "a team of eleven", "roughly a third".
+<1>Zgjidhja:</1> vëllim, para, kohë, njerëz ose ndryshim në përqindje. Konfidenciale? Jep përmasën: "një buxhet shtatëshifror", "një ekip prej njëmbëdhjetë vetash", "rreth një e treta".
+
+= A typo in a bullet is survivable. A typo in your email or phone number means the company cannot reach you and never finds out why you did not respond.
+Një gabim në një pikë kalon. Një gabim te emaili ose telefoni do të thotë se kompania nuk të gjen dot dhe nuk e mëson kurrë pse nuk u përgjigje.
+
+= <1>Fix:</1> send yourself an email at the address on the resume, and call the number. Ninety seconds.
+<1>Zgjidhja:</1> dërgoji vetes një email te adresa në CV dhe telefono numrin. Nëntëdhjetë sekonda.
+
+= From tailoring the last application. It happens constantly and it is close to fatal — it says you are sending volume and did not read.
+Mbetet nga përshtatja e aplikimit të kaluar. Ndodh vazhdimisht dhe është pothuajse vdekjeprurëse: tregon se po dërgon me shumicë dhe nuk lexove.
+
+= <1>Fix:</1> search the document for the previous employer's name before every send.
+<1>Zgjidhja:</1> kërko në dokument emrin e punëdhënësit të mëparshëm para çdo dërgimi.
+
+= Motivated, detail-oriented team player with a proven track record.
+Lojtar ekipi i motivuar, i vëmendshëm ndaj hollësive, me histori të dëshmuar suksesi.
+
+= Describes nobody, so it distinguishes you from nobody, and it sits at the most valuable point on the page.
+Nuk përshkruan askënd, pra nuk të dallon nga askush, dhe zë vendin më të vlefshëm të faqes.
+
+= <1>Fix:</1> three lines with a field, a scale and one piece of evidence. Examples in <2>professional summary examples</2>.
+<1>Zgjidhja:</1> tre rreshta me një fushë, një përmasë dhe një provë. Shembuj te <2>shembujt e përmbledhjes profesionale</2>.
+
+= <1>Jan 2018 - Mar 2021</1> in one entry and <2>2021-Present</2> in the next. It looks careless, and it makes total experience harder for both a person and a parser to compute.
+<1>Jan 2018 - Mar 2021</1> te një zë dhe <2>2021-Tani</2> te tjetri. Duket si pakujdesi dhe e vështirëson llogaritjen e përvojës për njeriun dhe për sistemin.
+
+= <1>Fix:</1> one format everywhere. <2>2021 - Present</2> is enough unless months matter.
+<1>Zgjidhja:</1> një format kudo. Mjafton <2>2021 - Tani</2>, përveç kur muajt kanë rëndësi.
+
+= Four stars out of five at Excel is unverifiable, and it invites a question you cannot answer well. What is three-out-of-five SQL?
+Katër yje nga pesë në Excel nuk verifikohen dhe ftojnë një pyetje që nuk i përgjigjesh dot mirë. Çfarë është SQL tre nga pesë?
+
+= <1>Fix:</1> name the tools. Show the level through what you did with them. No template on this site rates your skills, deliberately.
+<1>Zgjidhja:</1> emërto mjetet. Tregoje nivelin me atë që ke bërë me to. Asnjë shabllon në këtë faqe nuk i vlerëson aftësitë me notë, me qëllim.
+
+= Your name as a logo, a skills chart, a headshot with your title baked in. A parser sees an image and moves on. If your name is only in the image, you are a nameless record.
+Emri yt si logo, një grafik aftësish, një foto me titullin brenda. Sistemi sheh një figurë dhe vazhdon. Nëse emri është vetëm në figurë, je një regjistrim pa emër.
+
+= <1>Fix:</1> never put words in a graphic. Paste your PDF as plain text — if your name is not there, that is why.
+<1>Zgjidhja:</1> mos vendos kurrë fjalë në një grafikë. Ngjite PDF-në si tekst të thjeshtë; nëse emri nuk është aty, kjo është arsyeja.
+
+= Many parsers skip document headers and footers entirely.
+Shumë sisteme e kapërcejnë krejt kokën dhe fundin e dokumentit.
+
+= <1>Fix:</1> contact details in the body of the page. Every template here already does this.
+<1>Zgjidhja:</1> kontaktet në trupin e faqes. Çdo shabllon këtu e bën tashmë.
+
+= A sidebar next to job history can be read across rather than down, interleaving your skills into your employers. See <1>how ATS works</1> for what that looks like.
+Një kolonë anësore pranë përvojës mund të lexohet tërthor në vend që poshtë, duke i përzier aftësitë me punëdhënësit. Shiko <1>si funksionon ATS-ja</1> për të parë si duket kjo.
+
+= <1>Fix:</1> single column for portals. Keep a designed version for humans — switching template keeps your content.
+<1>Zgjidhja:</1> një kolonë për portalet. Mbaj një version të dizajnuar për njerëzit; ndërrimi i shabllonit e ruan përmbajtjen.
+
+= Skills lists, hobbies, "references available on request". That is a one-page resume with a formatting problem.
+Lista aftësish, hobe, "referencat sipas kërkesës". Kjo është një CV njëfaqëshe me problem formatimi.
+
+= <1>Fix:</1> cut to one page, or fill the second with quantified work. See <2>how long should a resume be</2>.
+<1>Zgjidhja:</1> ule në një faqe, ose mbushe të dytën me punë të matshme. Shiko <2>sa e gjatë duhet të jetë CV-ja</2>.
+
+= Solving a length problem by shrinking. It reads as trying to hide the length rather than fix it.
+Zgjidhja e gjatësisë duke zvogëluar shkronjën. Duket si përpjekje për ta fshehur dhe jo për ta rregulluar.
+
+= <1>Fix:</1> cut two words from three bullets. "Successfully", "responsible for", "helped to" and "various" usually get you there.
+<1>Zgjidhja:</1> hiq nga dy fjalë në tri pika. "Me sukses", "përgjegjës për", "ndihmova në" dhe "të ndryshme" zakonisht mjaftojnë.
+
+= Silence invites the worst assumption available.
+Heshtja fton hamendjen më të keqe të mundshme.
+
+= <1>Fix:</1> one line, factual. "Career break — full-time caring, 2023-2025." "Redundancy and search, 2024." Nobody minds a stated reason; everybody notices an unstated one.
+<1>Zgjidhja:</1> një rresht me fakte. "Ndërprerje karriere — kujdes familjar me kohë të plotë, 2023-2025." "Shkurtim nga puna dhe kërkim, 2024." Askujt nuk i prish punë një arsye e thënë; të gjithë e vërejnë atë të pathënën.
+
+= Thirty items in one list forces the reader to guess what you are actually good at, and every entry is an interview question.
+Tridhjetë zëra në një listë e detyrojnë lexuesin ta marrë me mend në çfarë je i mirë, dhe çdo zë është pyetje interviste.
+
+= <1>Fix:</1> three or four groups, five or six items each, strongest first, and nothing you would not want to be tested on.
+<1>Zgjidhja:</1> tri a katër grupe me pesë a gjashtë zëra, më të fortët në krye, dhe asgjë për të cilën nuk do të doje të të provonin.
+
+= 15. A file named <1>resume-final-v3.pdf</1>
+15. Një skedar me emrin <1>cv-finale-v3.pdf</1>
+
+= That filename is what sits in a recruiter's inbox next to forty others.
+Ky emër qëndron në postën e rekrutuesit pranë dyzet të tjerëve.
+
+= <1>Fix:</1> <2>firstname-lastname-resume.pdf</2>.
+<1>Zgjidhja:</1> <2>emri-mbiemri-cv.pdf</2>.
+
+= It happens more than you would think, and the comments are sometimes about the employer.
+Ndodh më shpesh sesa mendon, dhe komentet ndonjëherë janë për vetë punëdhënësin.
+
+= <1>Fix:</1> send PDF. Accept all changes and remove comments first if you drafted in Word.
+<1>Zgjidhja:</1> dërgo PDF. Nëse e ke shkruar në Word, së pari prano të gjitha ndryshimet dhe hiq komentet.
+
+= Seeking a challenging position in a dynamic organisation where I can grow.
+Kërkoj një pozicion sfidues në një organizatë dinamike ku mund të rritem.
+
+= It describes what you want, before the reader has decided to care.
+Përshkruan çfarë do ti, para se lexuesit t'i interesojë.
+
+= <1>Fix:</1> delete it, or replace it with a summary about what you bring.
+<1>Zgjidhja:</1> fshije, ose zëvendësoje me një përmbledhje për atë që sjell.
+
+= Email and phone are correct — test them.
+Emaili dhe telefoni janë të saktë: provoji.
+
+= No previous employer's name anywhere it should not be.
+Asnjë emër punëdhënësi të mëparshëm aty ku nuk duhet.
+
+= Dates consistent, no unintended gaps or overlaps.
+Data njësoj kudo, pa boshllëqe ose mbivendosje të paqëllimta.
+
+= Every bullet survives <1>so what?</1>
+Çdo pikë i përballon pyetjes <1>e çfarë pastaj?</1>
+
+= Copy the PDF, paste as plain text, read the order.
+Kopjo PDF-në, ngjite si tekst të thjeshtë, lexo radhën.
+
+= File named <1>firstname-lastname-resume.pdf</1>.
+Skedari quhet <1>emri-mbiemri-cv.pdf</1>.
+
+= Five minutes, and it catches everything on this list except the writing itself.
+Pesë minuta, dhe kap gjithçka në këtë listë përveç vetë të shkruarit.
+
+= Fix them with the page in front of you
+Rregulloji me faqen para syve
+
+= Live preview, live page breaks, and a template switch that keeps every word.
+Pamje e drejtpërdrejtë, ndarje faqesh të dukshme dhe ndërrim shablloni që ruan çdo fjalë.
+

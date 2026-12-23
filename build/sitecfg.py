@@ -9,9 +9,9 @@ markers that build.py rewrites, so there is a single source of truth.
 
 SITE = "https://resume-elite.com"
 NAME = "ResumeElite"
-ASSET_V = "v=2026-12-22"
+ASSET_V = "v=2026-12-23"
 # Build date: used as <lastmod> in the sitemap and in the RSS feed.
-TODAY = "2026-11-10"
+TODAY = "2026-12-23"
 YEAR = "2026"
 
 # ---------------------------------------------------------------------------
@@ -260,6 +260,7 @@ def nav_html():
       <nav class="nav-links" id="nav-links" aria-label="Main navigation">
 %(links)s
         <a href="/editor.html" class="btn-nav-cta">Open Builder</a>
+        <div class="lang-switch" role="group" aria-label="Language"></div>
       </nav>
       <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"
         aria-label="Toggle navigation menu">
@@ -312,6 +313,7 @@ def footer_html():
       </div>
       <div class="footer-bottom">
         <p class="footer-copy">&copy; %(year)s %(name)s. All rights reserved.</p>
+        <div class="lang-switch lang-full" role="group" aria-label="Language"></div>
         <p class="footer-note">Your resume data never leaves your browser.
           <button type="button" class="footer-link-btn" data-open-consent>Cookie settings</button>
         </p>

@@ -1,0 +1,1182 @@
+= Colour
+Ngjyra
+
+= The default rose suits consumer and creative brands. For B2B or fintech, switch the accent to ink or blue; the layout stays the same.
+Rozja e parazgjedhur u shkon markave të konsumit dhe kreative. Për B2B ose fintech kaloje te bojë e zezë ose blu; pamja mbetet e njëjtë.
+
+= Data Analyst Resume Template, Free | ResumeElite
+Shabllon CV për analist të dhënash, falas | ResumeElite
+
+= A free data analyst resume template with a dark skills rail, analytics projects before experience and room for SQL, Python and BI tools. Live preview, PDF download.
+Shabllon CV falas për analist të dhënash, me kolonë të errët aftësish, projekte analitike para përvojës dhe vend për SQL, Python e mjete BI. PDF.
+
+= The Data Analyst resume template
+Shablloni i CV-së Analist të dhënash
+
+= What skills should a data analyst resume include?
+Çfarë aftësish duhet të ketë CV-ja e një analisti të dhënash?
+
+= SQL first, then a scripting language such as Python or R, a BI tool such as Tableau, Power BI or Looker, spreadsheet modelling and basic statistics like A/B testing. List the ones in the job description that you can use today.
+SQL i pari, pastaj një gjuhë si Python ose R, një mjet BI si Tableau, Power BI ose Looker, modelim në tabela dhe statistikë bazë si testet A/B. Shëno ato nga shpallja që i përdor dot sot.
+
+= Should projects come before experience?
+A duhet të vijnë projektet para përvojës?
+
+= For junior analysts and career changers, yes. Once you have a few years of analyst work, experience can lead and one or two projects are enough.
+Për analistët e rinj dhe ata që ndryshojnë karrierë, po. Kur ke disa vjet punë si analist, përvoja mund të jetë e para dhe mjafton një a dy projekte.
+
+= Is a two-column resume OK for data jobs?
+A shkon një CV me dy kolona për punë me të dhëna?
+
+= For most analyst roles it is fine, because the text exports cleanly. If you apply through a strict portal, switch to Simple or ATS Friendly before exporting.
+Për shumicën e roleve po, sepse teksti eksportohet pastër. Nëse aplikon përmes një portali të rreptë, kalo te I thjeshtë ose Miqësor me ATS para eksportit.
+
+= For analysts, BI developers and junior data scientists. A dark navy rail holds your tools with skill bars; the main column leads with <1>Analytics Projects</1> so the first thing a hiring manager reads is a problem you solved with data.
+Për analistë, zhvillues BI dhe shkencëtarë të rinj të dhënash. Një kolonë blu e errët mban mjetet me shirita aftësish; kolona kryesore nis me <1>Projekte analitike</1>, që gjëja e parë që lexohet të jetë një problem i zgjidhur me të dhëna.
+
+= Data, BI, product and marketing analysts
+Analistë të dhënash, BI, produkti dhe marketingu
+
+= Dark left rail, projects before experience
+Kolonë e errët majtas, projektet para përvojës
+
+= Real text; projects parse as normal entries
+Tekst i vërtetë; projektet lexohen si zëra normalë
+
+= The question in every analyst interview
+Pyetja në çdo intervistë për analist
+
+= "What decision changed because of your work?" Write your resume so it already answers it. For each project or role: the question, the method, the decision, the value.
+"Cili vendim ndryshoi falë punës sate?" Shkruaje CV-në që t'i përgjigjet tashmë. Për çdo projekt ose rol: pyetja, metoda, vendimi, vlera.
+
+= <1>Churn prediction dashboard</1> — SQL, Python, Tableau. Flagged at-risk accounts two months earlier; customer success saved an estimated $400K ARR in the first quarter.
+<1>Panel për parashikimin e largimeve</1> — SQL, Python, Tableau. Sinjalizoi klientët në rrezik dy muaj më herët; ekipi ruajti rreth 400 mijë $ të ardhura vjetore në tremujorin e parë.
+
+= Tools and methods
+Mjetet dhe metodat
+
+= The rail is titled <1>Tools & Methods</1>. Order by how often you use them:
+Kolona titullohet <1>Mjetet dhe metodat</1>. Renditi sipas sa shpesh i përdor:
+
+= SQL (Postgres, BigQuery) daily Python (pandas, scikit-learn) weekly Tableau / Power BI / Looker dashboards Statistics A/B testing, regression
+SQL (Postgres, BigQuery) çdo ditë Python (pandas, scikit-learn) çdo javë Tableau / Power BI / Looker panele Statistikë teste A/B, regresion
+
+= Skill bars are a visual cue, not a test score — keep them honest and relative.
+Shiritat janë ndihmë për syrin, jo rezultat provimi: mbaji të sinqertë dhe në raport me njëri-tjetrin.
+
+= Career changers
+Ndërrim karriere
+
+= If you are moving into data, two or three solid portfolio projects using real public datasets beat any certificate. Link the notebook or dashboard.
+Nëse po kalon te të dhënat, dy a tri projekte të forta me të dhëna publike të vërteta fitojnë ndaj çdo certifikate. Vër lidhjen e notebook-ut ose panelit.
+
+= Lists of every Python library, MOOCs completed in a weekend, and screenshots of charts. A recruiter has seconds; spend them on outcomes.
+Lista me çdo bibliotekë Python, kurse të mbaruara në një fundjavë dhe foto grafikësh. Rekrutuesi ka sekonda; harxhoji te rezultatet.
+
+= Product Manager Resume Template, Free | ResumeElite
+Shabllon CV për menaxher produkti, falas | ResumeElite
+
+= A free product manager resume template with Product Impact metric cards and a timeline of roles. For PMs, senior PMs and product owners. PDF download, no signup.
+Shabllon CV falas për menaxher produkti, me karta të ndikimit në produkt dhe vijë kohore të roleve. Për PM, PM të lartë dhe product owner. PDF.
+
+= The Product Manager resume template
+Shablloni i CV-së Menaxher produkti
+
+= What should a product manager resume focus on?
+Ku duhet të përqendrohet CV-ja e një menaxheri produkti?
+
+= Outcomes you influenced, the decisions behind them, and the scope you owned. Feature lists without results read as project management rather than product management.
+Te rezultatet ku ke ndikuar, vendimet pas tyre dhe shtrirja që kishe në dorë. Lista funksionesh pa rezultate duken si menaxhim projektesh dhe jo produkti.
+
+= How many metrics should a PM resume have?
+Sa matje duhet të ketë?
+
+= Two to four headline numbers in the impact cards and roughly one per bullet in experience. Every number should be one you can explain in an interview.
+Dy deri në katër numra kryesorë te kartat dhe afërsisht një për çdo pikë te përvoja. Çdo numër duhet ta shpjegosh dot në intervistë.
+
+= Should I list frameworks like RICE or Jobs to Be Done?
+A të shënoj metoda si RICE ose Jobs to Be Done?
+
+= A few in the skills list is fine, but it is stronger to show them in action in a bullet than to name them.
+Disa te lista e aftësive janë në rregull, por është më e fortë t'i tregosh në veprim në një pikë sesa t'i përmendësh.
+
+= Product hiring managers read for outcomes and judgement. This template opens with <1>Product Impact</1> cards — two to four numbers you moved — and then a clean timeline of roles with a small role pill under your name.
+Ata që punësojnë për produkt kërkojnë rezultate dhe gjykim. Ky shabllon hapet me kartat <1>Ndikimi në produkt</1> — dy deri në katër numra që i lëvize — dhe pastaj një vijë kohore e pastër e roleve, me një etiketë të vogël roli nën emër.
+
+= PM, senior PM, product owner, group PM
+PM, PM i lartë, product owner, drejtues grupi
+
+= Impact cards, timeline experience, side card
+Karta ndikimi, përvojë në vijë kohore, kartë anësore
+
+= One page, two for group PM and above
+Një faqe, dy për drejtues grupi e lart
+
+= Real text
+Tekst i vërtetë
+
+= Impact cards
+Kartat e ndikimit
+
+= Use the Achievements section. Put the result in the title and the context in the description:
+Përdor seksionin Arritjet. Vër rezultatin te titulli dhe kontekstin te përshkrimi:
+
+= +31% activation rebuilt onboarding around the first key action $2.1M new ARR usage-based pricing, launched Q2 -40% support tickets self-serve billing flows
++31% aktivizim hyrja e re e ndërtuar rreth veprimit të parë kyç 2,1 mln $ të ardhura të reja vjetore çmim sipas përdorimit, nisur në T2 -40% kërkesa mbështetjeje faturim me vetëshërbim
+
+= Choose numbers you can explain in depth, because the interview will go there.
+Zgjidh numra që i shpjegon dot thellë, sepse intervista do të shkojë aty.
+
+= Writing PM experience
+Si të shkruash përvojën si PM
+
+= One line of scope (product area, team size, users), then bullets in the shape <1>problem, decision, result.</1> Show the decision — what you chose not to build is often more convincing than what you shipped.
+Një rresht për shtrirjen (fusha e produktit, ekipi, përdoruesit), pastaj pika në formën <1>problem, vendim, rezultat.</1> Trego vendimin: ajo që zgjodhe të mos e ndërtosh shpesh bind më shumë se ajo që nxore.
+
+= Cut the onboarding flow from 9 steps to 4 after interviews showed setup, not pricing, was the blocker. Activation +31% in a quarter.
+E shkurtova hyrjen nga 9 në 4 hapa pasi intervistat treguan se pengesë ishte konfigurimi dhe jo çmimi. Aktivizimi +31% në një tremujor.
+
+= Launches
+Lansimet
+
+= The Projects section is titled <1>Launches</1>. Use it for zero-to-one products or big releases, with the date and adoption figure.
+Seksioni Projektet titullohet <1>Lansimet</1>. Përdore për produkte nga zeroja ose versione të mëdha, me datën dhe shifrën e përdorimit.
+
+= Moving into product
+Kalimi te produkti
+
+= From engineering, design or analytics: frame past work in product terms — users, trade-offs, metrics — and put any product-facing project first.
+Nga inxhinieria, dizajni ose analitika: paraqite punën e kaluar me fjalorin e produktit — përdorues, kompromise, matje — dhe vër të parin çdo projekt të lidhur me produktin.
+
+= Accountant Resume Template, Free (CPA, ACCA) | ResumeElite
+Shabllon CV për kontabilist, falas | ResumeElite
+
+= A free, ATS-friendly accountant resume template with ledger-style sections, tabular dates and space for CPA, ACCA and CIMA. Edit online and download a PDF.
+Shabllon CV falas për kontabilist, miqësor me ATS, me seksione si libër llogarish, data të rreshtuara dhe vend për CPA, ACCA e CIMA. Shkarkim në PDF.
+
+= The Accountant resume template
+Shablloni i CV-së Kontabilist
+
+= Is this accountant resume template ATS-friendly?
+A është ky shabllon për kontabilist i përshtatshëm për ATS?
+
+= Yes. It is a single column with standard section names and real text, which applicant tracking systems parse reliably.
+Po. Ka një kolonë me emra standardë seksionesh dhe tekst të vërtetë, që sistemet e përzgjedhjes i lexojnë me siguri.
+
+= Where should I put my CPA on a resume?
+Ku ta vendos titullin profesional (CPA, ACCA)?
+
+= After your name or in your job title line, and again in the certifications section with the issuing state or body and year.
+Pas emrit ose te rreshti i titullit të punës, dhe përsëri te certifikimet me organin që e lëshoi dhe vitin.
+
+= What skills should an accountant list?
+Çfarë aftësish duhet të shënojë një kontabilist?
+
+= Accounting standards such as GAAP or IFRS, the ERP systems you have used, month-end close, reconciliations, audit, tax where relevant, and advanced Excel.
+Standardet e kontabilitetit si IFRS ose GAAP, sistemet ERP që ke përdorur, mbylljen mujore, rakordimet, auditimin, tatimet kur duhen dhe Excel të avancuar.
+
+= Conservative, exact and easy to scan — the way finance teams like documents. Section headings sit in shaded ledger rows, dates line up in a tabular left column, and every entry is separated by a hairline.
+Konservator, i saktë dhe i lehtë për t'u lexuar, siç i do dokumentet një ekip finance. Titujt rrinë në rreshta të hijezuar si në libër llogarish, datat rreshtohen në një kolonë majtas dhe çdo zë ndahet me një vijë të hollë.
+
+= Staff and senior accountants, auditors, controllers
+Kontabilistë, auditues, kontrollorë financiarë
+
+= Single column, dates in a left column
+Një kolonë, datat majtas
+
+= One page, two for controllers and up
+Një faqe, dy për kontrollorë e lart
+
+= ATS-safe single column
+Një kolonë e sigurt për ATS
+
+= What finance managers look for
+Çfarë kërkojnë menaxherët financiarë
+
+= Qualifications, systems, and scale. Put your designation in the job title line ("Senior Accountant, CPA") so it is the first thing read, and repeat it with the issuer under <1>Certifications & Licences.</1>
+Kualifikime, sisteme dhe përmasa. Vëre titullin profesional te rreshti i punës ("Kontabilist i lartë, ACCA") që të lexohet i pari, dhe përsërite me organin lëshues te <1>Certifikime dhe licenca.</1>
+
+= Give every role a scale
+Jepi çdo roli një përmasë
+
+= Revenue, number of entities, close timeline, team size:
+Të ardhurat, numri i njësive, koha e mbylljes, madhësia e ekipit:
+
+= Own the month-end close for three entities and $90M revenue; reduced close from 8 days to 4 by automating accruals in NetSuite.
+Drejtoj mbylljen mujore për tri njësi me 90 mln $ të ardhura; e ula mbylljen nga 8 në 4 ditë duke automatizuar përllogaritjet në NetSuite.
+
+= Audit roles: client sectors, revenue range, and whether you led fieldwork.
+Role auditimi: sektorët e klientëve, shkalla e të ardhurave dhe nëse e ke drejtuar punën në terren.
+
+= Systems and standards
+Sistemet dhe standardet
+
+= The skills grid works well here: GAAP, IFRS, SOX, NetSuite, SAP, Oracle, Excel (modelling, Power Query), BlackLine. List the ERP from the job posting if you have used it — it is usually a filter.
+Rrjeta e aftësive punon mirë këtu: IFRS, GAAP, SOX, NetSuite, SAP, Oracle, Excel (modelim, Power Query), BlackLine. Shëno ERP-në e shpalljes nëse e ke përdorur: zakonisht është filtër.
+
+= Students and trainees
+Studentë dhe praktikantë
+
+= List exam progress precisely: "ACCA — 9 of 13 papers passed" or "CPA — FAR and AUD passed, REG scheduled". Specific progress reads as momentum.
+Shëno saktë ku ke arritur me provimet: "ACCA — 9 nga 13 provime të kaluara" ose "CPA — FAR dhe AUD të kaluara, REG i planifikuar". Përparimi i saktë tregon vrull.
+
+= Customer Service Resume Template, Free | ResumeElite
+Shabllon CV për shërbimin ndaj klientit, falas | ResumeElite
+
+= A free customer service resume template with chat-bubble headings, a service-skills rail and soft skills. For support agents, call centre and customer success roles.
+Shabllon CV falas për shërbimin ndaj klientit, me tituj si flluska bisede dhe kolonë aftësish. Për agjentë mbështetjeje, qendra thirrjesh dhe sukses klienti.
+
+= The Customer Service resume template
+Shablloni i CV-së Shërbimi ndaj klientit
+
+= What should I put on a customer service resume?
+Çfarë të vendos në një CV për shërbimin ndaj klientit?
+
+= Your volume and quality metrics such as CSAT, first-contact resolution and handle time, the support tools you have used, languages, and one or two examples of solving a recurring problem.
+Matjet e vëllimit dhe cilësisë si kënaqësia e klientit, zgjidhja në kontaktin e parë dhe koha e trajtimit, mjetet që ke përdorur, gjuhët, dhe një a dy shembuj ku ke zgjidhur një problem që përsëritej.
+
+= What are good soft skills for customer service?
+Cilat aftësi personale vlejnë për shërbimin ndaj klientit?
+
+= Patience, clear writing, de-escalation, empathy and ownership. Show them in a bullet with a result rather than only listing them.
+Durimi, shkrimi i qartë, qetësimi i situatave, empatia dhe përgjegjësia. Tregoji në një pikë me rezultat, jo vetëm në listë.
+
+= Can I use this template with no experience?
+A mund ta përdor pa përvojë?
+
+= Yes. Put retail, hospitality or volunteer roles that involved customers in Experience and lead with your soft skills and languages.
+Po. Vendos te Përvoja punët në dyqan, restorant ose vullnetare me klientë dhe nis me aftësitë personale dhe gjuhët.
+
+= Friendly without being casual. Section headings look like chat bubbles, a warm side rail holds your <1>Service Skills</1>, <2>Soft Skills</2> and languages, and the main column has room for the metrics support teams care about.
+Miqësor pa qenë i shkujdesur. Titujt duken si flluska bisede, një kolonë e ngrohtë mban <1>Aftësitë e shërbimit</1>, <2>Aftësitë personale</2> dhe gjuhët, dhe kolona kryesore ka vend për matjet që i interesojnë ekipeve të mbështetjes.
+
+= Support agents, call centre, retail, customer success
+Agjentë mbështetjeje, qendra thirrjesh, dyqane, sukses klienti
+
+= Left rail for skills and languages, wide main column
+Kolonë majtas për aftësi e gjuhë, kolonë kryesore e gjerë
+
+= Real text; Simple for strict portals
+Tekst i vërtetë; I thjeshtë për portale të rrepta
+
+= Use the numbers your team already tracks
+Përdor numrat që ekipi i ndjek tashmë
+
+= Customer service is one of the most measured jobs there is, so use that:
+Shërbimi ndaj klientit është nga punët më të matura që ka, ndaj përfito:
+
+= <1>CSAT</1> or satisfaction score
+<1>CSAT</1> ose pikët e kënaqësisë
+
+= <1>First-contact resolution</1> rate
+Shkalla e <1>zgjidhjes në kontaktin e parë</1>
+
+= <1>Average handle time</1> and volume per day
+<1>Koha mesatare e trajtimit</1> dhe vëllimi në ditë
+
+= <1>NPS</1> or review mentions
+<1>NPS</1> ose përmendjet në vlerësime
+
+= Handled 60+ chats and calls a day across billing and technical queries with a 97% CSAT over 9,000 tickets.
+Trajtova mbi 60 biseda dhe telefonata në ditë për faturim dhe probleme teknike, me 97% kënaqësi në 9.000 kërkesa.
+
+= Show that you fix causes
+Trego se i rregullon shkaqet
+
+= The difference between good and great support is noticing patterns. One bullet like "Spotted a recurring billing error and wrote the macro that cut those tickets by 30%" is worth more than any list of duties.
+Dallimi mes mbështetjes së mirë dhe të shkëlqyer është të vëresh çfarë përsëritet. Një pikë si "Gjeta një gabim faturimi që përsëritej dhe shkrova përgjigjen e gatshme që i uli ato kërkesa me 30%" vlen më shumë se çdo listë detyrash.
+
+= Languages
+Gjuhët
+
+= If you speak more than one, they go high in the rail with the level shown by dots. Bilingual agents are often hired on that alone.
+Nëse flet më shumë se një, ato shkojnë lart në kolonë, me nivelin e treguar me pika. Agjentët dygjuhësh shpesh punësohen vetëm për këtë.
+
+= Coming from retail or hospitality
+Nga dyqani ose hoteleria
+
+= Those jobs are customer service. Use the same metrics where you can — complaints resolved, upsell rate, mystery-shopper scores.
+Ato punë janë shërbim ndaj klientit. Përdor të njëjtat matje ku mundesh: ankesa të zgjidhura, shitje shtesë, pikët e klientit misterioz.
+
+= Project Manager Resume Template, Free (PMP) | ResumeElite
+Shabllon CV për menaxher projektesh, falas | ResumeElite
+
+= A free project manager resume template with a phase bar, Gantt-style date tags and room for PMP, PRINCE2 and Scrum certifications. Live preview and PDF.
+Shabllon CV falas për menaxher projektesh, me shirit fazash, data në stilin Gantt dhe vend për certifikimet PMP, PRINCE2 dhe Scrum. PDF.
+
+= The Project Manager resume template
+Shablloni i CV-së Menaxher projektesh
+
+= What should a project manager resume include?
+Çfarë duhet të ketë CV-ja e një menaxheri projektesh?
+
+= Project scope (budget, team size, methodology), delivery results, certifications such as PMP or PRINCE2, tools you plan and report in, and a short summary of the kind of projects you run best.
+Shtrirjen e projekteve (buxhet, ekip, metodologji), rezultatet e dorëzimit, certifikime si PMP ose PRINCE2, mjetet ku planifikon e raporton, dhe një përmbledhje të shkurtër për llojin e projekteve që drejton më mirë.
+
+= Do I need a PMP to use this template?
+A më duhet PMP për ta përdorur?
+
+= No. Leave the certifications section out or list courses in progress; the layout rebalances automatically.
+Jo. Lëre jashtë seksionin e certifikimeve ose shëno kurset në vazhdim; pamja rregullohet vetë.
+
+= How do I show results as a project manager?
+Si i tregoj rezultatet si menaxher projektesh?
+
+= On-time and on-budget delivery, schedule recovered, cost saved, risks avoided, and adoption after go-live. Use the original plan as the baseline.
+Dorëzim në kohë dhe brenda buxhetit, vonesa të rikuperuara, kosto të kursyera, rreziqe të shmangura dhe përdorimi pas nisjes. Merr planin fillestar si pikë krahasimi.
+
+= A layout that thinks like a plan. A three-phase bar runs under your name, dates appear as small Gantt-style tags above each role, and the side card puts <1>Core Competencies</1> and certifications where they are seen first.
+Një pamje që mendon si plan. Nën emër kalon një shirit me tri faza, datat dalin si etiketa të vogla Gantt mbi çdo rol, dhe karta anësore i vë <1>Kompetencat kryesore</1> dhe certifikimet aty ku shihen të parat.
+
+= Project, programme and delivery managers
+Menaxherë projektesh, programesh dhe dorëzimi
+
+= Main column with date tags, side card
+Kolonë kryesore me etiketa datash, kartë anësore
+
+= Scope first, then delivery
+Së pari shtrirja, pastaj dorëzimi
+
+= Each role under <1>Project Leadership</1> should open with the shape of the work: budget, team size, number of concurrent projects, methodology.
+Çdo rol te <1>Drejtimi i projekteve</1> duhet të hapet me formën e punës: buxheti, ekipi, sa projekte njëkohësisht, metodologjia.
+
+= Run four concurrent infrastructure projects up to $8M with teams of up to 25, hybrid Agile and stage-gate.
+Drejtoj katër projekte infrastrukture njëkohësisht deri në 8 mln $ me ekipe deri në 25 veta, me metodë hibride Agile dhe me faza.
+
+= Then show delivery: on time, on budget, risks caught early, a stakeholder win.
+Pastaj trego dorëzimin: në kohë, brenda buxhetit, rreziqe të kapura herët, një marrëveshje e fituar.
+
+= Certifications that filter
+Certifikimet që filtrojnë
+
+= PMP, PRINCE2, CAPM, PMI-ACP, CSM or PSM. Put them in the side card with issuer and year. Many postings filter on PMP specifically, so spell it out as well as abbreviating it once.
+PMP, PRINCE2, CAPM, PMI-ACP, CSM ose PSM. Vëri te karta anësore me organin dhe vitin. Shumë shpallje filtrojnë pikërisht sipas PMP, ndaj shkruaje një herë të plotë dhe një herë shkurt.
+
+= Tools
+Mjetet
+
+= Jira, MS Project, Smartsheet, Asana, Confluence, Power BI. Name the ones you planned and reported in, not every tool you have logged into.
+Jira, MS Project, Smartsheet, Asana, Confluence, Power BI. Përmend ato ku ke planifikuar e raportuar, jo çdo mjet ku ke hyrë një herë.
+
+= Avoid the duty list
+Shmang listën e detyrave
+
+= "Responsible for managing timelines and stakeholders" describes every project manager. "Recovered a CRM rollout running 6 weeks late and delivered on the original date" describes you.
+"Përgjegjës për menaxhimin e afateve dhe palëve të interesit" përshkruan çdo menaxher projektesh. "Rikuperova një zbatim CRM me 6 javë vonesë dhe e dorëzova në datën fillestare" të përshkruan ty.
+
+= UX Designer Resume Template, Free (UX/UI) | ResumeElite
+Shabllon CV për dizajner UX, falas (UX/UI) | ResumeElite
+
+= A free UX/UI designer resume template with a design-tool frame header and case-study cards before experience. Edit online and download a PDF, no signup.
+Shabllon CV falas për dizajner UX/UI, me kokë si kornizë në mjet dizajni dhe karta rastesh studimi para përvojës. Ndryshoje online, shkarkoje në PDF.
+
+= The UX Designer resume template
+Shablloni i CV-së Dizajner UX
+
+= Should a UX designer resume be designed?
+A duhet të jetë e dizajnuar CV-ja e një dizajneri UX?
+
+= Yes, but lightly. It should show hierarchy, spacing and restraint. The portfolio is where the visual work lives.
+Po, por lehtë. Duhet të tregojë hierarki, hapësirë dhe masë. Puna pamore rri në portofol.
+
+= How many case studies should I put on my resume?
+Sa raste studimi të vendos në CV?
+
+= Two or three, each with a one-line outcome and a link. More than that turns the resume into a second portfolio.
+Dy a tri, secili me një rresht rezultat dhe një lidhje. Më shumë e kthejnë CV-në në portofol të dytë.
+
+= Do recruiters use ATS for design roles?
+A përdorin ATS rekrutuesit për role dizajni?
+
+= Many companies do, and this template exports real text that parsers can read. Keep job titles and section names standard so they are recognised.
+Shumë kompani po, dhe ky shabllon eksporton tekst të vërtetë që lexohet. Mbaji standardë titujt e punës dhe emrat e seksioneve që të njihen.
+
+= Your name sits inside a selected frame, the way it would on a design canvas, and your <1>Case Studies</1> appear as cards before your experience. It signals design fluency in one glance and then gets out of the way of the work.
+Emri yt rri brenda një kornize të përzgjedhur, si në një tabelë dizajni, dhe <1>Rastet e studimit</1> dalin si karta para përvojës. Tregon me një shikim se e njeh dizajnin dhe pastaj i lë vend punës.
+
+= UX, UI, product and interaction designers
+Dizajnerë UX, UI, produkti dhe ndërveprimi
+
+= Single column, case-study cards first
+Një kolonë, kartat e rasteve të parat
+
+= One page plus your portfolio
+Një faqe plus portofoli
+
+= The resume's only job
+E vetmja punë e CV-së
+
+= For designers, the resume gets someone to open your portfolio. So it needs a portfolio link in the header and two case studies good enough to make the click obvious.
+Për dizajnerët CV-ja e bën dikë të hapë portofolin. Prandaj i duhet lidhja e portofolit në kokë dhe dy raste aq të mira sa klikimi të vijë vetë.
+
+= Writing a case-study card
+Si të shkruash një kartë rasti
+
+= Use the Projects section. Title, a one-line context (tool, type), and a single outcome:
+Përdor seksionin Projektet. Titulli, një rresht kontekst (mjeti, lloji) dhe një rezultat i vetëm:
+
+= <1>Checkout redesign</1> — Case study, Figma. Cut checkout drop-off 23% after five rounds of usability testing.
+<1>Ridizajnimi i pagesës</1> — Rast studimi, Figma. Ula braktisjen në pagesë me 23% pas pesë rundesh testimi me përdorues.
+
+= Two cards fit side by side. Add the case-study URL so it is clickable in the PDF.
+Dy karta hyjnë krah për krah. Shto adresën e rastit që të klikohet në PDF.
+
+= Experience
+Përvoja
+
+= For each role: product, platform, team you worked with, and one or two outcomes. Name research methods you actually ran — interviews, usability tests, card sorts — rather than a generic "user-centred design".
+Për çdo rol: produkti, platforma, ekipi dhe një a dy rezultate. Emërto metodat që i ke zbatuar vërtet — intervista, teste përdorimi, renditje kartash — në vend të një "dizajni me përdoruesin në qendër" të përgjithshëm.
+
+= Figma, prototyping, design systems, user research, accessibility (WCAG), basic HTML/CSS. Keep it to what a hiring manager would test you on.
+Figma, prototipim, sisteme dizajni, kërkim me përdorues, qasshmëri (WCAG), HTML/CSS bazë. Mbaje te ato për të cilat do të të provonte menaxheri.
+
+= The default pink suits consumer products. Pick the accent closest to your own portfolio so the two feel like a set.
+Rozja e parazgjedhur u shkon produkteve të konsumit. Zgjidh ngjyrën më të afërt me portofolin tënd që të dyja të duken si komplet.
+
+= Engineering Resume Template, Free (Mechanical, Civil, Electrical) | ResumeElite
+Shabllon CV për inxhinier, falas | ResumeElite
+
+= A free engineering resume template for mechanical, civil and electrical engineers, with a technical-skills rail and engineering projects. Live preview and PDF download.
+Shabllon CV falas për inxhinierë mekanikë, ndërtimi dhe elektrikë, me kolonë aftësish teknike dhe projekte inxhinierike. Pamje e drejtpërdrejtë dhe PDF.
+
+= The Engineering resume template
+Shablloni i CV-së Inxhinieri
+
+= What should an engineering resume include?
+Çfarë duhet të ketë CV-ja e një inxhinieri?
+
+= Technical skills and software, designs or projects with measurable results, licences such as PE or CEng, relevant standards, and education with any honours or capstone.
+Aftësitë teknike dhe programet, projektime me rezultate të matshme, licencat profesionale, standardet përkatëse dhe arsimin me nderimet ose projektin përfundimtar.
+
+= Should engineers use a one-page resume?
+A duhet të jetë një faqe CV-ja e inxhinierit?
+
+= One page for graduates and early-career engineers. Two pages is normal once you have several substantial projects to describe.
+Një faqe për të diplomuarit dhe fillimin e karrierës. Dy faqe janë normale kur ke disa projekte të rëndësishme për të përshkruar.
+
+= Is this template suitable for software engineers?
+A shkon ky shabllon për inxhinierë softueri?
+
+= It works, but the Software Engineer and Blueprint templates are designed around code, stack and shipped products.
+Funksionon, por shabllonet Inxhinier softueri dhe Blueprint janë dizajnuar rreth kodit, teknologjive dhe produkteve të lëshuara.
+
+= For engineers who build physical things. A bold condensed name, a safety-yellow title label, hazard-stripe section markers and a dark rail for <1>Technical Skills</1>, software and certifications.
+Për inxhinierë që ndërtojnë gjëra fizike. Emër i ngushtë dhe i fortë, titull në të verdhë sigurie, shenja me vija paralajmëruese dhe një kolonë e errët për <1>Aftësitë teknike</1>, programet dhe certifikimet.
+
+= Mechanical, civil, electrical, manufacturing engineers
+Inxhinierë mekanikë, ndërtimi, elektrikë, prodhimi
+
+= Full-width header, dark left rail
+Kokë në gjithë gjerësinë, kolonë e errët majtas
+
+= Real text; Simple for large-employer portals
+Tekst i vërtetë; I thjeshtë për portale të mëdha
+
+= Engineering managers read for evidence
+Menaxherët e inxhinierisë kërkojnë prova
+
+= What did you design, under what constraints, and how do we know it worked? Every entry should answer at least two of those.
+Çfarë projektove, me ç'kufizime, dhe si e dimë që funksionoi? Çdo zë duhet t'u përgjigjet të paktën dy prej tyre.
+
+= Designed drive assemblies for a 40,000-unit production run; FEA-led redesign cut bracket weight 18% with no change to fatigue life.
+Projektova grupe transmisioni për një prodhim prej 40.000 copësh; ridizajnimi me FEA e uli peshën e mbajtësit me 18% pa ndryshuar jetëgjatësinë në lodhje.
+
+= Technical skills rail
+Kolona e aftësive teknike
+
+= Group by type: CAD (SolidWorks, CATIA, AutoCAD, Revit), analysis (ANSYS, MATLAB), manufacturing (GD&T, DFM, lean), and codes and standards relevant to your discipline (ASME, Eurocodes, NEC).
+Grupo sipas llojit: CAD (SolidWorks, CATIA, AutoCAD, Revit), analizë (ANSYS, MATLAB), prodhim (GD&T, DFM, lean) dhe kodet e standardet e fushës sate (ASME, Eurokodet, NEC).
+
+= Licences and chartership
+Licencat profesionale
+
+= PE, EIT, CEng or IEng belong in your title line and in certifications. If you are working towards chartership, say so with the expected date.
+Licenca profesionale (PE, EIT, CEng, IEng ose ajo e vendit tënd) shkon te titulli dhe te certifikimet. Nëse po punon për ta marrë, thuaje me datën e pritur.
+
+= Engineering projects
+Projekte inxhinierike
+
+= The Projects section is titled <1>Engineering Projects</1>. Use it for capstone or competition work (Formula Student, robotics) early in your career, and for significant designs later on.
+Seksioni Projektet titullohet <1>Projekte inxhinierike</1>. Përdore për projektin përfundimtar ose konkurse (Formula Student, robotikë) në fillim, dhe për projektime të rëndësishme më vonë.
+
+= Lawyer Resume Template, Free (Attorney, Associate) | ResumeElite
+Shabllon CV për jurist dhe avokat, falas | ResumeElite
+
+= A free, ATS-friendly lawyer resume template in Garamond with employer-first entries, a centred caption and sections for bar admissions. For attorneys and law students.
+Shabllon CV falas për avokatë, miqësor me ATS, në Garamond, me punëdhënësin të parin dhe seksion për licencën. Për avokatë, juristë dhe studentë drejtësie.
+
+= The Legal resume template
+Shablloni i CV-së Jurist
+
+= Is a one-page resume required for law firms?
+A kërkohet CV njëfaqëshe në zyrat ligjore?
+
+= For law students and junior associates, yes. Senior lawyers often use a two-page resume or a separate deal or case list.
+Për studentë dhe juristë të rinj, po. Avokatët me përvojë shpesh përdorin dy faqe ose një listë të veçantë çështjesh.
+
+= Where do bar admissions go on a lawyer resume?
+Ku vendoset licenca e avokatit në CV?
+
+= Directly under education, or in their own short section. This template's Education and Admissions section is designed to hold both.
+Menjëherë nën arsimin, ose në një seksion të shkurtër më vete. Seksioni Arsimi dhe licencat i këtij shablloni i mban të dyja.
+
+= Is this lawyer resume template ATS-friendly?
+A është ky shabllon për avokat i përshtatshëm për ATS?
+
+= Yes. It is a single column with standard headings, no photo and real text.
+Po. Një kolonë me tituj standardë, pa foto dhe me tekst të vërtetë.
+
+= Law firms read resumes conservatively, so this one is quiet and exact: EB Garamond, a centred caption, ruled section headings, and entries that lead with the firm or court — the convention legal recruiters expect.
+Zyrat ligjore i lexojnë CV-të me sy konservator, ndaj kjo është e qetë dhe e saktë: EB Garamond, kokë e qendërzuar, tituj me vija dhe zëra që nisin me zyrën ose gjykatën, siç e presin rekrutuesit ligjorë.
+
+= Associates, attorneys, clerks, law students
+Avokatë, juristë, ndihmës ligjorë, studentë drejtësie
+
+= Single column, employer first
+Një kolonë, punëdhënësi i pari
+
+= One page for students and juniors
+Një faqe për studentë dhe të rinj
+
+= ATS-safe, no photo
+E sigurt për ATS, pa foto
+
+= Conventions that matter
+Rregullat që kanë rëndësi
+
+= <1>Employer first.</1> The firm, court or agency, then your title in italics.
+<1>Punëdhënësi i pari.</1> Zyra, gjykata ose institucioni, pastaj titulli yt me të pjerrëta.
+
+= <1>Education near the top</1> for students and juniors, with journal, moot court and honours. The section is titled <2>Education & Admissions</2> so bar admission sits with your JD.
+<1>Arsimi afër majës</1> për studentë e të rinj, me revistën juridike, gjyqin simulues dhe nderimet. Seksioni titullohet <2>Arsimi dhe licencat</2>, që licenca të rrijë pranë diplomës.
+
+= <1>No photo, no colour blocks.</1> The accent is a muted gold used only for rules.
+<1>Pa foto, pa blloqe me ngjyra.</1> Ngjyra është një ar i zbehtë, vetëm te vijat.
+
+= Describing legal work
+Si ta përshkruash punën juridike
+
+= Say what kind of matters, your role, and the scale:
+Thuaj llojin e çështjeve, rolin tënd dhe përmasën:
+
+= Drafted and negotiated purchase agreements on 20+ M&A transactions from $5M to $400M; led due diligence teams of up to six associates.
+Hartova dhe negociova marrëveshje blerjeje në mbi 20 transaksione bashkimi e blerjeje nga 5 mln deri në 400 mln $; drejtova ekipe verifikimi deri në gjashtë juristë.
+
+= Litigators: motions drafted, depositions taken, trials or arbitrations supported, and outcomes where they are public.
+Për çështje gjyqësore: kërkesa të hartuara, dëshmi të marra, gjyqe ose arbitrazhe të mbështetura, dhe rezultatet kur janë publike.
+
+= Bar admissions
+Licencat e avokatisë
+
+= List each jurisdiction and year: "Admitted, New York (2023); Massachusetts (2024)". Pending admission is fine to include with the exam date.
+Shëno çdo juridiksion me vitin: "E licencuar, New York (2023); Massachusetts (2024)". Licencën në pritje mund ta shënosh me datën e provimit.
+
+= Law students
+Studentët e drejtësisë
+
+= Summer associate roles, clerkships, clinics and journal work go in Legal Experience. Grades and class rank go with education if they help you.
+Praktikat verore, puna në gjykatë, klinikat ligjore dhe revista shkojnë te Përvoja juridike. Notat dhe renditja shkojnë me arsimin nëse të ndihmojnë.
+
+= Hospitality Resume Template, Free (Hotel, Restaurant) | ResumeElite
+Shabllon CV për hoteleri dhe restorant, falas | ResumeElite
+
+= A free hospitality resume template for hotel, restaurant and front-of-house roles, with an elegant serif header and a guest-service skills rail. PDF download.
+Shabllon CV falas për hotel, restorant dhe recepsion, me kokë elegante me serife dhe kolonë për shërbimin ndaj mysafirit. Shkarkim në PDF.
+
+= The Hospitality resume template
+Shablloni i CV-së Hoteleri
+
+= What should a hospitality resume include?
+Çfarë duhet të ketë një CV për hoteleri?
+
+= Guest-facing experience with measurable results such as review scores or upsell revenue, the property and POS systems you know, languages, and any food safety or licensing certificates.
+Përvojë me mysafirë dhe rezultate të matshme si vlerësimet ose shitjet shtesë, sistemet e hotelit dhe arkës që njeh, gjuhët dhe certifikatat e sigurisë ushqimore ose licencat.
+
+= Should I add a photo to a hotel resume?
+A të vë foto në një CV për hotel?
+
+= In much of Europe, the Middle East and Asia a professional photo is normal. In the US, UK and Canada leave it off.
+Në një pjesë të madhe të Evropës, Lindjes së Mesme dhe Azisë një foto profesionale është normale. Në SHBA, Mbretëri të Bashkuar dhe Kanada lëre jashtë.
+
+= Can I use this template for restaurant jobs?
+A shkon ky shabllon për restorante?
+
+= Yes. It suits front-of-house, sommelier, restaurant manager and events roles equally well.
+Po. U shkon njësoj roleve në sallë, somelierëve, menaxherëve të restoranteve dhe ngjarjeve.
+
+= Designed like a good hotel menu: an italic serif name, a quiet sand-coloured side rail, and plenty of white space. It suits front office, guest relations, food and beverage, and events.
+I dizajnuar si menyja e një hoteli të mirë: emër i pjerrët me serife, kolonë e qetë në ngjyrë rëre dhe shumë hapësirë e bardhë. U shkon recepsionit, marrëdhënieve me mysafirët, ushqimit e pijeve dhe ngjarjeve.
+
+= Hotels, restaurants, front office, events, concierge
+Hotele, restorante, recepsion, ngjarje, konsierzh
+
+= Centred header, right side rail
+Kokë e qendërzuar, kolonë djathtas
+
+= What hospitality managers look for
+Çfarë kërkojnë menaxherët e hotelerisë
+
+= Presentation, reliability and guest outcomes. The design handles presentation; your content needs to cover the other two.
+Paraqitje, besueshmëri dhe rezultate me mysafirët. Për paraqitjen kujdeset dizajni; përmbajtja duhet të mbulojë dy të tjerat.
+
+= Guest outcomes you can quote
+Rezultate që mund t'i citosh
+
+= Review scores, mystery-shopper results, upsell revenue, repeat-guest rate, covers per night, events delivered:
+Vlerësime, klient misterioz, shitje shtesë, mysafirë që kthehen, klientë për natë, ngjarje të realizuara:
+
+= Raised the property's review score from 8.6 to 9.3 by redesigning the arrival experience and training 22 front-desk staff.
+Ngrita vlerësimin e hotelit nga 8,6 në 9,3 duke ridizajnuar mbërritjen dhe duke trajnuar 22 punonjës recepsioni.
+
+= Systems
+Sistemet
+
+= Opera, Mews, Cloudbeds, Micros, Toast, SevenRooms — property and point-of-sale systems are a real filter for supervisor roles.
+Opera, Mews, Cloudbeds, Micros, Toast, SevenRooms: sistemet e hotelit dhe arkës janë filtër i vërtetë për rolet mbikëqyrëse.
+
+= International hotels hire on languages. They sit in the rail with a level indicator; keep the levels honest.
+Hotelet ndërkombëtare punësojnë sipas gjuhëve. Ato rrinë në kolonë me tregues niveli; mbaji nivelet të sinqerta.
+
+= Photo
+Fotoja
+
+= Hospitality is one of the sectors where a professional photo is common outside the US and UK. Use a plain background and the uniform-level smartness of the role.
+Hoteleria është nga sektorët ku fotoja profesionale është e zakonshme jashtë SHBA-së dhe Britanisë. Përdor sfond të thjeshtë dhe veshje në nivelin e rolit.
+
+= Entry Level Resume Template, Free (First Job) | ResumeElite
+Shabllon CV fillestar për punën e parë, falas | ResumeElite
+
+= A free entry-level resume template for a first job: education, internships and projects lead, with friendly numbered sections. Edit online, download a PDF.
+Shabllon CV falas për punën e parë: nisin arsimi, praktikat dhe projektet, me seksione të numëruara miqësore. Ndryshoje online, shkarkoje në PDF.
+
+= The Entry Level resume template
+Shablloni i CV-së Fillestar
+
+= What do I put on a resume with no experience?
+Çfarë vendos në CV pa përvojë?
+
+= Education, projects, internships, part-time jobs, volunteering and societies, each described with a concrete result. A short profile at the top explains what you are looking for.
+Arsimin, projektet, praktikat, punët me kohë të pjesshme, vullnetarizmin dhe klubet, secilën me një rezultat konkret. Një profil i shkurtër në krye tregon çfarë kërkon.
+
+= Should an entry-level resume be one page?
+A duhet të jetë një faqe CV-ja e parë?
+
+= Yes. One tight page reads as good judgement; two thin pages read as padding.
+Po. Një faqe e ngjeshur tregon gjykim të mirë; dy faqe të holla duken si mbushje.
+
+= Should I include part-time jobs?
+A të shënoj punët me kohë të pjesshme?
+
+= Yes, briefly. They show reliability and customer skills, but should not take more space than your education or projects.
+Po, shkurt. Tregojnë besueshmëri dhe aftësi me klientë, por nuk duhet të zënë më shumë vend se arsimi ose projektet.
+
+= For your first real job. Education, internships and projects are pulled to the top automatically, sections are numbered with small badges, and a soft card header keeps the page warm without looking young.
+Për punën e parë të vërtetë. Arsimi, praktikat dhe projektet ngjiten vetë në krye, seksionet numërohen me shenja të vogla dhe një kokë e butë e mban faqen të ngrohtë pa u dukur fëminore.
+
+= Graduates, school leavers, first jobs
+Të diplomuar, maturantë, punë e parë
+
+= Single column, education and projects first
+Një kolonë, arsimi dhe projektet të parat
+
+= You have more material than you think
+Ke më shumë material sesa mendon
+
+= Coursework, group projects, part-time work, volunteering, societies, competitions. The problem is usually that it is described too vaguely to count.
+Lëndë, projekte grupi, punë me kohë të pjesshme, vullnetarizëm, klube, konkurse. Problemi zakonisht është se përshkruhen tepër paqartë për të vlejtur.
+
+= Weak: Member of the marketing society.
+E dobët: Anëtar i klubit të marketingut.
+
+= Strong: Ran social media for the 400-member marketing society; grew Instagram followers from 900 to 2,600 in one year.
+E fortë: Drejtova rrjetet sociale të klubit të marketingut me 400 anëtarë; rrita ndjekësit në Instagram nga 900 në 2.600 brenda një viti.
+
+= The order this template uses
+Radha që përdor ky shabllon
+
+= <1>Profile</1> — two lines: what you studied, what you want to do, one strength.
+<1>Profili</1> — dy rreshta: çfarë studiove, çfarë do të bësh, një pikë e fortë.
+
+= <1>Education</1> — degree, institution, dates, relevant modules, grade if strong.
+<1>Arsimi</1> — diploma, institucioni, datat, lëndët përkatëse, nota nëse është e lartë.
+
+= <1>Internships</1> and <2>Projects</2> — described like jobs.
+<1>Praktikat</1> dhe <2>Projektet</2> — të përshkruara si punë.
+
+= <1>Experience</1> — part-time work, briefly.
+<1>Përvoja</1> — punë me kohë të pjesshme, shkurt.
+
+= <1>Skills</1> and languages.
+<1>Aftësitë</1> dhe gjuhët.
+
+= Once you have a year of real work, switch experience above education in the section order.
+Kur të kesh një vit punë të vërtetë, kaloje përvojën mbi arsimin te radha e seksioneve.
+
+= Specific and checkable: Excel (pivot tables, VLOOKUP), Canva, Python basics, a second language. Leave out "hard-working" and "team player".
+Konkrete dhe të verifikueshme: Excel (tabela kryqëzuese, VLOOKUP), Canva, bazat e Python, një gjuhë e dytë. Lëri jashtë "punëtor" dhe "lojtar ekipi".
+
+= Administrative Assistant Resume Template, Free | ResumeElite
+Shabllon CV për asistent administrativ, falas | ResumeElite
+
+= A free administrative and executive assistant resume template with a folder-tab header and a checkbox skills grid. ATS-friendly, live preview, PDF download.
+Shabllon CV falas për asistent administrativ dhe ekzekutiv, me kokë si dosje dhe rrjetë aftësish me kuti. Miqësor me ATS, shkarkim në PDF.
+
+= The Admin Assistant resume template
+Shablloni i CV-së Asistent administrativ
+
+= What skills should an administrative assistant list?
+Çfarë aftësish duhet të shënojë një asistent administrativ?
+
+= Microsoft 365 or Google Workspace, calendar and travel management, minute-taking, expense and invoicing systems, CRM use, and clear written communication.
+Microsoft 365 ose Google Workspace, menaxhim kalendari dhe udhëtimesh, mbajtje procesverbalesh, sisteme shpenzimesh dhe faturimi, përdorim CRM-je dhe komunikim të qartë me shkrim.
+
+= Is this executive assistant template ATS-friendly?
+A është ky shabllon i përshtatshëm për ATS?
+
+= Yes. It is a single column with standard section names and real text.
+Po. Ka një kolonë me emra standardë seksionesh dhe tekst të vërtetë.
+
+= How do I make an admin resume stand out?
+Si e bëj të dallohet një CV administrative?
+
+= Quantify the support you gave and add one example of judgement, such as a process you improved or a crisis you handled.
+Mate mbështetjen që ke dhënë dhe shto një shembull gjykimi, si një proces që e përmirësove ose një krizë që e përballove.
+
+= Organised-looking because the job is about being organised. A folder-tab header, a checklist-style <1>Office & Software Skills</1> grid, and a single column that parses cleanly in any portal.
+Duket i organizuar sepse puna është të jesh i organizuar. Kokë si skedë dosjeje, rrjetë <1>Aftësi zyre dhe programe</1> në stil liste kontrolli dhe një kolonë që lexohet pastër në çdo portal.
+
+= Executive, administrative and office assistants
+Asistentë ekzekutivë, administrativë dhe zyre
+
+= Single column, skills grid
+Një kolonë, rrjetë aftësish
+
+= Who you supported, and how much
+Kë mbështete dhe sa
+
+= The scale of support is the headline. Who (CEO, a team of 40, three partners), what (calendar, travel, board packs, expenses), and how complex:
+Përmasa e mbështetjes është titulli. Kë (drejtorin, një ekip prej 40 vetash, tre partnerë), çfarë (kalendar, udhëtime, materiale bordi, shpenzime) dhe sa e ndërlikuar:
+
+= Manage calendar, international travel and quarterly board materials for the CEO; coordinate 30+ meetings a week across four time zones.
+Menaxhoj kalendarin, udhëtimet ndërkombëtare dhe materialet tremujore të bordit për drejtorin; koordinoj mbi 30 takime në javë në katër zona orare.
+
+= Show judgement, not just tasks
+Trego gjykim, jo vetëm detyra
+
+= Executive assistants are trusted with priorities. One line about a decision you made or a problem you prevented sets you apart:
+Asistentëve ekzekutivë u besohen prioritetet. Një rresht për një vendim që more ose një problem që parandalove të dallon:
+
+= Rebuilt the meeting-request process, cutting the CEO's weekly meeting load by 20%.
+Rindërtova procesin e kërkesave për takime, duke ulur ngarkesën javore të drejtorit me 20%.
+
+= The skills grid
+Rrjeta e aftësive
+
+= Microsoft 365 (Outlook, Excel, PowerPoint), Google Workspace, calendar and travel tools, expense systems (Concur, Expensify), minute-taking, CRM. The checkbox grid reads quickly — list ten at most.
+Microsoft 365 (Outlook, Excel, PowerPoint), Google Workspace, mjete kalendari e udhëtimi, sisteme shpenzimesh (Concur, Expensify), procesverbale, CRM. Rrjeta lexohet shpejt: shëno e shumta dhjetë.
+
+= Typing speed and certifications
+Shpejtësia e shtypjes dhe certifikimet
+
+= Include typing speed only if the posting asks. Certifications such as CAP or a Microsoft Office Specialist belong in Certifications.
+Shpejtësinë e shtypjes shënoje vetëm nëse e kërkon shpallja. Certifikimet si CAP ose Microsoft Office Specialist shkojnë te Certifikimet.
+
+= Simple Resume Template, Free and ATS-Friendly | ResumeElite
+Shabllon CV i thjeshtë, falas dhe miqësor me ATS | ResumeElite
+
+= A free simple resume template: centred name, hairline rules and one column that any applicant tracking system reads. Edit online and download a PDF, no signup.
+Shabllon CV i thjeshtë falas: emër i qendërzuar, vija të holla dhe një kolonë që e lexon çdo sistem përzgjedhjeje. Online, PDF, pa regjistrim.
+
+= The Simple resume template
+Shablloni i CV-së I thjeshtë
+
+= What is the best simple resume template?
+Cili është shablloni më i mirë i thjeshtë për CV?
+
+= One with a single column, standard section headings (Experience, Education, Skills) and no text inside images or tables. This template follows all three, which is why it reads correctly in applicant tracking systems.
+Ai me një kolonë, tituj standardë (Përvoja, Arsimi, Aftësitë) dhe pa tekst brenda figurave ose tabelave. Ky shabllon i plotëson të tria, prandaj lexohet saktë nga sistemet e përzgjedhjes.
+
+= Is a simple resume better than a creative one?
+A është më e mirë një CV e thjeshtë se një kreative?
+
+= For most jobs, yes: it is faster to scan and parses reliably. A creative layout helps mainly in design, marketing and other roles where the resume itself shows your taste.
+Për shumicën e punëve, po: lexohet më shpejt dhe pa gabime nga sistemet. Një pamje kreative ndihmon kryesisht në dizajn, marketing dhe role ku vetë CV-ja tregon shijen.
+
+= Should a simple resume have a photo?
+A duhet foto në një CV të thjeshtë?
+
+= Not in the US, UK, Canada or Australia. This template has no photo slot; if you apply in a country that expects one, Classic and Professional have a photo header.
+Jo në SHBA, Mbretëri të Bashkuar, Kanada ose Australi. Ky shabllon nuk ka vend për foto; nëse aplikon ku pritet, Klasik dhe Profesional e kanë në kokë.
+
+= Can I download this simple resume template as a PDF?
+A mund ta shkarkoj si PDF?
+
+= Yes. Fill it in online and download a PDF with real, selectable text. It is free, with no account and no watermark.
+Po. Plotësoje online dhe shkarko një PDF me tekst të vërtetë që përzgjidhet. Është falas, pa llogari dhe pa logo mbi CV.
+
+= A resume with nothing in it that is not information. Your name is centred, sections are separated by a hairline rule, and everything runs in one column from top to bottom. No photo, no icons, no sidebar.
+Një CV ku nuk ka asgjë që nuk është informacion. Emri në qendër, seksionet të ndara me një vijë të hollë, dhe gjithçka në një kolonë nga lart poshtë. Pa foto, pa ikona, pa kolonë anësore.
+
+= Any job, any industry, online application portals
+Çdo punë, çdo sektor, portale aplikimi
+
+= One column, centred header, ruled sections
+Një kolonë, kokë e qendërzuar, seksione me vija
+
+= One page for most people; two for long careers
+Një faqe për shumicën; dy për karriera të gjata
+
+= Safest choice: single text flow, standard headings
+Zgjedhja më e sigurt: një rrjedhë teksti, tituj standardë
+
+= Why simple works
+Pse funksionon thjeshtësia
+
+= A recruiter spends seconds on the first pass. On a simple layout their eye goes straight down the page: name, title, summary, the most recent job. Nothing competes for attention, so your content does all the work.
+Rekrutuesi i kushton sekonda leximit të parë. Te një pamje e thjeshtë syri zbret drejt: emri, titulli, përmbledhja, puna e fundit. Asgjë nuk konkurron për vëmendje, ndaj gjithë punën e bën përmbajtja.
+
+= It is also the layout that survives every system it passes through. Applicant tracking systems, the "upload your resume" box on LinkedIn, a PDF opened on a phone, a page printed in black and white: one column of text in reading order comes through all of them unchanged.
+Është edhe pamja që i mbijeton çdo sistemi ku kalon. Sistemet ATS, kutia "ngarko CV-në" në LinkedIn, një PDF i hapur në telefon, një faqe e printuar bardh e zi: një kolonë teksti me radhë kalon e pandryshuar nga të gjitha.
+
+= What to put in it
+Çfarë të vendosësh
+
+= In this order, which is the order a recruiter reads in:
+Me këtë radhë, që është radha në të cilën lexon rekrutuesi:
+
+= <1>Header</1>: name, the job title you want, email, phone, city, LinkedIn.
+<1>Koka</1>: emri, titulli i punës që do, emaili, telefoni, qyteti, LinkedIn.
+
+= <1>Professional summary</1>: two or three lines. What you do, for how long, and one result you are proud of.
+<1>Përmbledhja profesionale</1>: dy a tre rreshta. Çfarë bën, prej sa kohësh, dhe një rezultat për të cilin je krenar.
+
+= <1>Work experience</1>: most recent first. Title, employer, city, dates, then two to five bullets that start with a verb and end with a result.
+<1>Përvoja e punës</1>: më e reja e para. Titulli, punëdhënësi, qyteti, datat, pastaj dy deri në pesë pika që nisin me folje dhe mbarojnë me rezultat.
+
+= <1>Education</1>: degree, school, year. Move it above experience only if you graduated in the last two years.
+<1>Arsimi</1>: diploma, shkolla, viti. Vëre mbi përvojën vetëm nëse je diplomuar dy vitet e fundit.
+
+= <1>Skills</1>: the ones the job posting asks for, in the posting's own words.
+<1>Aftësitë</1>: ato që kërkon shpallja, me fjalët e shpalljes.
+
+= Languages, certifications and projects go at the end if they help this application.
+Gjuhët, certifikimet dhe projektet shkojnë në fund nëse e ndihmojnë këtë aplikim.
+
+= When to choose something else
+Kur të zgjedhësh diçka tjetër
+
+= Simple is never the wrong answer, but it can be a missed chance. If you are a designer, a portfolio-led layout says more about you; if you are changing careers, a skills-first layout hides less well-matched job titles. You can switch at any time and your content moves with you.
+I thjeshtë nuk është kurrë përgjigje e gabuar, por mund të jetë rast i humbur. Nëse je dizajner, një pamje me portofolin në qendër thotë më shumë për ty; nëse ndryshon karrierë, një pamje me aftësitë në krye i zbut titujt që nuk përputhen. Mund të ndërrosh kurdo dhe përmbajtja vjen me ty.
+
+= Functional Resume Template for Career Changers | ResumeElite
+Shabllon CV funksional për ndërrim karriere | ResumeElite
+
+= A free functional (skills-based) resume template for career changers and employment gaps: core competencies first, employment history below. Edit online, PDF download.
+Shabllon CV funksional falas për ndërrim karriere dhe boshllëqe në punësim: kompetencat në krye, historiku i punësimit poshtë. Online, shkarkim në PDF.
+
+= The Functional resume template
+Shablloni i CV-së Funksional
+
+= What is a functional resume?
+Çfarë është një CV funksionale?
+
+= A resume organised around skills and achievements instead of job-by-job history. The skills come first; employment history follows in a short list.
+Një CV e ndërtuar rreth aftësive dhe arritjeve në vend të historikut punë pas pune. Aftësitë vijnë të parat; punësimi ndjek në një listë të shkurtër.
+
+= Are functional resumes ATS-friendly?
+A janë CV-të funksionale të përshtatshme për ATS?
+
+= The layout is: this template is one column with standard headings. The risk is content, not format. Always include employers, titles and dates, because many systems and recruiters look for them.
+Pamja po: ky shabllon ka një kolonë me tituj standardë. Rreziku është te përmbajtja, jo te formati. Përfshi gjithmonë punëdhënësit, titujt dhe datat, sepse shumë sisteme dhe rekrutues i kërkojnë.
+
+= When should I use a functional resume?
+Kur duhet të përdor një CV funksionale?
+
+= When you are changing careers, returning after a gap, or have many short or unrelated jobs. If your recent titles match the job you want, a chronological resume is stronger.
+Kur ndryshon karrierë, rikthehesh pas një ndërprerjeje, ose ke shumë punë të shkurtra a pa lidhje. Nëse titujt e fundit përputhen me punën që do, një CV kronologjike është më e fortë.
+
+= Can I explain an employment gap on a functional resume?
+A mund ta shpjegoj një boshllëk në punësim?
+
+= Yes. Add the period to Employment History with a short honest label, such as 'Career break: full-time carer' or 'Relocation and retraining', and list any course you took in that time.
+Po. Shtoje periudhën te Historiku i punësimit me një emërtim të shkurtër e të sinqertë, si 'Ndërprerje karriere: kujdes familjar me kohë të plotë' ose 'Shpërngulje dhe rikualifikim', dhe shëno çdo kurs që ke ndjekur.
+
+= A skills-first resume. <1>Core Competencies</1> sit at the top of the page in a two-column checklist, followed by your strengths and achievements; <2>Employment History</2> comes after, kept short. Built for people whose job titles do not tell the story on their own.
+Një CV me aftësitë në krye. <1>Kompetencat kryesore</1> rrinë lart në një listë me dy kolona, pas tyre pikat e forta dhe arritjet; <2>Historiku i punësimit</2> vjen më pas, i shkurtër. I bërë për njerëz, titujt e të cilëve nuk e tregojnë vetë historinë.
+
+= Career changers, gaps in employment, returners, freelancers
+Ndërrim karriere, boshllëqe, rikthime, freelancerë
+
+= Competencies and achievements first, jobs below
+Kompetencat dhe arritjet të parat, punët poshtë
+
+= Single column with standard headings; still list every job
+Një kolonë me tituj standardë; shëno gjithsesi çdo punë
+
+= Who a functional resume is for
+Për kë është një CV funksionale
+
+= A reverse-chronological resume makes your latest job title the headline. That is a problem when the title is the wrong one: a teacher applying for instructional design, a parent returning after five years, a soldier moving into logistics management. A functional resume puts what you can do first and lets the job history support it.
+Një CV kronologjike e bën titull kryesor punën e fundit. Kjo është problem kur titulli është i gabuari: një mësues që aplikon për dizajn mësimi, një prind që rikthehet pas pesë vjetësh, një ushtarak që kalon te logjistika. CV-ja funksionale vë në krye çfarë di të bësh dhe e lë historikun ta mbështesë.
+
+= How to fill it in
+Si ta plotësosh
+
+= <1>Core Competencies.</1> Six to nine skills, taken from the job posting you are applying to. "Stakeholder communication" beats "good communicator".
+<1>Kompetencat kryesore.</1> Gjashtë deri në nëntë aftësi, të marra nga shpallja ku aplikon. "Komunikim me palët e interesit" fiton ndaj "komunikues i mirë".
+
+= <1>Achievements.</1> This is the section that makes a functional resume credible. Group two or three results under each competency, wherever you earned them:
+<1>Arritjet.</1> Ky seksion e bën të besueshme një CV funksionale. Grupo dy a tri rezultate për çdo kompetencë, kudo që i ke arritur:
+
+= Training design: built a 6-week onboarding course for 40 new staff; time to full productivity fell from 10 weeks to 7.
+Hartim trajnimesh: ndërtova një kurs 6-javor për 40 punonjës të rinj; koha deri te prodhimtaria e plotë ra nga 10 në 7 javë.
+
+= Budgeting: managed a $120,000 department budget and closed two years under plan.
+Buxhetim: menaxhova një buxhet departamenti prej 120.000 $ dhe i mbylla dy vjet nën plan.
+
+= <1>Employment History.</1> Every job, with employer, title and dates. Keep each one to a line or two. Leaving jobs out is what gave functional resumes a bad name; recruiters read missing dates as something to hide.
+<1>Historiku i punësimit.</1> Çdo punë, me punëdhënësin, titullin dhe datat. Mbaje secilën në një a dy rreshta. Pikërisht lënia jashtë e punëve u dha emër të keq CV-ve funksionale; datat që mungojnë rekrutuesit i lexojnë si diçka e fshehur.
+
+= Many recruiters prefer chronological resumes because they can see what you did when. A functional resume is the right tool when chronology works against you, not a default. A useful middle ground: keep this layout but write two good bullets under each recent job, so the history carries weight too.
+Shumë rekrutues i duan CV-të kronologjike sepse shohin çfarë bëre dhe kur. CV-ja funksionale është mjeti i duhur kur kronologjia punon kundër teje, jo zgjedhja e zakonshme. Një rrugë e mesme: mbaje këtë pamje, por shkruaj dy pika të mira nën çdo punë të fundit, që edhe historiku të peshojë.
+
+= Chronological Resume Template, Free | ResumeElite
+Shabllon CV kronologjik, falas | ResumeElite
+
+= A free reverse-chronological resume template with dates in a left column and a timeline connector on every entry. The format recruiters prefer. Edit online, download PDF.
+Shabllon CV kronologjik falas, me datat në kolonë majtas dhe një vijë kohore te çdo zë. Formati që preferojnë rekrutuesit. Online, shkarkim në PDF.
+
+= The Chronological resume template
+Shablloni i CV-së Kronologjik
+
+= What is a reverse-chronological resume?
+Çfarë është një CV kronologjike e kundërt?
+
+= A resume that lists your work experience starting with the current or most recent job and moving backwards. It is the most common format and the one most recruiters prefer.
+Një CV që e rendit përvojën duke nisur nga puna aktuale ose më e fundit dhe duke shkuar prapa. Është formati më i zakonshëm dhe ai që e preferojnë shumica e rekrutuesve.
+
+= Is a chronological resume ATS-friendly?
+A është CV-ja kronologjike e përshtatshme për ATS?
+
+= Yes. This template is one column with real text, standard headings and dates in a consistent format, which is what applicant tracking systems read best.
+Po. Ky shabllon ka një kolonë me tekst të vërtetë, tituj standardë dhe data në format të njëjtë, pikërisht çfarë lexojnë më mirë sistemet.
+
+= How far back should a chronological resume go?
+Sa vjet prapa duhet të shkojë?
+
+= Usually ten to fifteen years. Older roles can be cut or summarised in one line unless they are directly relevant to the job.
+Zakonisht dhjetë deri në pesëmbëdhjetë vjet. Rolet më të vjetra hiqen ose përmblidhen në një rresht, përveç kur lidhen drejtpërdrejt me punën.
+
+= Should education go before experience?
+A duhet të jetë arsimi para përvojës?
+
+= Only if you graduated within the last two years or the job asks for a specific degree. Otherwise experience goes first.
+Vetëm nëse je diplomuar brenda dy vjetëve të fundit ose puna kërkon një diplomë të caktuar. Përndryshe përvoja është e para.
+
+= The format most recruiters expect: your most recent job first, then back in time. Dates sit in their own left column and a dotted connector joins each entry, so progression is visible before anyone reads a word.
+Formati që presin shumica e rekrutuesve: puna e fundit në krye, pastaj prapa në kohë. Datat rrinë në kolonën e tyre majtas dhe një vijë me pika i lidh zërat, ndaj përparimi duket para se të lexohet një fjalë.
+
+= Steady career progression in one field
+Përparim i qëndrueshëm në një fushë
+
+= Single column, date column on the left, timeline dots
+Një kolonë, datat majtas, pika të vijës kohore
+
+= One page; two after about ten years
+Një faqe; dy pas rreth dhjetë vjetësh
+
+= Real text in reading order; standard headings
+Tekst i vërtetë me radhë; tituj standardë
+
+= Why recruiters like chronological resumes
+Pse rekrutuesve u pëlqejnë CV-të kronologjike
+
+= They answer the recruiter's first three questions immediately: what are you doing now, how long have you done it, and is your career moving upward. The left-hand date column in this template makes the third one visible at a glance: promotions read as a staircase.
+Sepse u përgjigjen menjëherë tri pyetjeve të para: çfarë bën tani, prej sa kohësh, dhe a po ngjitesh në karrierë. Kolona e datave majtas e bën të dukshme të tretën: ngritjet lexohen si shkallë.
+
+= Writing each entry
+Si të shkruash çdo zë
+
+= Title, employer, city and dates on the first lines. Then two to five bullets, most impressive first:
+Titulli, punëdhënësi, qyteti dhe datat në rreshtat e parë. Pastaj dy deri në pesë pika, më mbresëlënësja e para:
+
+= Promoted from analyst to senior analyst in 18 months, ahead of the usual three years.
+I ngritur nga analist në analist të lartë për 18 muaj, para tri vjetëve të zakonshme.
+
+= Rebuilt the monthly reporting pack; preparation time fell from four days to one.
+Rindërtova paketën e raportimit mujor; përgatitja ra nga katër ditë në një.
+
+= Give recent jobs more bullets than older ones. Anything more than ten to fifteen years back can shrink to a single line, or go.
+Jepu punëve të fundit më shumë pika se të vjetrave. Çdo gjë mbi dhjetë a pesëmbëdhjetë vjet mund të bëhet një rresht ose të hiqet.
+
+= Dates
+Datat
+
+= Use month and year ("Mar 2021 - Present") for recent roles. Years alone are fine for jobs over five years ago. If you held two roles at one employer, list the employer once and both titles under it with their own dates; it shows the promotion.
+Përdor muaj dhe vit ("Mar 2021 - Tani") për rolet e fundit. Vetëm vitet mjaftojnë për punë mbi pesë vjet të vjetra. Nëse ke pasur dy role te një punëdhënës, shënoje punëdhënësin një herë dhe poshtë të dy titujt me datat e tyre: kështu duket ngritja.
+
+= When chronological is not the right choice
+Kur kronologjike nuk është zgjedhja e duhur
+
+= If your last few titles do not match the job you want, or there is a long gap at the top of the page, look at the Functional template. If you have no work history yet, Entry Level and Student put education first.
+Nëse titujt e fundit nuk përputhen me punën që do, ose ka një boshllëk të gjatë në krye, shiko shabllonin Funksional. Nëse nuk ke ende përvojë, Fillestar dhe Student e vënë arsimin të parin.
+
+= Federal Resume Template (USAJOBS), Free | ResumeElite
+Shabllon CV federale (USAJOBS), falas | ResumeElite
+
+= A free federal resume template for USAJOBS and government jobs: labelled personal details, boxed sections and room for the details federal HR checks. Edit online, PDF.
+Shabllon CV federale falas për USAJOBS dhe punë qeveritare në SHBA: të dhëna të emërtuara, seksione me kuti dhe vend për hollësitë që kontrollohen.
+
+= Federal Style resume template
+Shabllon CV në stilin federal
+
+= The Federal resume template
+Shablloni i CV-së federale
+
+= What is a federal resume?
+Çfarë është një CV federale?
+
+= A resume for US government jobs. It includes more detail than a private-sector resume, such as hours per week and month-and-year dates for each job, so HR can confirm you meet the announcement's qualifications.
+Një CV për punë në qeverinë e SHBA-së. Ka më shumë hollësi se një CV e sektorit privat, si orët në javë dhe datat me muaj e vit për çdo punë, që të vërtetohet se i plotëson kushtet e shpalljes.
+
+= How long can a federal resume be?
+Sa e gjatë mund të jetë?
+
+= Two pages. Since September 2025, USAJOBS accepts only resumes of two pages or less for federal job announcements. Check each announcement's 'How to apply' section for anything else it requires.
+Dy faqe. Që nga shtatori 2025, USAJOBS pranon vetëm CV deri në dy faqe për shpalljet federale. Shiko te çdo shpallje pjesën 'How to apply' për kërkesa të tjera.
+
+= Can I use this template for USAJOBS?
+A mund ta përdor për USAJOBS?
+
+= Yes. Download it as a PDF and upload it to your USAJOBS profile. The text is real and selectable, which the system needs.
+Po. Shkarkoje si PDF dhe ngarkoje në profilin tënd USAJOBS. Teksti është i vërtetë dhe përzgjidhet, siç i duhet sistemit.
+
+= Do I need to include hours per week?
+A duhet t'i shënoj orët në javë?
+
+= Yes, for each job. It is how HR calculates whether you have the required length of specialized experience, and missing hours can make an application ineligible.
+Po, për çdo punë. Kështu llogaritet nëse ke kohëzgjatjen e kërkuar të përvojës së specializuar, dhe orët që mungojnë mund ta bëjnë aplikimin të papranueshëm.
+
+= A government-style resume: no photo, a boxed block of labelled personal details under your name, and clearly separated sections with heavy headings. It is designed for the extra detail federal and public-sector applications ask for.
+Një CV në stil qeveritar: pa foto, me një bllok të dhënash personale të emërtuara nën emër dhe seksione të ndara qartë me tituj të fortë. Është dizajnuar për hollësitë shtesë që kërkojnë aplikimet federale dhe publike.
+
+= US federal jobs (USAJOBS), state and public-sector roles
+Punë federale në SHBA (USAJOBS), role shtetërore e publike
+
+= Labelled contact block, single column, boxed headings
+Bllok kontaktesh i emërtuar, një kolonë, tituj me kuti
+
+= Two pages maximum on USAJOBS since September 2025
+E shumta dy faqe në USAJOBS që nga shtatori 2025
+
+= Plain text in one column, no graphics, no photo
+Tekst i thjeshtë në një kolonë, pa grafika, pa foto
+
+= How a federal resume differs
+Si ndryshon një CV federale
+
+= Federal HR specialists check your resume against the qualifications in the job announcement, line by line. If a requirement is not visibly on the page, it does not count, however obvious it is from your job title. So a federal resume is more explicit than a private-sector one.
+Specialistët federalë e krahasojnë CV-në me kushtet e shpalljes, rresht pas rreshti. Nëse një kërkesë nuk duket në faqe, nuk llogaritet, sado e qartë të jetë nga titulli. Prandaj një CV federale është më e shprehur se një e sektorit privat.
+
+= For each job, include:
+Për çdo punë shëno:
+
+= Job title, series and grade (if federal) e.g. Program Analyst, GS-0343-11 Employer and city, state Start and end dates month and year Hours per week e.g. 40
+Titulli, seria dhe grada (nëse është federale) p.sh. Program Analyst, GS-0343-11 Punëdhënësi, qyteti dhe shteti Datat e fillimit dhe mbarimit muaj dhe vit Orët në javë p.sh. 40
+
+= Then describe the duties and results that match the announcement's <1>specialized experience</1> paragraph, using its wording where it is true for you.
+Pastaj përshkruaj detyrat dhe rezultatet që përputhen me paragrafin <1>specialized experience</1> të shpalljes, me fjalët e tij kur janë të vërteta për ty.
+
+= Federal resumes used to run four or five pages. Since September 2025, under OPM's Merit Hiring Plan, USAJOBS only accepts resumes of two pages or less, so the detail has to be precise rather than long. Always check the "How to apply" section of the announcement you are applying to, as requirements vary.
+CV-të federale dikur ishin katër a pesë faqe. Që nga shtatori 2025, sipas Merit Hiring Plan të OPM-së, USAJOBS pranon vetëm CV deri në dy faqe, ndaj hollësitë duhet të jenë të sakta dhe jo të gjata. Kontrollo gjithmonë pjesën "How to apply" të shpalljes, sepse kërkesat ndryshojnë.
+
+= No photo, no date of birth, no Social Security number. Salary history is not needed for most announcements. Keep references off the resume unless asked.
+Pa foto, pa datëlindje, pa numër Social Security. Historia e pagave nuk duhet për shumicën e shpalljeve. Referencat jashtë, përveç kur kërkohen.
+
+= State and local government
+Qeveritë shtetërore dhe lokale
+
+= The same habits help: match the posting's language, give dates and hours, and make every required qualification easy to find.
+Ndihmojnë të njëjtat zakone: përdor gjuhën e shpalljes, jep datat dhe orët, dhe bëje çdo kusht të kërkuar të gjendet lehtë.
+
+= LaTeX Resume Template Look, No Code Needed | ResumeElite
+Pamja e CV-së LaTeX, pa shkruar kod | ResumeElite
+
+= The classic LaTeX resume look, without writing LaTeX: Times-style serif, dates in the margin and ruled section headings. Edit in your browser and download a PDF free.
+Pamja klasike e CV-së LaTeX pa shkruar LaTeX: serife si Times, datat në anë dhe tituj me vija. Ndryshoje në shfletues dhe shkarkoje falas në PDF.
+
+= The LaTeX Style resume template
+Shablloni i CV-së Stil LaTeX
+
+= Do I need to know LaTeX to use this template?
+A duhet të di LaTeX për ta përdorur?
+
+= No. You fill in a form in your browser and download a PDF. The template reproduces the typographic style of a LaTeX resume without any code.
+Jo. Plotëson një formular në shfletues dhe shkarkon PDF-në. Shablloni riprodhon stilin tipografik të një CV-je LaTeX pa asnjë kod.
+
+= Is a LaTeX-style resume ATS-friendly?
+A është e përshtatshme për ATS një CV në stilin LaTeX?
+
+= This one is: it exports real text in a single column with standard headings. Some LaTeX-compiled PDFs break ligatures or column order; this export does not rely on LaTeX.
+Kjo po: eksporton tekst të vërtetë në një kolonë me tituj standardë. Disa PDF të krijuara me LaTeX i prishin shkronjat e bashkuara ose radhën; ky eksport nuk mbështetet te LaTeX.
+
+= Is this like Jake's resume or the Overleaf templates?
+A është si Jake's resume ose shabllonet e Overleaf?
+
+= It is in the same tradition: a serif, single-column, information-dense layout. It is an original template, edited in a browser instead of in Overleaf.
+Është në të njëjtën traditë: me serife, një kolonë, e dendur me informacion. Është shabllon origjinal, që ndryshohet në shfletues dhe jo në Overleaf.
+
+= Can I use it for a PhD or faculty application?
+A mund ta përdor për doktoratë ose post akademik?
+
+= Yes, for a short CV. For a long research CV with many publications, the Academic CV template is better suited.
+Po, për një CV të shkurtër. Për një CV të gjatë kërkimore me shumë botime është më i përshtatshëm shablloni CV akademike.
+
+= The look of a resume written in LaTeX, with none of the setup. A Times-style serif, dates hung in the left margin and quiet ruled headings, the style familiar from computer science departments and academic CVs. You type into a form; there is no code, no compiler and no Overleaf project.
+Pamja e një CV-je të shkruar në LaTeX, pa asnjë përgatitje. Serife si Times, datat të varura në anën e majtë dhe tituj të qetë me vija, stili i njohur nga fakultetet e informatikës dhe CV-të akademike. Ti shkruan në një formular; pa kod, pa kompilues dhe pa projekt Overleaf.
+
+= Computer science, engineering, research, quant and academia
+Informatikë, inxhinieri, kërkim, financë sasiore, akademi
+
+= Single column, dates in the margin, serif type
+Një kolonë, datat në anë, font me serife
+
+= One page for industry; longer for academic CVs
+Një faqe për industri; më gjatë për akademi
+
+= Real text in one column; no photo
+Tekst i vërtetë në një kolonë; pa foto
+
+= Why people want the LaTeX look
+Pse njerëzit e duan pamjen LaTeX
+
+= In technical fields the LaTeX resume has become a signal of its own: clean typography, dense but readable, no decoration. Hiring managers in software, research and finance see hundreds of them and read them quickly.
+Në fushat teknike CV-ja LaTeX është bërë vetë një sinjal: tipografi e pastër, e dendur por e lexueshme, pa zbukurime. Ata që punësojnë në softuer, kërkim e financë shohin me qindra dhe i lexojnë shpejt.
+
+= Getting that look usually means learning a document class, fixing compile errors and fighting with spacing. This template gives you the same typographic result in a regular editor, with a live preview.
+Për ta arritur atë pamje zakonisht duhet të mësosh një klasë dokumenti, të rregullosh gabime kompilimi dhe të luftosh me hapësirat. Ky shabllon të jep të njëjtin rezultat në një editor normal, me pamje të drejtpërdrejtë.
+
+= Filling it in for a technical role
+Si ta plotësosh për një rol teknik
+
+= <1>Education first</1> if you are a student or recent graduate: university, degree, expected graduation, GPA if it is strong, and relevant coursework.
+<1>Arsimi i pari</1> nëse je student ose i sapodiplomuar: universiteti, diploma, data e pritur, nota nëse është e lartë, dhe lëndët përkatëse.
+
+= <1>Experience and projects</1> with one-line bullets that lead with a verb and include a number or a technology:
+<1>Përvoja dhe projektet</1> me pika njërreshtore që nisin me folje dhe kanë një numër ose një teknologji:
+
+= Cut p95 API latency from 480 ms to 120 ms by adding a Redis read-through cache.
+Ula vonesën p95 të API-së nga 480 ms në 120 ms duke shtuar një memorie të ndërmjetme Redis.
+
+= Built a CUDA kernel for sparse attention; 3.1x faster than the PyTorch baseline.
+Ndërtova një kernel CUDA për sparse attention; 3,1 herë më i shpejtë se versioni bazë në PyTorch.
+
+= <1>Skills</1> as plain lists: languages, frameworks, tools. Skip rating bars; they mean nothing to the reader.
+<1>Aftësitë</1> si lista të thjeshta: gjuhë, framework-e, mjete. Pa shirita vlerësimi; lexuesit nuk i thonë asgjë.
+
+= For academic CVs
+Për CV akademike
+
+= Add Publications, Teaching, Grants and Conferences as sections. The margin date column keeps a long list of entries easy to scan. For a full research CV, the Academic CV template has hanging-indent publication entries.
+Shto si seksione Botimet, Mësimdhënien, Grantet dhe Konferencat. Kolona e datave në anë e mban të lexueshme një listë të gjatë. Për një CV të plotë kërkimore, shablloni CV akademike ka botime me rreshtim të varur.
+

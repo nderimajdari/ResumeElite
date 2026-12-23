@@ -1,0 +1,1251 @@
+= Professional Resume Template, Free | ResumeElite
+Shabllon CV profesional, falas | ResumeElite
+
+= A free two-column professional resume template with a timeline spine, photo header and left-aligned dates. Live preview, accent colours, instant PDF download.
+Shabllon CV profesional falas me dy kolona, vijë kohore, kokë me foto dhe data majtas. Pamje e drejtpërdrejtë, ngjyra dhe shkarkim i menjëhershëm në PDF.
+
+= The Professional resume template
+Shablloni i CV-së Profesional
+
+= Is the Professional template ATS-friendly?
+A është shablloni Profesional i përshtatshëm për ATS?
+
+= It exports real selectable text, so nothing is hidden from a parser. It is a two-column layout though, so for large-company upload portals a single-column template such as ATS Friendly is the safer choice.
+Eksporton tekst të vërtetë që përzgjidhet, ndaj asgjë nuk i fshihet sistemit. Megjithatë ka dy kolona, prandaj për portalet e kompanive të mëdha një shabllon me një kolonë si Miqësor me ATS është zgjedhje më e sigurt.
+
+= Can I remove the photo?
+A mund ta heq foton?
+
+= Yes. Leave the photo field empty and the header rebalances automatically. Leave it off for the US, UK, Canada and Australia; keep it for much of Europe and Asia.
+Po. Lëre bosh fushën e fotos dhe koka rregullohet vetë. Hiqe për SHBA, Mbretëri të Bashkuar, Kanada dhe Australi; mbaje për një pjesë të madhe të Evropës dhe Azisë.
+
+= How many pages does it hold?
+Sa faqe mban?
+
+= One to three comfortably. Page breaks are shown live in the editor, and sections are kept from splitting awkwardly across a break.
+Një deri në tri pa problem. Ndarjet e faqeve duken drejtpërdrejt në editor, dhe seksionet nuk priten keq mes dy faqeve.
+
+= Can I reorder the sections?
+A mund t'i renditi seksionet ndryshe?
+
+= Yes, by dragging them in the editor. You can also hide any section you do not need and add internships, courses, references, achievements or a custom section.
+Po, duke i tërhequr në editor. Mund të fshehësh çdo seksion që nuk të duhet dhe të shtosh praktika, kurse, referenca, arritje ose një seksion tëndin.
+
+= Template guide
+Udhëzues shablloni
+
+= The most-used layout on the site, and the one to pick if you do not want to think about it. Two columns with a timeline spine down the middle, dates in a left rail, a soft photo header, and section headings in your accent colour.
+Pamja më e përdorur në faqe, dhe ajo që duhet zgjedhur nëse nuk do të mendohesh gjatë. Dy kolona me vijë kohore në mes, datat majtas, kokë e butë me foto dhe tituj seksionesh në ngjyrën tënde.
+
+= Best for
+Më e mira për
+
+= Corporate, management, operations, finance
+Korporata, menaxhim, operacione, financë
+
+= Structure
+Struktura
+
+= Two columns, timeline spine, photo header
+Dy kolona, vijë kohore, kokë me foto
+
+= Holds one to three pages comfortably
+Mban një deri në tri faqe pa problem
+
+= Exports real text; use a plain layout for portals
+Eksporton tekst të vërtetë; për portale përdor një pamje të thjeshtë
+
+= Use this template free
+Përdore falas këtë shabllon
+
+= More professional templates
+Më shumë shabllone profesionale
+
+= Why this one is the default
+Pse kjo është zgjedhja e parë
+
+= It solves the problem most resumes have, which is that a reader cannot tell where one role ends and the next begins. The timeline spine does that work visually: dates on the left, a marker on the spine, content on the right. You can see the shape of a career in about two seconds without reading a word.
+Zgjidh problemin që kanë shumica e CV-ve: lexuesi nuk e kupton ku mbaron një rol dhe ku nis tjetri. Vija kohore e bën këtë me sy: datat majtas, një shenjë në vijë, përmbajtja djathtas. Formën e një karriere e sheh për rreth dy sekonda pa lexuar asnjë fjalë.
+
+= It also holds a lot. Three roles with four bullets each, education, skills, languages, projects and certifications fit without feeling crowded, because the spacing is set by the layout rather than typed by hand.
+Mban edhe shumë. Tri role me nga katër pika, arsimi, aftësitë, gjuhët, projektet dhe certifikimet hyjnë pa u ngjeshur, sepse hapësirat i cakton pamja dhe jo dora.
+
+= What it looks like filled in
+Si duket e plotësuar
+
+= <1>Header</1> — name in the accent colour at around 34px, job title under it, contact row with icons, optional photo top-right.
+<1>Koka</1> — emri në ngjyrën theksuese rreth 34px, titulli i punës poshtë, rreshti i kontakteve me ikona, foto sipas dëshirës lart djathtas.
+
+= <1>Left rail</1> — date ranges, right-aligned so they form a clean column.
+<1>Kolona majtas</1> — periudhat, të rreshtuara djathtas që të formojnë një kolonë të pastër.
+
+= <1>Spine</1> — a thin vertical rule with a square marker at each entry.
+<1>Vija</1> — një vijë e hollë vertikale me një shenjë katrore te çdo zë.
+
+= <1>Main column</1> — role title in bold, employer and location in the accent colour, then description text.
+<1>Kolona kryesore</1> — roli me të trasha, punëdhënësi dhe vendi në ngjyrën theksuese, pastaj përshkrimi.
+
+= <1>Skills and languages</1> — a two-column grid rather than a tag cloud, so long skill names do not wrap awkwardly.
+<1>Aftësitë dhe gjuhët</1> — rrjetë me dy kolona në vend të një reje etiketash, që emrat e gjatë të mos thyhen keq.
+
+= Filling it well
+Si ta plotësosh mirë
+
+= <1>Use the summary.</1> Three or four lines at the top, and make them about direction rather than adjectives. "Product leader with nine years in data-heavy B2B, twice from zero to eight figures of ARR" is worth reading. "Motivated self-starter with excellent communication skills" is not.
+<1>Përdore përmbledhjen.</1> Tre a katër rreshta në krye, për drejtimin dhe jo me mbiemra. "Drejtues produkti me nëntë vjet në B2B me shumë të dhëna, dy herë nga zeroja në të ardhura tetëshifrore" ia vlen të lexohet. "Person i motivuar me aftësi të shkëlqyera komunikimi" jo.
+
+= <1>Keep the date format consistent.</1> The rail only looks clean if every entry uses the same shape — <2>2021 - Present</2> and <3>2018 - 2021</3>, not one of them as <4>Jan 2018</4>.
+<1>Mbaje njësoj formatin e datave.</1> Kolona duket e pastër vetëm nëse çdo zë ka të njëjtën formë — <2>2021 - Tani</2> dhe <3>2018 - 2021</3>, jo njëri si <4>Jan 2018</4>.
+
+= <1>Three to five bullets on your current role, one or two on older ones.</1> The spine makes uneven entries obvious, which is useful: if your 2016 job has more detail than your current one, you can see it immediately.
+<1>Tri deri në pesë pika për rolin aktual, një a dy për të vjetrat.</1> Vija i nxjerr në pah zërat e pabarabartë, gjë e dobishme: nëse puna e vitit 2016 ka më shumë hollësi se ajo e tanishmja, e sheh menjëherë.
+
+= <1>Turn the photo off for US, UK, Canada and Australia.</1> The header rebalances automatically. In much of Europe and Asia, leave it on.
+<1>Fike foton për SHBA, Mbretëri të Bashkuar, Kanada dhe Australi.</1> Koka rregullohet vetë. Në një pjesë të madhe të Evropës dhe Azisë lëre.
+
+= Accent colour
+Ngjyra theksuese
+
+= The default blue is safe everywhere. If you want to change it, the six presets are picked to stay readable in print:
+Bluja e parazgjedhur është e sigurt kudo. Nëse do ta ndryshosh, gjashtë ngjyrat janë zgjedhur që të lexohen edhe të printuara:
+
+= <1>Blue</1> — default, safe in every sector.
+<1>Blu</1> — e parazgjedhura, e sigurt në çdo sektor.
+
+= <1>Teal</1> — softer, common in health, education and non-profit.
+<1>Tirkuaz</1> — më e butë, e zakonshme në shëndetësi, arsim dhe organizata jofitimprurëse.
+
+= <1>Violet</1> — tech and product.
+<1>Vjollcë</1> — teknologji dhe produkt.
+
+= <1>Coral</1> — creative and marketing. Slightly warm for finance.
+<1>Koral</1> — kreative dhe marketing. Pak e ngrohtë për financë.
+
+= <1>Gold</1> — senior, luxury, hospitality.
+<1>Ar</1> — nivel i lartë, luks, hoteleri.
+
+= <1>Ink</1> — near-black. Effectively the conservative choice, and the best pick for law, banking and anywhere a resume gets printed in mono.
+<1>Bojë e zezë</1> — pothuajse e zezë. Zgjedhja konservatore, dhe më e mira për drejtësi, banka dhe kudo ku CV-ja printohet bardh e zi.
+
+= When to pick something else
+Kur të zgjedhësh diçka tjetër
+
+= Applying through a large-company portal where software screens first — use <1>ATS Friendly</1> or <2>Chronological</2> from the <3>ATS collection</3>.
+Aplikon përmes portalit të një kompanie të madhe ku shqyrton i pari një softuer — përdor <1>Miqësor me ATS</1> ose <2>Kronologjik</2> nga <3>koleksioni ATS</3>.
+
+= Long career that must fit one page — <1>Compact</1> or <2>Consulting</2>.
+Karrierë e gjatë që duhet të hyjë në një faqe — <1>Kompakt</1> ose <2>Konsulencë</2>.
+
+= Want the same structure but more contemporary — <1>Impact</1> or <2>Metro</2> from the <3>modern collection</3>.
+Do të njëjtën strukturë, por më bashkëkohore — <1>Impact</1> ose <2>Metro</2> nga <3>koleksioni modern</3>.
+
+= Design or creative role where a person reads first — see the <1>creative templates</1>.
+Rol dizajni ose kreativ ku lexon i pari një njeri — shiko <1>shabllonet kreative</1>.
+
+= Switching costs nothing. Your content is stored separately from the design, so every section, date and bullet carries across.
+Ndërrimi nuk kushton asgjë. Përmbajtja ruhet veçmas nga dizajni, ndaj çdo seksion, datë dhe pikë kalon bashkë me ty.
+
+= If this one is not right
+Nëse ky nuk të përshtatet
+
+= Three close alternatives, and every one carries your content across untouched when you switch.
+Tri zgjedhje të afërta, dhe secila e merr përmbajtjen tënde të paprekur kur ndërron.
+
+= Other template guides
+Udhëzues të tjerë shabllonesh
+
+= ATS-Friendly Resume Template, Free | ResumeElite
+Shabllon CV miqësor me ATS, falas | ResumeElite
+
+= A strict single-column ATS resume template: Arial, black on white, standard headings, no graphics. Built to parse cleanly in applicant tracking systems.
+Shabllon CV për ATS me një kolonë: Arial, e zezë mbi të bardhë, tituj standardë, pa grafika. I bërë për t'u lexuar pastër nga sistemet e përzgjedhjes.
+
+= The ATS Friendly resume template
+Shablloni i CV-së Miqësor me ATS
+
+= Will this template guarantee my resume passes ATS?
+A garanton ky shabllon që CV-ja të kalojë ATS-në?
+
+= No template can guarantee that, because parsers differ and the content still has to match the role. What it does is remove formatting as a cause of failure, which is the part you control.
+Asnjë shabllon nuk e garanton dot, sepse sistemet ndryshojnë dhe përmbajtja duhet të përputhet me rolin. Ai e heq formatimin si shkak dështimi, dhe kjo është pjesa që e ke në dorë ti.
+
+= Can I add a photo to this template?
+A mund t'i shtoj foto këtij shablloni?
+
+= You can, but do not. The whole design intent is to remove anything a parser ignores or mishandles, and for US, UK and Canadian applications a photo carries bias risk as well.
+Mundesh, por mos e bëj. Gjithë qëllimi i dizajnit është të heqë çdo gjë që sistemi e shpërfill ose e keqlexon, dhe për SHBA, Mbretëri të Bashkuar e Kanada fotoja sjell edhe rrezik paragjykimi.
+
+= Should I use this for every application?
+A duhet ta përdor për çdo aplikim?
+
+= Only where software screens first. When a person opens your file, a plain document wastes an easy advantage -- keep a designed version for those and switch between them.
+Vetëm aty ku shqyrton i pari një softuer. Kur skedarin e hap një njeri, një dokument i thjeshtë humbet një përparësi të lehtë: mbaj një version të dizajnuar për ata dhe kalo nga njëri te tjetri.
+
+= Does it work for two pages?
+A funksionon me dy faqe?
+
+= Yes. Page breaks are shown live in the editor and sections avoid splitting mid-entry, so a two-page version stays readable.
+Po. Ndarjet e faqeve duken në editor dhe zërat nuk priten në mes, ndaj versioni dyfaqësh mbetet i lexueshëm.
+
+= Is Arial the right font for ATS?
+A është Arial fonti i duhur për ATS?
+
+= Any common system font parses fine -- Arial, Helvetica, Calibri, Times New Roman, Georgia. The font is almost never the problem; layout is.
+Çdo font i zakonshëm lexohet mirë: Arial, Helvetica, Calibri, Times New Roman, Georgia. Problemi nuk është pothuajse kurrë fonti, por faqosja.
+
+= The strictest layout on the site, and deliberately the plainest. One column, Arial, black on white, standard headings, comma-separated skills, no accent colour and no graphics at all. It exists to remove formatting as a variable.
+Pamja më e rreptë në faqe, dhe me qëllim më e thjeshta. Një kolonë, Arial, e zezë mbi të bardhë, tituj standardë, aftësi të ndara me presje, pa ngjyrë dhe pa asnjë grafikë. Ekziston për ta hequr formatimin nga ekuacioni.
+
+= Large-company portals, high-volume applications
+Portale kompanish të mëdha, aplikime me shumicë
+
+= Single column, no graphics, standard headings
+Një kolonë, pa grafika, tituj standardë
+
+= The safest layout here
+Pamja më e sigurt këtu
+
+= More ATS resume templates
+Më shumë shabllone CV për ATS
+
+= What it deliberately does not do
+Çfarë nuk bën me qëllim
+
+= No sidebar. No colour. No icons. No photo. No tables. No text inside images. No decorative bullet glyphs. Nothing in a header or footer.
+Pa kolonë anësore. Pa ngjyrë. Pa ikona. Pa foto. Pa tabela. Pa tekst brenda figurave. Pa shenja dekorative. Asgjë në kokë ose në fund të faqes.
+
+= Every one of those absences is a parsing failure mode removed. The result is a document that looks like everyone else's — which is the trade you are making.
+Secila mungesë heq një mënyrë dështimi. Rezultati është një dokument që duket si i të gjithëve, dhe ky është kompromisi që bën.
+
+= Why plain still matters
+Pse e thjeshta vlen ende
+
+= Applicant tracking systems read a resume as a single stream of text. The most common way that goes wrong is a two-column layout being read across instead of down, so your skills rail interleaves with your job history and comes out as "Python Senior Engineer SQL Northwind Analytics".
+Sistemet ATS e lexojnë CV-në si një rrjedhë të vetme teksti. Mënyra më e shpeshtë e gabimit është kur një pamje me dy kolona lexohet tërthor në vend që poshtë, dhe aftësitë përzihen me përvojën, duke dalë "Python Inxhinier i lartë SQL Northwind Analytics".
+
+= You cannot tell which parser a company runs, and you get no feedback when it goes wrong — just silence. This template removes the possibility.
+Nuk e di cilin sistem përdor kompania, dhe kur gabon nuk merr asnjë njoftim, vetëm heshtje. Ky shabllon e heq mundësinë.
+
+= When to use it
+Kur ta përdorësh
+
+= The posting names a specific ATS, or you are uploading through Workday, Taleo, Greenhouse, iCIMS or SuccessFactors.
+Shpallja përmend një ATS me emër, ose ngarkon përmes Workday, Taleo, Greenhouse, iCIMS ose SuccessFactors.
+
+= You are applying at volume and cannot tailor the format per company.
+Aplikon me shumicë dhe nuk e përshtat dot formatin për çdo kompani.
+
+= You have sent thirty applications with a designed resume and heard nothing, and want to eliminate formatting as the cause.
+Ke dërguar tridhjetë aplikime me një CV të dizajnuar pa marrë përgjigje, dhe do ta përjashtosh formatimin si shkak.
+
+= A recruiter has asked for a "plain" or "text" version.
+Një rekrutues ka kërkuar version "të thjeshtë" ose "tekst".
+
+= When not to
+Kur jo
+
+= If a person opens your file first — an agency, a studio, a startup, a referral, a small company — this template spends none of the goodwill a good-looking document buys you. Use something from the <1>professional</1> or <2>modern</2> collections instead, and keep this one for portals.
+Nëse skedarin e hap i pari një njeri — agjenci, studio, startup, rekomandim, kompani e vogël — ky shabllon nuk e përdor simpatinë që të fiton një dokument i bukur. Merr diçka nga koleksionet <1>profesionale</1> ose <2>moderne</2>, dhe mbaje këtë për portalet.
+
+= Keeping both costs nothing here: switch template, same content.
+T'i mbash të dy këtu nuk kushton asgjë: ndërro shabllonin, e njëjta përmbajtje.
+
+= Filling it in
+Si të plotësohet
+
+= <1>Use the expected headings.</1> Work Experience, Education, Skills, Certifications. The template supplies them; do not rename them to something clever.
+<1>Përdor titujt e pritur.</1> Përvoja e punës, Arsimi, Aftësitë, Certifikimet. Shablloni i ka gati; mos i riemërto me diçka të zgjuar.
+
+= <1>Front-load each bullet.</1> With no visual hierarchy to help, the first four or five words of every line carry the whole weight. Start with the verb and the outcome.
+<1>Vëre më të rëndësishmen në fillim të çdo pike.</1> Pa hierarki pamore, katër a pesë fjalët e para të çdo rreshti mbajnë gjithë peshën. Nis me foljen dhe rezultatin.
+
+= <1>Spell out acronyms once.</1> "Search Engine Optimisation (SEO)" catches both the spelled-out and abbreviated keyword. After that, use whichever the posting uses.
+<1>Shkurtesat një herë të plota.</1> "Optimizim për motorët e kërkimit (SEO)" kap të dyja format. Pastaj përdor atë të shpalljes.
+
+= <1>Keep skills as a comma list.</1> The template renders them inline on purpose — it is the most reliably parsed shape.
+<1>Mbaji aftësitë si listë me presje.</1> Shablloni i shfaq në rresht me qëllim: është forma që lexohet më me siguri.
+
+= <1>Put contact details in the body.</1> Already handled: nothing lives in a header or footer, because many parsers skip those entirely.
+<1>Vendosi kontaktet në trupin e faqes.</1> E zgjidhur tashmë: asgjë nuk është te koka ose fundi, sepse shumë sisteme i kapërcejnë.
+
+= The paste test
+Prova e ngjitjes
+
+= Before you send any resume, do this:
+Para se të dërgosh çdo CV, bëj këtë:
+
+= Open the exported PDF.
+Hap PDF-në e eksportuar.
+
+= Paste into a plain text editor.
+Ngjite në një redaktues teksti të thjeshtë.
+
+= Read it top to bottom.
+Lexoje nga lart poshtë.
+
+= That is approximately what the parser sees. If the order is wrong, or your phone number vanished, or two sections have run together, fix it before you apply. On this template the paste test comes out clean, which is the entire point of it.
+Përafërsisht këtë sheh sistemi. Nëse radha është gabim, telefoni është zhdukur ose dy seksione janë ngjitur, rregulloje para se të aplikosh. Te ky shabllon prova del e pastër, dhe pikërisht për këtë ekziston.
+
+= There is more detail on parsing behaviour in <1>how ATS software actually works</1>.
+Më shumë hollësi për leximin te <1>si funksionon vërtet ATS-ja</1>.
+
+= Modern Resume Template, Free Sidebar CV | ResumeElite
+Shabllon CV modern, falas me kolonë anësore | ResumeElite
+
+= A free modern resume template with a sidebar for contact and skills, strong section hierarchy and a wide main column. Live preview and instant PDF export.
+Shabllon CV modern falas me kolonë anësore për kontakte dhe aftësi, hierarki të fortë dhe kolonë kryesore të gjerë. Pamje e drejtpërdrejtë dhe PDF.
+
+= The Modern resume template
+Shablloni i CV-së Modern
+
+= Is a sidebar resume template ATS-safe?
+A është i sigurt për ATS një shabllon me kolonë anësore?
+
+= It exports real selectable text, but any multi-column layout can be read in the wrong order by some parsers. For large-company portals use a single-column template and keep this one for human readers.
+Eksporton tekst të vërtetë, por çdo pamje me disa kolona mund të lexohet në radhë të gabuar nga disa sisteme. Për portalet e kompanive të mëdha përdor një shabllon me një kolonë dhe mbaje këtë për lexuesit njerëz.
+
+= How many skills should I list?
+Sa aftësi duhet të shënoj?
+
+= Around 12 to 18 in this layout, chosen for the specific role. Beyond that the sidebar gets crowded and the reader stops distinguishing between them.
+Rreth 12 deri në 18 në këtë pamje, të zgjedhura për rolin. Përtej kësaj kolona ngjeshet dhe lexuesi nuk i dallon më.
+
+= Can I move the sidebar to the right?
+A mund ta kaloj kolonën djathtas?
+
+= Use the Clean Sidebar or Modern Right templates -- both are right-rail layouts, and your content carries across when you switch.
+Përdor Kolonë e pastër ose Modern djathtas: të dyja e kanë kolonën djathtas, dhe përmbajtja kalon kur ndërron.
+
+= Does this template support a photo?
+A e mban foton ky shabllon?
+
+= Yes, and it is optional. Leave it off for US, UK, Canadian and Australian applications.
+Po, sipas dëshirës. Lëre jashtë për aplikime në SHBA, Mbretëri të Bashkuar, Kanada dhe Australi.
+
+= The sidebar structure most people picture when they think "modern CV": contact details and short items in a narrow rail, employment history in the wide column, with section labels hanging in the left margin.
+Struktura që shumica kanë në mendje kur thonë "CV moderne": kontaktet dhe zërat e shkurtër në një kolonë të ngushtë, përvoja në kolonën e gjerë, me emrat e seksioneve majtas.
+
+= Most industry roles, mid-career applications
+Shumica e roleve, mes të karrierës
+
+= Left label column, wide content column
+Emërtimet majtas, kolonë e gjerë përmbajtjeje
+
+= One to two pages
+Një deri në dy faqe
+
+= Exports real text; prefer a plain layout for portals
+Eksporton tekst të vërtetë; për portale më mirë një pamje e thjeshtë
+
+= More modern CV templates
+Më shumë shabllone CV moderne
+
+= The idea
+Ideja
+
+= Section labels sit in a left column, content in a wider right column. Your eye runs down the labels to find the section it wants, then across into the detail. It is the same principle as a well-set reference book, and it is why this shape has lasted.
+Emrat e seksioneve rrinë në një kolonë majtas, përmbajtja në një më të gjerë djathtas. Syri zbret nëpër emra derisa gjen seksionin, pastaj kalon te hollësitë. Është i njëjti parim si te një libër referimi i faqosur mirë, prandaj kjo formë ka zgjatur.
+
+= Compared with <1>Professional</1>, this layout is quieter — no timeline spine, no markers — and slightly more spacious. It suits a history where the roles speak for themselves.
+Krahasuar me <1>Profesional</1>, kjo pamje është më e qetë — pa vijë kohore, pa shenja — dhe pak më e hapur. I shkon një karriere ku rolet flasin vetë.
+
+= <1>The label column is narrow, so keep headings short.</1> "Work Experience" fits; renaming it to something longer will wrap.
+<1>Kolona e emrave është e ngushtë, ndaj mbaji titujt të shkurtër.</1> "Përvoja e punës" hyn; diçka më e gjatë thyhet.
+
+= <1>Write the summary as positioning, not personality.</1> Two or three lines that say what you do and at what level.
+<1>Shkruaje përmbledhjen si pozicionim, jo si karakter.</1> Dy a tre rreshta që thonë çfarë bën dhe në ç'nivel.
+
+= <1>Group skills instead of listing everything.</1> Because they sit in the sidebar, around 12-18 items is the readable limit. Pick the ones relevant to the specific application rather than everything you have touched.
+<1>Grupoji aftësitë në vend që t'i rendisësh të gjitha.</1> Në kolonën anësore kufiri i lexueshëm është rreth 12-18. Zgjidh ato që i duhen aplikimit dhe jo gjithçka që ke prekur.
+
+= <1>Watch the widow lines.</1> With a wide main column, a bullet that spills to a second line by two words is visible. Cut two words.
+<1>Kujdes rreshtat e mbetur.</1> Me kolonë të gjerë, një pikë që kalon me dy fjalë në rreshtin e dytë bie në sy. Hiq dy fjalë.
+
+= The accent lands on section labels, employer names and the job title. That is three appearances — enough for hierarchy, not enough to be loud. All six presets work; Ink turns it into a mono document suitable for printing.
+Ngjyra bie te emrat e seksioneve, punëdhënësit dhe titulli i punës. Tri vende: mjaft për hierarki, jo aq sa të bërtasë. Të gjashtë ngjyrat funksionojnë; Bojë e zezë e kthen në dokument njëngjyrësh për printim.
+
+= Portal application where software screens first — <1>ATS Friendly or Chronological</1>.
+Aplikim në portal ku shqyrton i pari softueri — <1>Miqësor me ATS ose Kronologjik</1>.
+
+= Long career that must fit one page — <1>Compact</1>.
+Karrierë e gjatë që duhet të hyjë në një faqe — <1>Kompakt</1>.
+
+= You want the sidebar on the right instead — <1>Clean Sidebar</1> or <2>Modern Right</2>.
+E do kolonën djathtas — <1>Kolonë e pastër</1> ose <2>Modern djathtas</2>.
+
+= You want more visual force — <1>Impact</1> or <2>Metro</2>.
+Do më shumë forcë pamore — <1>Impact</1> ose <2>Metro</2>.
+
+= Software Engineer Resume Template | ResumeElite
+Shabllon CV për inxhinier softueri | ResumeElite
+
+= A free software engineer resume template with a tinted sidebar for stack and tooling, plus a wide column for shipped work and projects. Instant PDF export.
+Shabllon CV falas për inxhinier softueri, me kolonë me ngjyrë për teknologjitë dhe kolonë të gjerë për punën dhe projektet. Eksport i menjëhershëm në PDF.
+
+= The Software Engineer resume template
+Shablloni i CV-së Inxhinier softueri
+
+= One page under roughly eight years of experience, two after that. Engineering managers skim quickly, and a tight page reads as better judgement than a padded two.
+Një faqe nën rreth tetë vjet përvojë, dy pas kësaj. Menaxherët teknikë lexojnë shpejt, dhe një faqe e ngjeshur tregon gjykim më të mirë se dy të fryra.
+
+= Should the skills section go at the top?
+A duhet të jenë aftësitë në krye?
+
+= It should be easy to find, which is what the sidebar achieves, but it should not be the first thing in the main reading column. Lead with what you shipped.
+Duhet të gjenden lehtë, dhe këtë e bën kolona anësore, por nuk duhet të jenë gjëja e parë në kolonën kryesore. Nis me atë që ke nxjerrë në prodhim.
+
+= What if I cannot share performance numbers?
+Po nëse nuk ndaj dot shifra performance?
+
+= Give the shape rather than the figure: orders of magnitude for traffic, number of regions or services, team size, or a relative percentage improvement. Relative change is rarely confidential.
+Jep përmasën në vend të shifrës: rend madhësie për trafikun, numër rajonesh ose shërbimesh, madhësi ekipi, ose përmirësim në përqindje. Ndryshimi relativ rrallë është konfidencial.
+
+= Do I need to list every framework I have used?
+A duhet të shënoj çdo framework që kam përdorur?
+
+= No, and it hurts. Anything in the sidebar is fair game in an interview, so list what you can defend and leave the rest out.
+Jo, dhe të dëmton. Për çdo gjë në kolonë mund të të pyesin në intervistë, ndaj shëno atë që mund ta mbrosh dhe lëre jashtë pjesën tjetër.
+
+= Built for engineering applications specifically. A tinted sidebar holds languages, frameworks, tooling and certifications; the wide main column is left for experience and projects, so the stack stops eating the top of page one.
+I bërë posaçërisht për aplikime inxhinierie. Një kolonë me ngjyrë mban gjuhët, framework-et, mjetet dhe certifikimet; kolona e gjerë mbetet për përvojën dhe projektet, që teknologjitë të mos e hanë majën e faqes së parë.
+
+= Backend, frontend, full-stack, DevOps, data
+Backend, frontend, full-stack, DevOps, të dhëna
+
+= Tinted sidebar for stack, wide column for work
+Kolonë me ngjyrë për teknologjitë, e gjerë për punën
+
+= One page under ~8 years, two after
+Një faqe nën ~8 vjet, dy pas kësaj
+
+= Exports real text; pair with a plain version for portals
+Eksporton tekst të vërtetë; shoqëroje me një version të thjeshtë për portale
+
+= More developer resume templates
+Më shumë shabllone CV për zhvillues
+
+= The problem it solves
+Problemi që zgjidh
+
+= Most engineering resumes open with a thirty-item technology list, and by the time the reader reaches your work they have already spent their attention. Moving the stack into a sidebar means the first thing in the main column is something you built.
+Shumica e CV-ve teknike hapen me një listë prej tridhjetë teknologjish, dhe kur lexuesi arrin te puna, vëmendja i ka mbaruar. Kur teknologjitë kalojnë në kolonën anësore, gjëja e parë në kolonën kryesore është diçka që ke ndërtuar.
+
+= Filling the sidebar
+Si ta plotësosh kolonën anësore
+
+= Group by category and order by strength:
+Grupo sipas kategorisë dhe rendit sipas forcës:
+
+= Languages Go, Python, TypeScript, SQL Frameworks FastAPI, React, Next.js Data Postgres, Redis, Kafka, dbt Infra AWS, Docker, Kubernetes, Terraform
+Gjuhë Go, Python, TypeScript, SQL Framework-e FastAPI, React, Next.js Të dhëna Postgres, Redis, Kafka, dbt Infra AWS, Docker, Kubernetes, Terraform
+
+= Four or five groups, five or six items each. Only list things you would happily be interviewed on — everything in that sidebar is an invitation. Drop version numbers unless they carry real signal.
+Katër a pesë grupe, nga pesë a gjashtë zëra. Shkruaj vetëm gjëra për të cilat do të doje të të pyesnin: çdo gjë në atë kolonë është ftesë. Hiq numrat e versioneve, përveç kur thonë diçka.
+
+= Certifications go underneath: AWS, GCP, Kubernetes, security. Skip the ones that are a day of clicking through videos.
+Certifikimet shkojnë poshtë: AWS, GCP, Kubernetes, siguri. Kapërceji ato që merren me një ditë klikimesh nëpër video.
+
+= Writing the main column
+Si të shkruash kolonën kryesore
+
+= The pattern that works is <1>what you built, the constraint, the measured result.</1>
+Forma që funksionon është <1>çfarë ndërtove, kufizimi, rezultati i matur.</1>
+
+= Worked on the payments service using Go and Kafka. Participated in code reviews and sprint planning.
+Punova në shërbimin e pagesave me Go dhe Kafka. Mora pjesë në rishikime kodi dhe planifikim sprintesh.
+
+= Extracted payments from the Rails monolith into a Go service handling 4k req/s, with a zero-downtime cutover across 11 regions. Cut p99 latency 900ms to 210ms and reduced failed-charge retries 38%.
+Nxora pagesat nga monoliti Rails në një shërbim Go me 4 mijë kërkesa në sekondë, me kalim pa ndërprerje në 11 rajone. Ula vonesën p99 nga 900ms në 210ms dhe riprovat e pagesave të dështuara me 38%.
+
+= The second one shows scale, a real constraint, and two numbers. Aim for three to five bullets like that on your current role, one or two on older ones.
+E dyta tregon përmasën, një kufizim të vërtetë dhe dy numra. Synoji tri deri në pesë pika të tilla për rolin aktual, një a dy për të vjetrat.
+
+= If the numbers are confidential, give the shape instead: request volume in orders of magnitude, number of regions, team size, or a relative percentage change. Relative change is almost never sensitive.
+Nëse numrat janë konfidencialë, jep përmasën: vëllimin e kërkesave si rend madhësie, numrin e rajoneve, madhësinë e ekipit ose një ndryshim në përqindje. Ndryshimi relativ nuk është pothuajse kurrë i ndjeshëm.
+
+= Projects
+Projektet
+
+= Two or three, described like job entries: what it is, the stack, why it exists, what happened. A link if it is public and worth opening.
+Dy a tri, të përshkruara si punë: çfarë është, teknologjitë, pse ekziston, çfarë ndodhi. Lidhje nëse është publik dhe ia vlen të hapet.
+
+= Early career, put projects above employment. Once you have shipped production work professionally, one strong project is plenty — and a tutorial to-do app on a senior resume works against you.
+Në fillim të karrierës vëri projektet mbi punësimin. Pasi të kesh nxjerrë punë në prodhim, mjafton një projekt i fortë, ndërsa një listë detyrash nga një tutorial në CV-në e një inxhinieri të lartë të dëmton.
+
+= <1>Terminal</1> if a person definitely reads it and you want the file itself to signal developer. Dark, monospace, <2>//</2> headings. Not for portals, and heavy on ink.
+<1>Terminal</1> nëse e lexon me siguri një njeri dhe do që vetë skedari të thotë "zhvillues". I errët, monospace, tituj <2>//</2>. Jo për portale, dhe ha shumë bojë.
+
+= <1>Impact</1> if your titles and numbers are the strongest thing you have.
+<1>Impact</1> nëse titujt dhe numrat janë gjëja më e fortë që ke.
+
+= <1>Startup</1> if your best work was not a job.
+<1>Startup</1> nëse puna jote më e mirë nuk ishte punësim.
+
+= <1>ATS Friendly</1> or <2>Chronological</2> for portal uploads.
+<1>Miqësor me ATS</1> ose <2>Kronologjik</2> për ngarkim në portale.
+
+= See the whole <1>developer collection</1> for the rest.
+Për të tjerat shiko gjithë <1>koleksionin për zhvillues</1>.
+
+= Harvard Resume Template, Free | ResumeElite
+Shabllon CV Harvard, falas | ResumeElite
+
+= A free Harvard-style resume template: centred Garamond header, double rule, small-caps sections. The classic format for finance, consulting, law and academia.
+Shabllon CV falas në stilin Harvard: kokë e qendërzuar Garamond, vijë e dyfishtë, kapitale të vogla. Klasik për financë, konsulencë, drejtësi dhe akademi.
+
+= The Harvard Style resume template
+Shablloni i CV-së Stil Harvard
+
+= Is the Harvard resume format still used?
+A përdoret ende formati Harvard?
+
+= Yes, particularly in investment banking, consulting, corporate law and US academic job applications, where following the expected convention is itself a signal.
+Po, sidomos në bankat e investimeve, konsulencë, të drejtën e korporatave dhe aplikimet akademike në SHBA, ku ndjekja e zakonit është vetë një sinjal.
+
+= Should I include a photo on a Harvard-style resume?
+A duhet foto në një CV në stilin Harvard?
+
+= No. This format has no photo in any market, and adding one undermines the convention it is signalling.
+Jo. Ky format nuk ka foto në asnjë treg, dhe shtimi i saj e prish vetë zakonin që tregon.
+
+= Does education go before experience?
+A shkon arsimi para përvojës?
+
+= For students, recent graduates and academic applications, yes -- that is the expected order here. Once you have several years of relevant work, put experience first.
+Për studentë, të sapodiplomuar dhe aplikime akademike po, kjo është radha e pritur. Kur ke disa vjet punë përkatëse, vëre përvojën të parën.
+
+= Is this template ATS-friendly?
+A është ky shabllon i përshtatshëm për ATS?
+
+= Yes. It is a single column with standard headings and real selectable text, which is what parsers handle most reliably.
+Po. Ka një kolonë, tituj standardë dhe tekst të vërtetë, pikërisht çfarë lexojnë më mirë sistemet.
+
+= The centred serif convention: name in Garamond small caps, a double rule beneath it, contact details centred, section headings ruled across the full measure. Traditional, restrained, and instantly recognisable to anyone who has recruited in finance, law or academia.
+Stili i qendërzuar me serife: emri në Garamond me kapitale të vogla, vijë e dyfishtë poshtë, kontaktet në qendër, tituj me vijë në gjithë gjerësinë. Tradicional, i përmbajtur dhe i njohur menjëherë nga kushdo që ka rekrutuar në financë, drejtësi ose akademi.
+
+= Finance, consulting, law, academic applications
+Financë, konsulencë, drejtësi, aplikime akademike
+
+= Single column, centred header, ruled sections
+Një kolonë, kokë e qendërzuar, seksione me vijë
+
+= Single column and plain -- parses cleanly
+Një kolonë dhe e thjeshtë: lexohet pastër
+
+= More academic CV templates
+Më shumë shabllone CV akademike
+
+= Why this format persists
+Pse vazhdon ky format
+
+= It signals that you know the convention. In sectors where the resume is a formal document rather than a piece of design — investment banking, corporate law, academic job applications — following the expected shape is itself information. It says you have seen how this is done.
+Tregon se e njeh zakonin. Në sektorët ku CV-ja është dokument formal dhe jo pjesë dizajni — banka investimesh, e drejta e korporatave, aplikime akademike — ndjekja e formës së pritur është vetë informacion. Thotë se e ke parë si bëhet.
+
+= It is also genuinely readable: a single column, generous rules that separate sections without ornament, and a serif that holds up at 10 or 11pt in print.
+Është edhe vërtet i lexueshëm: një kolonë, vija që i ndajnë seksionet pa zbukurime dhe një font me serife që mban mirë në 10 a 11pt të printuar.
+
+= The conventions that go with it
+Rregullat që e shoqërojnë
+
+= <1>No photo.</1> Not in this format, in any market.
+<1>Pa foto.</1> Jo në këtë format, në asnjë treg.
+
+= <1>No colour, or almost none.</1> The accent applies only to the job title line. Ink is the right preset here.
+<1>Pa ngjyrë, ose pothuajse.</1> Ngjyra bie vetëm te titulli i punës. Këtu duhet Bojë e zezë.
+
+= <1>Education can go first.</1> For students, recent graduates and academic applications, education above experience is the expected order in this format. Once you have several years of relevant work, flip it.
+<1>Arsimi mund të jetë i pari.</1> Për studentë, të sapodiplomuar dhe aplikime akademike, arsimi mbi përvojën është radha e pritur. Kur ke disa vjet punë përkatëse, ktheje.
+
+= <1>Institutions and employers in full.</1> "Goldman Sachs & Co." not "GS". This format is formal throughout.
+<1>Institucionet dhe punëdhënësit të plotë.</1> "Goldman Sachs & Co." dhe jo "GS". Ky format është formal nga fillimi në fund.
+
+= <1>Dates right-aligned and consistent.</1> The ruled sections make ragged dates very obvious.
+<1>Datat djathtas dhe njësoj.</1> Seksionet me vija i nxjerrin në pah datat e çrregullta.
+
+= <1>Keep the summary short or leave it out.</1> This convention traditionally has no summary at all. If you include one, three lines maximum.
+<1>Mbaje të shkurtër përmbledhjen ose lëre jashtë.</1> Tradicionalisht ky format nuk ka përmbledhje. Nëse e vë, tre rreshta e shumta.
+
+= <1>Quantify without jargon.</1> "Built a discounted cash-flow model covering 14 comparables for a $340m carve-out" — specific, and readable by a generalist.
+<1>Numra pa zhargon.</1> "Ndërtova një model të flukseve të skontuara me 14 kompani krahasuese për një ndarje prej 340 milionë dollarësh": konkrete dhe e kuptueshme për këdo.
+
+= <1>Use the Honours section.</1> Awards, scholarships, dean's list, cohort rank. In these sectors those signals are read carefully, and this format has room for them.
+<1>Përdor seksionin e nderimeve.</1> Çmime, bursa, lista e dekanit, renditja. Në këta sektorë këto lexohen me kujdes, dhe këtu ka vend për to.
+
+= <1>Leave out hobbies</1> unless genuinely notable — a national-level sport, a published novel. "Reading and travel" is worse than nothing.
+<1>Lëri jashtë hobet</1> përveç kur janë vërtet të veçanta: sport në nivel kombëtar, një roman i botuar. "Lexim dhe udhëtime" është më keq se asgjë.
+
+= Harvard, LaTeX or Academic CV?
+Harvard, LaTeX apo CV akademike?
+
+= All three are single-column serif layouts, and they are genuinely different documents:
+Të tria janë pamje me një kolonë dhe serife, dhe janë dokumente vërtet të ndryshme:
+
+= <1>Harvard Style</1> — centred header, double rule, uppercase name. Finance, consulting, law, US academic job applications.
+<1>Stil Harvard</1> — kokë e qendërzuar, vijë e dyfishtë, emri me shkronja të mëdha. Financë, konsulencë, drejtësi, aplikime akademike në SHBA.
+
+= <1>LaTeX Style</1> — centred but lighter, Times, thin rules, no uppercase. Maths, physics, computer science.
+<1>Stil LaTeX</1> — i qendërzuar por më i lehtë, Times, vija të holla, pa shkronja të mëdha. Matematikë, fizikë, informatikë.
+
+= <1><2>Academic CV</2></1> — left-aligned, small caps, hanging indents on every entry. For a full research record with publications, and it runs to as many pages as needed.
+<1><2>CV akademike</2></1> — majtas, kapitale të vogla, rreshtim i varur te çdo zë. Për historik të plotë kërkimor me botime, dhe zgjat aq faqe sa duhen.
+
+= Pick Harvard for job applications, Academic CV for a scholarly record.
+Harvard për aplikime pune, CV akademike për historikun shkencor.
+
+= Academic CV Template With Publications | ResumeElite
+Shabllon CV akademike me botime | ResumeElite
+
+= A free academic CV template with hanging-indent entries for publications, funding and teaching. Small-caps headings, unlimited length, instant PDF export.
+Shabllon falas i CV-së akademike me rreshtim të varur për botime, financime dhe mësimdhënie. Kapitale të vogla, gjatësi pa kufi, eksport në PDF.
+
+= Academic CV resume template
+Shabllon i CV-së akademike
+
+= The Academic CV template
+Shablloni i CV-së akademike
+
+= As long as the record requires. Two to four pages early in a career, ten or more for an established researcher. There is no page limit, but every line still has to carry information.
+Aq sa e kërkon historiku. Dy deri në katër faqe në fillim, dhjetë a më shumë për një studiues të njohur. Nuk ka kufi faqesh, por çdo rresht duhet të sjellë informacion.
+
+= How do I format a publication list on a CV?
+Si e formatoj listën e botimeve?
+
+= Reverse-chronological, one citation style held consistently throughout, your own name bolded so a reader can find you, and numbered if the list is long.
+Nga më e reja, me një stil citimi të njëjtë kudo, me emrin tënd të trashë që lexuesi të të gjejë, dhe me numra nëse lista është e gjatë.
+
+= Should I use this template to apply for industry jobs?
+A ta përdor këtë shabllon për punë në industri?
+
+= No. For industry, send a one or two page resume such as Professional or Graduate. A long research CV for a role with a page limit reads as misjudging the audience.
+Jo. Për industri dërgo një CV me një a dy faqe si Profesional ose I diplomuar. Një CV e gjatë kërkimore për një rol me kufi faqesh tregon se nuk e ke kuptuar lexuesin.
+
+= Can I add sections for funding and teaching?
+A mund të shtoj seksione për financime dhe mësimdhënie?
+
+= Yes. Sections can be added, hidden and reordered by dragging, and there is a custom section for anything discipline-specific.
+Po. Seksionet shtohen, fshihen dhe renditen duke i tërhequr, dhe ka një seksion të lirë për çdo gjë të veçantë të fushës.
+
+= A research CV, not a resume. Georgia serif, left-aligned small-caps section headings with rules that stop at the heading, and hanging indents on every entry — so the first line of a citation sits out and the continuation tucks under it.
+CV kërkimore, jo CV pune. Georgia me serife, tituj majtas me kapitale të vogla dhe vija që mbarojnë bashkë me titullin, dhe rreshtim i varur te çdo zë: rreshti i parë i citimit del jashtë dhe vazhdimi futet poshtë tij.
+
+= Postdocs, fellowships, lectureships, PhD applications
+Postdoktoratura, bursa, pedagogë, doktoratura
+
+= Single column, hanging indents, small-caps headings
+Një kolonë, rreshtim i varur, kapitale të vogla
+
+= Hanging indents, and why they matter
+Rreshtimi i varur dhe pse ka rëndësi
+
+= A publication list set as ordinary paragraphs is hard to scan: every line starts at the same place, so your eye cannot find where one citation ends and the next begins. With a hanging indent the first line starts at the margin and continuations tuck in, so each entry reads as a unit.
+Një listë botimesh me paragrafë të zakonshëm lexohet me vështirësi: çdo rresht nis në të njëjtin vend, ndaj syri nuk gjen ku mbaron një citim e ku nis tjetri. Me rreshtim të varur rreshti i parë nis te ana dhe të tjerët futen brenda, prandaj çdo zë lexohet si njësi.
+
+= That is the whole design decision here, and it is why this template exists separately from Harvard Style.
+Ky është gjithë vendimi i dizajnit këtu, dhe arsyeja pse ky shabllon ekziston veçmas nga Stil Harvard.
+
+= Sections to add
+Seksione për të shtuar
+
+= Use the editor's section controls — the default set is not enough for a real CV. Reordering is drag-and-drop.
+Përdor kontrollet e seksioneve në editor: grupi fillestar nuk mjafton për një CV të vërtetë akademike. Renditja bëhet duke tërhequr.
+
+= <1>Publications</1> — reverse-chronological, one citation style throughout, your own name bolded. Split peer-reviewed articles, chapters and preprints if there are enough of each to warrant it.
+<1>Botime</1> — nga më e reja, një stil citimi, emri yt i trashë. Ndaj artikujt e recensuar, kapitujt dhe preprintet nëse janë mjaft.
+
+= <1>Conferences</1> — talks and posters separately. Mark invited talks explicitly.
+<1>Konferenca</1> — ligjërata dhe postera veçmas. Shëno qartë ligjëratat me ftesë.
+
+= <1>Funding</1> — grant title, funder, amount, your role, dates. Include the amounts.
+<1>Financime</1> — titulli i grantit, financuesi, shuma, roli yt, datat. Shkruaji shumat.
+
+= <1>Teaching</1> — course, level, your role, enrolment.
+<1>Mësimdhënie</1> — lënda, niveli, roli yt, numri i studentëve.
+
+= <1>Supervision</1> — students, level, completion year.
+<1>Udhëheqje studentësh</1> — studentët, niveli, viti i përfundimit.
+
+= <1>Service</1> — reviewing, committee work, editorial roles.
+<1>Shërbim</1> — recensione, komisione, role redaktuese.
+
+= <1>Custom section</1> — for anything discipline-specific: fieldwork, languages, archival access, software released, datasets published.
+<1>Seksion i lirë</1> — për gjëra të veçanta të fushës: punë në terren, gjuhë, qasje në arkiva, softuer i publikuar, të dhëna të botuara.
+
+= Citation formatting
+Formatimi i citimeve
+
+= Pick your field's style — APA, Chicago, Vancouver, MLA — and hold it to the punctuation. Inconsistent citations are the fastest way to look careless to an academic reader, and it is the thing a committee notices without trying.
+Zgjidh stilin e fushës — APA, Chicago, Vancouver, MLA — dhe mbaje deri te pikësimi. Citimet e përziera janë mënyra më e shpejtë për t'u dukur i pakujdesshëm te një lexues akademik, dhe komisioni e vëren pa u përpjekur.
+
+= <1>Bold your own name.</1> In a nine-author paper this is the difference between a reader finding your contribution and giving up.
+<1>Trashe emrin tënd.</1> Te një artikull me nëntë autorë ky është dallimi mes lexuesit që e gjen kontributin tënd dhe atij që heq dorë.
+
+= <1>Number long lists.</1> A committee member saying "publication 14" is a good sign, and impossible without numbers.
+<1>Numëroji listat e gjata.</1> Një anëtar komisioni që thotë "botimi 14" është shenjë e mirë, dhe pa numra e pamundur.
+
+= <1>Do not inflate.</1> Listing a paper as "in press" when it is under review, or padding with "manuscript in preparation", is checkable and it is the kind of thing that ends an application.
+<1>Mos i fry.</1> Të shënosh një artikull "në shtyp" kur është në shqyrtim, ose të mbushësh me "dorëshkrim në përgatitje", kontrollohet dhe është gjë që e mbyll aplikimin.
+
+= There is no page limit on an academic CV, and trying to force one onto a real record looks like you have less than you do. Two to four pages early on; ten or more is normal for an established researcher.
+CV-ja akademike nuk ka kufi faqesh, dhe nëse ia vë me zor një historiku të vërtetë, duket sikur ke më pak se sa ke. Dy deri në katër faqe në fillim; dhjetë a më shumë janë normale për një studiues të njohur.
+
+= That is not licence to pad. Every line still has to be information. "Attended the 2023 conference" is not a line.
+Kjo nuk është leje për mbushje. Çdo rresht duhet të jetë informacion. "Mora pjesë në konferencën e 2023-shit" nuk është rresht.
+
+= When you need a resume instead
+Kur të duhet një CV e shkurtër
+
+= If you are applying to industry — a data science role, a research position in a company, consulting — send a two-page resume, not this. Industry recruiters do get put off by a long CV for a role with a page limit, and it reads as not having understood the audience.
+Nëse aplikon në industri — shkencë të dhënash, kërkim në një kompani, konsulencë — dërgo një CV dyfaqëshe, jo këtë. Rekrutuesit e industrisë stepen vërtet nga një CV e gjatë për një rol me kufi faqesh, dhe duket sikur nuk e ke kuptuar lexuesin.
+
+= <1>Graduate</1> or <2>Professional</2> are the right shapes for that, and your content carries across when you switch.
+Për atë punë të duhurat janë <1>I diplomuar</1> ose <2>Profesional</2>, dhe përmbajtja kalon kur ndërron.
+
+= There is more on the distinction in the <1>academic collection overview</1>.
+Më shumë për dallimin te <1>koleksioni akademik</1>.
+
+= Europass CV Template, Free EU Format | ResumeElite
+Shabllon CV Europass, falas në formatin e BE-së | ResumeElite
+
+= A free Europass-style CV template with labelled personal-detail rows and structured sections for EU applications. Live preview and instant PDF download.
+Shabllon CV falas në stilin Europass me të dhëna personale të emërtuara dhe seksione të strukturuara për aplikime në BE. Pamje e drejtpërdrejtë dhe PDF.
+
+= Europass resume template
+Shabllon CV Europass
+
+= The Europass CV template
+Shablloni i CV-së Europass
+
+= Is the Europass CV format required in Europe?
+A është i detyrueshëm formati Europass në Evropë?
+
+= No. It is required only where a specific institution or programme asks for it. For private-sector applications across Europe, a well-formatted normal CV is usually received better.
+Jo. Duhet vetëm aty ku e kërkon një institucion ose program i caktuar. Për sektorin privat në Evropë zakonisht pritet më mirë një CV normale e formatuar mirë.
+
+= Should I include my date of birth on a Europass CV?
+A ta shënoj datëlindjen në Europass?
+
+= Include it when the application asks for it, which many EU public-sector calls do. Never include it for US, UK, Canadian or Australian applications, where employers generally cannot consider it.
+Shënoje kur e kërkon aplikimi, siç bëjnë shumë konkurse publike të BE-së. Mos e shëno kurrë për SHBA, Mbretëri të Bashkuar, Kanada ose Australi, ku punëdhënësit në përgjithësi nuk mund ta marrin parasysh.
+
+= How should I describe language levels?
+Si i përshkruaj nivelet e gjuhëve?
+
+= Use the Common European Framework levels A1 to C2 rather than words like fluent or good, and separate the levels if your reading, writing and speaking genuinely differ.
+Përdor nivelet e Kornizës së Përbashkët Evropiane, A1 deri C2, në vend të fjalëve si rrjedhshëm ose mirë, dhe ndaji nëse leximi, shkrimi dhe të folurit ndryshojnë vërtet.
+
+= How long should a Europass CV be?
+Sa e gjatë duhet të jetë një CV Europass?
+
+= Two to three pages is normal. The format trades brevity for completeness, so an unusually short one often means required fields were left out.
+Dy a tri faqe janë normale. Formati e jep shkurtësinë për plotësinë, ndaj një tepër e shkurtër shpesh do të thotë se janë lënë jashtë fusha të kërkuara.
+
+= The EU structured convention: labelled rows for personal details, clearly separated sections, and an explicit, slightly verbose layout that makes every field findable. Some European institutions and public bodies still ask for this format by name.
+Formati i strukturuar i BE-së: rreshta të emërtuar për të dhënat personale, seksione të ndara qartë dhe një faqosje e shprehur, pak e gjatë, ku çdo fushë gjendet. Disa institucione evropiane dhe organe publike e kërkojnë ende me emër.
+
+= EU institutions, public sector, mobility schemes
+Institucione të BE-së, sektor publik, programe shkëmbimi
+
+= Labelled detail rows, structured sections
+Të dhëna të emërtuara, seksione të strukturuara
+
+= Two to three pages typically
+Zakonisht dy a tri faqe
+
+= Single column with explicit labels -- parses cleanly
+Një kolonë me emërtime të qarta: lexohet pastër
+
+= Use Europass when it is <1>asked for by name</1>: EU institution vacancies, national public-sector applications in several member states, Erasmus and mobility programmes, some university administrative posts.
+Përdor Europass kur <1>kërkohet me emër</1>: vende pune në institucionet e BE-së, aplikime në sektorin publik të disa shteteve anëtare, Erasmus dhe programe shkëmbimi, disa poste administrative universitare.
+
+= Do not use it as a default for private-sector applications in Europe. It is a verbose format, and a well-formatted normal CV is usually received better by a company. That is worth stating plainly, because a lot of advice implies Europass is the European standard for everything. It is not.
+Mos e përdor si zgjedhje të zakonshme për sektorin privat në Evropë. Është format i gjatë, dhe një CV normale e formatuar mirë zakonisht pritet më mirë nga një kompani. Ia vlen të thuhet hapur, sepse shumë këshilla lënë të kuptohet se Europass është standardi evropian për gjithçka. Nuk është.
+
+= The fields it expects
+Fushat që pret
+
+= This is where Europass differs most from a normal resume, and the editor has the optional personal fields for all of it:
+Këtu Europass ndryshon më shumë nga një CV normale, dhe editori i ka fushat personale sipas dëshirës për të gjitha:
+
+= Date of birth
+Datëlindja
+
+= Place of birth
+Vendlindja
+
+= Nationality
+Shtetësia
+
+= Gender
+Gjinia
+
+= Civil status
+Gjendja civile
+
+= Driving licence category
+Kategoria e patentës
+
+= Those fields are hidden by default and you switch on only the ones the application asks for. Which ones are appropriate varies by country and by post — include what is requested and leave the rest off.
+Këto fusha janë të fshehura dhe ti ndez vetëm ato që kërkon aplikimi. Cilat janë të përshtatshme varet nga vendi dhe posti: shëno atë që kërkohet dhe lëre jashtë pjesën tjetër.
+
+= <1>A note worth being clear about:</1> if you are applying anywhere in the US, UK, Canada or Australia, do not add date of birth, gender or civil status to any CV. Employers there generally cannot consider them, and including them creates a problem rather than solving one.
+<1>Një gjë që duhet thënë qartë:</1> nëse aplikon në SHBA, Mbretëri të Bashkuar, Kanada ose Australi, mos shto datëlindje, gjini ose gjendje civile në asnjë CV. Punëdhënësit atje në përgjithësi nuk mund t'i marrin parasysh, dhe shtimi i tyre krijon problem në vend që ta zgjidhë.
+
+= <1>Language skills matter here more than anywhere else.</1> EU applications read this section carefully. Use the Common European Framework levels — A1 to C2 — rather than "fluent" or "good", and separate them if your levels genuinely differ.
+<1>Gjuhët kanë këtu më shumë rëndësi se kudo.</1> Aplikimet në BE e lexojnë me kujdes këtë seksion. Përdor nivelet A1 deri C2 në vend të "rrjedhshëm" ose "mirë", dhe ndaji nëse ndryshojnë vërtet.
+
+= <1>Be explicit about dates.</1> Month and year, consistently, including short posts. Public-sector screening often checks continuity.
+<1>Ji i saktë me datat.</1> Muaj dhe vit, njësoj kudo, edhe për poste të shkurtra. Sektori publik shpesh e kontrollon vazhdimësinë.
+
+= <1>Name institutions and qualifications in full,</1> with the awarding country. "Licence en droit, Université de Strasbourg, France" rather than an abbreviation.
+<1>Institucionet dhe diplomat të plota,</1> me vendin që i ka lëshuar. "Licence en droit, Université de Strasbourg, Francë" dhe jo shkurtesë.
+
+= <1>Use the custom section for anything the call for applications asks for</1> that is not a standard field — security clearance, professional registration, publication list, mobility experience.
+<1>Përdor seksionin e lirë për çdo gjë që kërkon thirrja</1> dhe nuk është fushë standarde: certifikatë sigurie, regjistrim profesional, listë botimesh, përvojë shkëmbimi.
+
+= Two to three pages is normal and expected. Europass trades brevity for completeness on purpose, so a one-page Europass CV usually means fields were left out.
+Dy a tri faqe janë normale dhe të pritura. Europass e jep me qëllim shkurtësinë për plotësinë, ndaj një Europass njëfaqësh zakonisht do të thotë se mungojnë fusha.
+
+= Alternatives for Europe
+Zgjedhje të tjera për Evropën
+
+= If Europass is not specifically requested:
+Nëse Europass nuk kërkohet shprehimisht:
+
+= <1>Minimal Formal</1> — formal, tightly ruled, optional photo. Works well across continental Europe.
+<1>Minimal formal</1> — formal, me vija të rregullta, foto sipas dëshirës. I mirë në gjithë Evropën kontinentale.
+
+= <1>Traditional Serif</1> — book typography for law, academia and public institutions.
+<1>Tradicional me serife</1> — tipografi libri për drejtësi, akademi dhe institucione publike.
+
+= <1><2>Professional</2></1> — the standard two-column layout, with the photo switched on for markets where that is normal.
+<1><2>Profesional</2></1> — pamja standarde me dy kolona, me foton të ndezur aty ku është normale.
+
+= Graduate Resume Template, Free | ResumeElite
+Shabllon CV për të diplomuar, falas | ResumeElite
+
+= A free graduate resume template that leads with education, coursework and projects. Built for first jobs and internships. Live preview, instant PDF download.
+Shabllon CV falas për të diplomuar që nis me arsimin, lëndët dhe projektet. Për punën e parë dhe praktika. Pamje e drejtpërdrejtë, shkarkim në PDF.
+
+= The Graduate resume template
+Shablloni i CV-së I diplomuar
+
+= Should a graduate resume be one page?
+A duhet të jetë një faqe CV-ja e një të diplomuari?
+
+= Yes. Two pages of undergraduate material almost always means padding, and padding is easy to spot. One tight page reads as better judgement.
+Po. Dy faqe me material studimesh do të thotë pothuajse gjithmonë mbushje, dhe mbushja duket lehtë. Një faqe e ngjeshur tregon gjykim më të mirë.
+
+= Should I put education above experience?
+A ta vë arsimin mbi përvojën?
+
+= While your degree is your strongest asset, yes. Once you have a year or two of relevant work, move experience above it.
+Për sa kohë diploma është pika më e fortë, po. Kur ke një a dy vjet punë përkatëse, kaloje përvojën sipër.
+
+= Do I include my GPA or grade average?
+A ta shënoj notën mesatare?
+
+= Include it if it is strong -- around 3.5 out of 4 or a UK 2:1 and above. Otherwise leave it off. A cohort rank or a relevant module grade is often more persuasive.
+Po, nëse është e lartë, rreth 8.5 e sipër nga 10. Përndryshe lëre jashtë. Renditja në gjeneratë ose nota e një lënde përkatëse shpesh bind më shumë.
+
+= What if I have no work experience at all?
+Po nëse nuk kam fare përvojë pune?
+
+= Lead with your dissertation and projects, described with real outcomes, then coursework and activities. Specificity does the work that experience normally would.
+Nis me temën e diplomës dhe projektet, të përshkruara me rezultate të vërteta, pastaj lëndët dhe aktivitetet. Hollësitë konkrete bëjnë punën që zakonisht e bën përvoja.
+
+= Should I list part-time retail or hospitality work?
+A t'i shënoj punët me kohë të pjesshme në dyqan ose restorant?
+
+= Yes, at the bottom and in one line. It shows you have held a job. Do not give it more space than your degree or your projects.
+Po, në fund dhe me një rresht. Tregojnë se ke mbajtur një punë. Mos u jep më shumë vend se diplomës ose projekteve.
+
+= Education-first, with a double-rule header and a serif nameplate. Built for the case where your degree, your dissertation and your projects are genuinely the strongest things you have — which is most people's first two applications.
+Arsimi në krye, me vijë të dyfishtë në kokë dhe emër me serife. I bërë për rastin kur diploma, tema dhe projektet janë vërtet gjërat më të forta që ke, siç ndodh me shumicën te dy aplikimet e para.
+
+= First jobs, internships, graduate schemes
+Puna e parë, praktika, programe për të diplomuar
+
+= Single column, education first, double-rule header
+Një kolonë, arsimi i pari, vijë e dyfishtë
+
+= Single column -- parses cleanly
+Një kolonë: lexohet pastër
+
+= The order
+Radha
+
+= Education, then projects, then relevant coursework, then internships, then skills, then activities, then any unrelated employment.
+Arsimi, pastaj projektet, lëndët përkatëse, praktikat, aftësitë, aktivitetet, dhe në fund çdo punë pa lidhje.
+
+= That last point is the one people get wrong. A summer in retail is not a headline when you are applying to a lab or an agency, but it is not worthless either — at the bottom it quietly says you have held a job and turned up. Put it there, keep it to one line, and do not give it three bullets.
+Këtë pikë të fundit njerëzit e gabojnë. Një verë në dyqan nuk është titull kur aplikon në një laborator ose agjenci, por nuk është as pa vlerë: në fund thotë qetë se ke mbajtur një punë dhe ke qenë i rregullt. Vëre aty, me një rresht, dhe jo me tri pika.
+
+= Making a thin history look substantial
+Si ta bësh të fortë një historik të hollë
+
+= You have less material than an experienced applicant. The answer is specificity, not padding.
+Ke më pak material se një aplikant me përvojë. Përgjigjja janë hollësitë, jo mbushja.
+
+= <1>Give your dissertation a result.</1> Not "wrote a dissertation on urban transport policy" but "analysed 12 years of bus punctuality data across 4 UK cities; found timetable padding accounted for 60% of reported improvement". That is a research finding, and it reads like professional work.
+<1>Jepi temës një rezultat.</1> Jo "shkrova një temë për politikat e transportit urban", por "analizova 12 vjet të dhëna për përpikërinë e autobusëve në 4 qytete britanike; gjeta se zgjatja e orareve përbënte 60% të përmirësimit të raportuar". Kjo është gjetje kërkimore dhe lexohet si punë profesionale.
+
+= <1>Turn coursework into projects.</1> A group assignment where you built something is a project. Name it, say what it did, say what you contributed.
+<1>Ktheji lëndët në projekte.</1> Një detyrë grupi ku ndërtuat diçka është projekt. Emërtoje, thuaj çfarë bënte dhe çfarë kontribuove ti.
+
+= <1>Quantify anything you can.</1> Cohort rank, grade average if it is strong, a society you grew from 12 to 60 members, a fundraiser total, a shift you scheduled for nine people. Numbers are what turn "was involved in" into evidence.
+<1>Mat çdo gjë që mundesh.</1> Renditja, nota nëse është e lartë, një klub që e rrite nga 12 në 60 anëtarë, paratë e mbledhura, një orar që e bëre për nëntë veta. Numrat e kthejnë "kam qenë i përfshirë" në provë.
+
+= <1>Include the near-misses.</1> A hackathon you did not win, a competition shortlist, a paper accepted at a student conference. They are real.
+<1>Përfshi edhe gati-fitoret.</1> Një hackathon që nuk e fitove, një finale konkursi, një punim i pranuar në një konferencë studentore. Janë të vërteta.
+
+= What to leave out
+Çfarë të lësh jashtë
+
+= <1>Secondary school results,</1> once you have a degree — unless applying somewhere that asks specifically.
+<1>Notat e shkollës së mesme,</1> sapo të kesh diplomë, përveç kur kërkohen shprehimisht.
+
+= <1>A skills section listing Microsoft Word.</1> It reads as filler.
+<1>Një seksion aftësish me Microsoft Word.</1> Duket si mbushje.
+
+= <1>An objective statement</1> saying you are seeking a challenging role in a dynamic organisation. If you use the summary, make it say something only you could write.
+<1>Një deklaratë objektivi</1> se kërkon një rol sfidues në një organizatë dinamike. Nëse e përdor përmbledhjen, le të thotë diçka që vetëm ti mund ta shkruash.
+
+= <1>Hobbies with no relevance.</1> "Reading, music, socialising" is worse than the whitespace it replaces.
+<1>Hobe pa lidhje.</1> "Lexim, muzikë, shoqëri" është më keq se hapësira e bardhë që zë.
+
+= Include your average if it is strong — roughly 3.5 out of 4, or a UK 2:1 and above. Leave it off otherwise; nobody will ask why it is missing.
+Shkruaje mesataren nëse është e lartë, rreth 8.5 e sipër nga 10. Përndryshe lëre jashtë; askush nuk do të pyesë pse mungon.
+
+= Often better than an average: a cohort rank ("top 5% of 240"), or a specific module grade that is relevant to the job ("Econometrics: 82%").
+Shpesh më mirë se mesatarja: renditja ("në 5% më të mirë nga 240") ose nota e një lënde që lidhet me punën ("Ekonometri: 10").
+
+= For a first application, one page. Not because of a rule, but because two pages of undergraduate material means padding, and padding is visible.
+Për aplikimin e parë, një faqe. Jo për shkak të një rregulli, por sepse dy faqe me material studimesh do të thotë mbushje, dhe mbushja duket.
+
+= The editor shows page breaks live, so you can see immediately when you have gone over and cut rather than shrink the font.
+Editori i tregon ndarjet e faqeve drejtpërdrejt, ndaj e sheh menjëherë kur ke kaluar dhe shkurton në vend që të ulësh shkronjën.
+
+= <1>Student</1> if you want a friendlier, more contemporary look — rounded cards with colour-coded sections. Same content, warmer feel.
+<1>Student</1> nëse do një pamje më miqësore dhe bashkëkohore: karta të rrumbullakosura me ngjyra. E njëjta përmbajtje, ndjesi më e ngrohtë.
+
+= <1>Chronological</1> or <2>ATS Friendly</2> for graduate-scheme portals, which are usually automated and high-volume.
+<1>Kronologjik</1> ose <2>Miqësor me ATS</2> për portalet e programeve për të diplomuar, që zakonisht janë të automatizuara dhe me shumë aplikime.
+
+= <1><2>Professional</2></1> once you have a year or two of real work, at which point experience should move above education.
+<1><2>Profesional</2></1> kur të kesh një a dy vjet punë të vërtetë; atëherë përvoja duhet të kalojë mbi arsimin.
+
+= There is a fuller walkthrough in <1>how to write a resume with no experience</1>.
+Udhëzuesi më i plotë është te <1>si të shkruash një CV pa përvojë pune</1>.
+
+= Nurse Resume Template, Free (RN, ICU, New Grad) | ResumeElite
+Shabllon CV për infermier, falas | ResumeElite
+
+= A free nursing resume template with licences and clinical skills in a side rail and experience titled the way hospitals expect. Edit online, download a PDF, no signup.
+Shabllon CV falas për infermierë, me licencat dhe aftësitë klinike në kolonë anësore dhe përvojën e titulluar siç e presin spitalet. PDF, pa regjistrim.
+
+= The Nurse resume template
+Shablloni i CV-së Infermier/e
+
+= What should a nursing resume include?
+Çfarë duhet të ketë CV-ja e një infermieri?
+
+= Contact details, licence number and state, current certifications such as BLS and ACLS, clinical experience with unit type, bed count and patient ratio, education, and a short list of clinical skills. A two-line summary helps if you are changing specialty.
+Kontaktet, numrin dhe vendin e licencës, certifikimet e vlefshme si BLS dhe ACLS, përvojën klinike me llojin e repartit, numrin e shtretërve dhe raportin e pacientëve, arsimin dhe një listë të shkurtër aftësish klinike. Dy rreshta përmbledhje ndihmojnë nëse ndryshon specialitet.
+
+= Should a new grad nurse resume be one page?
+A duhet të jetë një faqe CV-ja e një infermieri të sapodiplomuar?
+
+= Yes. Clinical placements, your capstone, certifications and any healthcare job you held during school fit comfortably on one page.
+Po. Praktikat klinike, praktika përfundimtare, certifikimet dhe çdo punë në shëndetësi gjatë studimeve hyjnë lehtë në një faqe.
+
+= Do I list my nursing licence number?
+A ta shënoj numrin e licencës?
+
+= Listing the licence type and state is standard; many applicants add the number because employers verify it anyway. Never include your Social Security number.
+Zakonisht shënohen lloji dhe vendi i licencës; shumë e shtojnë edhe numrin sepse punëdhënësi e verifikon gjithsesi. Mos shëno kurrë numrin personal të identifikimit.
+
+= Is this nurse resume template ATS-friendly?
+A është ky shabllon i përshtatshëm për ATS?
+
+= It exports real, selectable text that parsers read. For a strict hospital portal you can switch to the Simple or ATS Friendly template with one click and keep all your content.
+Eksporton tekst të vërtetë që sistemet e lexojnë. Për një portal të rreptë spitali kalon me një klik te I thjeshtë ose Miqësor me ATS dhe e ruan gjithë përmbajtjen.
+
+= Job template
+Shabllon sipas profesionit
+
+= A resume for registered nurses, new graduates and specialist nurses. Your licence, certifications and clinical skills sit in a teal rail where a nurse manager looks for them first; the main column is titled <1>Clinical Experience</1> and leaves room for unit, acuity and patient load.
+CV për infermierë të licencuar, të sapodiplomuar dhe të specializuar. Licenca, certifikimet dhe aftësitë klinike rrinë në një kolonë tirkuaz, ku kryeinfermieri i kërkon së pari; kolona kryesore titullohet <1>Përvoja klinike</1> dhe ka vend për repartin, rëndesën e rasteve dhe numrin e pacientëve.
+
+= RN, LPN, ICU, ER, Med-Surg, new graduates
+Infermieri e përgjithshme, terapi intensive, urgjencë, të sapodiplomuar
+
+= Side rail for licences and skills, wide experience column
+Kolonë për licenca dhe aftësi, kolonë e gjerë përvoje
+
+= One page; two with long specialist experience
+Një faqe; dy me përvojë të gjatë të specializuar
+
+= Exports real text; use Simple for strict hospital portals
+Eksporton tekst të vërtetë; për portale të rrepta përdor I thjeshtë
+
+= What a nurse manager checks first
+Çfarë shikon së pari kryeinfermieri
+
+= Licence, then specialty, then unit. Before anyone reads a bullet they want to know that you are licensed where the job is, that your certifications are current, and whether you have worked a unit like theirs. The side rail puts all three in one place: <1>Licenses & Certifications</1> sits directly under your contact details.
+Licencën, pastaj specialitetin, pastaj repartin. Para se të lexojë ndonjë pikë, do të dijë nëse je i licencuar aty ku është puna, nëse certifikimet janë të vlefshme dhe nëse ke punuar në një repart si i tyre. Kolona anësore i vë të tria bashkë: <1>Licencat dhe certifikimet</1> rrinë menjëherë nën kontaktet.
+
+= List each one with its issuer and, where it matters, the expiry:
+Shëno secilën me institucionin që e lëshoi dhe, ku ka rëndësi, afatin:
+
+= Registered Nurse State Board of Nursing, #RN123456 BLS / ACLS American Heart Association, exp. 2027 PALS / TNCC where relevant to the unit
+Infermier i licencuar Urdhri i Infermierit, nr. 123456 BLS / ACLS American Heart Association, deri më 2027 PALS / TNCC kur i duhen repartit
+
+= Writing clinical experience
+Si të shkruash përvojën klinike
+
+= Every entry needs the same four facts: <1>unit type, bed count, ratio, and acuity.</1> "ICU, 32 beds, 1:2, ventilated and post-surgical patients" tells a manager more than a paragraph of duties.
+Çdo zë do të njëjtat katër fakte: <1>lloji i repartit, numri i shtretërve, raporti dhe rëndesa e rasteve.</1> "Terapi intensive, 32 shtretër, 1:2, pacientë të ventiluar dhe pas operacionit" i thotë kryeinfermierit më shumë se një paragraf detyrash.
+
+= Then two to four bullets about outcomes, not tasks. Everyone on a med-surg floor administers medication; not everyone cut falls on their unit.
+Pastaj dy deri në katër pika për rezultate, jo detyra. Kushdo në një repart jep barna; jo kushdo i uli rrëzimet e pacientëve.
+
+= Precepted 9 new graduate nurses; all passed orientation on schedule.
+Mentorova 9 infermierë të rinj; të gjithë e përfunduan periudhën përgatitore në kohë.
+
+= Led a CLABSI bundle audit that took central-line infections to zero for 14 months.
+Drejtova një kontroll të masave për kateterët që i çoi në zero infeksionet e linjës qendrore për 14 muaj.
+
+= New graduates
+Të sapodiplomuarit
+
+= Put clinical placements in <1>Experience</1> with the hospital, unit and hours, and list your NCLEX status in the rail ("NCLEX-RN passed, June 2026" or "scheduled"). Your capstone placement is your strongest material — describe it like a job.
+Vendosi praktikat klinike te <1>Përvoja</1> me spitalin, repartin dhe orët, dhe shëno në kolonë gjendjen e provimit të licencës ("kaluar, qershor 2026" ose "i planifikuar"). Praktika përfundimtare është materiali yt më i fortë: përshkruaje si punë.
+
+= Photo or no photo
+Me foto apo pa foto
+
+= Leave it off for the US, UK, Canada and Australia; the header rebalances on its own. Much of Europe and the Middle East still expect one.
+Lëre jashtë për SHBA, Mbretëri të Bashkuar, Kanada dhe Australi; koka rregullohet vetë. Një pjesë e madhe e Evropës dhe Lindjes së Mesme e pret ende.
+
+= Teacher Resume Template, Free | ResumeElite
+Shabllon CV për mësues, falas | ResumeElite
+
+= A free teacher resume template with a chalkboard header and sections for teaching experience, licensure and classroom skills. Live preview and PDF download.
+Shabllon CV falas për mësues, me kokë si dërrasë e zezë dhe seksione për përvojën në mësimdhënie, licencat dhe aftësitë në klasë. Shkarkim në PDF.
+
+= The Teacher resume template
+Shablloni i CV-së Mësues/e
+
+= How long should a teacher resume be?
+Sa e gjatë duhet të jetë CV-ja e një mësuesi?
+
+= One page for new teachers, two pages for experienced teachers with leadership roles. Schools read the whole thing, so cut anything that does not relate to teaching.
+Një faqe për mësuesit e rinj, dy për ata me përvojë dhe role drejtuese. Shkollat e lexojnë të gjithën, ndaj hiq çdo gjë që nuk lidhet me mësimdhënien.
+
+= Should I include a teaching philosophy?
+A të shkruaj filozofinë e mësimdhënies?
+
+= Not as a long statement on the resume. Put two or three concrete lines in the Teaching Profile and save the full philosophy for the cover letter or interview.
+Jo si deklaratë të gjatë në CV. Vër dy a tre rreshta konkretë te Profili i mësimdhënies dhe ruaje filozofinë e plotë për letrën motivuese ose intervistën.
+
+= What skills should a teacher list?
+Çfarë aftësish duhet të shënojë një mësues?
+
+= Curriculum design, differentiation, classroom management, assessment for learning, safeguarding and any technology you use daily, such as Google Classroom or interactive whiteboards.
+Hartim programi, diferencim, menaxhim klase, vlerësim për të nxënit, mbrojtje e fëmijëve dhe çdo teknologji që përdor çdo ditë, si Google Classroom ose tabelat interaktive.
+
+= For classroom teachers, teaching assistants and tutors. The header is a chalkboard green, headings get a highlighter stroke, and the sections are renamed for schools: <1>Teaching Experience</1>, <2>Certification & Licensure</2>, <3>Classroom Skills</3>.
+Për mësues klase, ndihmësmësues dhe tutorë. Koka është e gjelbër si dërrasa e zezë, titujt kanë një vijë stilografi theksues, dhe seksionet janë riemërtuar për shkollat: <1>Përvoja në mësimdhënie</1>, <2>Certifikime dhe licenca</2>, <3>Aftësi në klasë</3>.
+
+= Primary, secondary, ESL, special education, TAs
+Fillore, e mesme, gjuhë e huaj, arsim special, ndihmës
+
+= Full-width header, main column plus a side card
+Kokë në gjithë gjerësinë, kolonë kryesore dhe kartë anësore
+
+= Real text; use Simple for district portals
+Tekst i vërtetë; për portale përdor I thjeshtë
+
+= What a head teacher reads for
+Çfarë kërkon një drejtor shkolle
+
+= Three things: <1>what and who you have taught, whether you can run a room, and whether your pupils improved.</1> The first is easy and most resumes stop there. The last one is what gets you an interview.
+Tri gjëra: <1>çfarë dhe kujt i ke dhënë mësim, nëse e mban dot klasën, dhe nëse nxënësit u përmirësuan.</1> E para është e lehtë dhe shumica e CV-ve ndalen aty. E fundit të sjell intervistën.
+
+= Writing teaching experience
+Si të shkruash përvojën në mësimdhënie
+
+= For each school give the subject, the year groups or grades, and class sizes. Then bullets that show results:
+Për çdo shkollë jep lëndën, klasat dhe numrin e nxënësve. Pastaj pika me rezultate:
+
+= Raised the Year 11 English pass rate from 61% to 79% in two years.
+Ngrita kalueshmërinë në anglisht të klasës së 11-të nga 61% në 79% për dy vjet.
+
+= Designed the department's Key Stage 3 reading curriculum, now used by 6 teachers.
+Hartova programin e leximit të departamentit për ciklin e ulët të mesëm, që sot e përdorin 6 mësues.
+
+= Introduced restorative behaviour routines; exclusions in my form group fell by half.
+Futa praktika pajtuese për sjelljen; përjashtimet në klasën time u përgjysmuan.
+
+= If you do not have exam data, use what you do have: reading ages, attendance, assessment growth, clubs started, parent feedback.
+Nëse nuk ke të dhëna provimesh, përdor ato që ke: niveli i leximit, frekuentimi, përparimi në vlerësime, klube të hapura, mendimet e prindërve.
+
+= Certification and licensure
+Certifikime dhe licenca
+
+= State licence or QTS, endorsements, and the date. Add safeguarding, first aid, SEN or ESL qualifications here too — schools filter on them.
+Licenca e mësuesit, kualifikimet shtesë dhe data. Shto këtu edhe mbrojtjen e fëmijëve, ndihmën e parë, arsimin special ose gjuhën e huaj: shkollat filtrojnë sipas tyre.
+
+= The teaching profile
+Profili i mësimdhënies
+
+= The summary is titled <1>Teaching Profile</1>. Two or three lines on your subject, the age range you teach best, and one thing you are known for. Avoid "passionate educator"; every applicant is.
+Përmbledhja titullohet <1>Profili i mësimdhënies</1>. Dy a tre rreshta për lëndën, moshën me të cilën punon më mirë dhe një gjë për të cilën njihesh. Shmang "mësues i pasionuar"; çdo aplikant është i tillë.
+
+= Student teachers
+Mësuesit në praktikë
+
+= Put each placement under Teaching Experience with the school, subject and weeks, and lead with your strongest lesson sequence.
+Vër çdo praktikë te Përvoja në mësimdhënie me shkollën, lëndën dhe javët, dhe nis me serinë tënde më të mirë të mësimeve.
+
+= Sales Resume Template, Free (Account Executive, SDR) | ResumeElite
+Shabllon CV për shitje, falas | ResumeElite
+
+= A free sales resume template that puts quota attainment and key wins above experience. For account executives, SDRs and sales managers. PDF download, no signup.
+Shabllon CV falas për shitje, me arritjen e objektivave dhe fitoret kryesore mbi përvojën. Për shitës, SDR dhe menaxherë shitjesh. PDF, pa regjistrim.
+
+= The Sales resume template
+Shablloni i CV-së Shitje
+
+= What should be at the top of a sales resume?
+Çfarë duhet të jetë në krye të një CV-je për shitje?
+
+= Your numbers. Quota attainment, revenue closed and rankings belong above your work history, which is why this template places Key Wins directly under the summary.
+Numrat. Arritja e kuotës, të ardhurat e mbyllura dhe renditja i takojnë vendit mbi përvojën, prandaj ky shabllon i vë Fitoret kryesore menjëherë nën përmbledhje.
+
+= How do I show sales results without exact figures?
+Si i tregoj rezultatet pa shifra të sakta?
+
+= Use percentages of quota, rank among peers, growth over the previous holder of the territory, or deal counts. Relative numbers are rarely confidential.
+Përdor përqindje të kuotës, renditjen mes kolegëve, rritjen ndaj paraardhësit në territor ose numrin e marrëveshjeve. Numrat relativë rrallë janë konfidencialë.
+
+= Should I list every sales tool I have used?
+A të shënoj çdo mjet shitjeje që kam përdorur?
+
+= List the CRM and sales-engagement tools named in the job post that you have genuinely used. Five specific tools beat fifteen vague ones.
+Shëno CRM-në dhe mjetet e shitjes të përmendura në shpallje që i ke përdorur vërtet. Pesë mjete konkrete fitojnë ndaj pesëmbëdhjetë të paqarta.
+
+= Sales hiring managers want one thing first: your numbers. This template gives them a <1>Key Wins</1> block of KPI cards directly under your summary, before a single job title, on a dark header with a small growth arrow.
+Menaxherët e shitjeve duan së pari një gjë: numrat. Ky shabllon u jep një bllok <1>Fitoret kryesore</1> me karta menjëherë nën përmbledhje, para çdo titulli pune, mbi një kokë të errët me një shigjetë të vogël rritjeje.
+
+= AEs, SDRs, BDRs, account managers, sales leaders
+Shitës, SDR, BDR, menaxherë llogarish, drejtues shitjesh
+
+= Key Wins cards, then experience, single column
+Karta me fitoret, pastaj përvoja, një kolonë
+
+= One page, two for sales leadership
+Një faqe, dy për drejtues shitjesh
+
+= Single column, real text
+Një kolonë, tekst i vërtetë
+
+= Lead with attainment
+Nis me arritjen
+
+= Fill <1>Key Wins</1> (the Achievements section) with two to four numbers that would survive a reference check:
+Plotëso <1>Fitoret kryesore</1> (seksioni i arritjeve) me dy deri në katër numra që do t'i përballonin një kontrolli referencash:
+
+= 142% of annual quota 2025, ranked 1 of 28 AEs $3.4M new ARR 41 mid-market logos President's Club ×2 2024, 2025
+142% e kuotës vjetore 2025, i pari nga 28 shitës 3,4 mln $ të ardhura të reja vjetore 41 klientë të mesëm President's Club ×2 2024, 2025
+
+= Use the headline as the number and the description for context. A recruiter should be able to read only the cards and know whether to call you.
+Përdore titullin për numrin dhe përshkrimin për kontekstin. Rekrutuesi duhet të lexojë vetëm kartat dhe të dijë nëse do të të thërrasë.
+
+= Every role needs four facts
+Çdo rol do katër fakte
+
+= Segment, deal size, cycle length, and quota against attainment. "Mid-market SaaS, $40-80K ACV, 60-day cycle, 118% of a $900K quota" reads like someone who knows their book.
+Segmenti, madhësia e marrëveshjeve, gjatësia e ciklit, dhe kuota ndaj arritjes. "SaaS për kompani të mesme, 40-80 mijë $ në vit, cikël 60-ditor, 118% e një kuote prej 900 mijë $" tregon dikë që i njeh numrat e vet.
+
+= Then bullets about how you got there: pipeline you built yourself, a territory you turned around, a process you introduced.
+Pastaj pika për mënyrën: mundësi që i krijove vetë, një territor që e ktheve mbarë, një proces që e fute.
+
+= SDRs and new sellers
+SDR dhe shitës të rinj
+
+= Meetings booked, conversion to opportunity, pipeline sourced in dollars, and promotion speed. "Promoted to AE in 11 months" is a strong line on its own.
+Takime të caktuara, kthim në mundësi, mundësi të krijuara në vlerë dhe shpejtësia e ngritjes. "I ngritur në Account Executive për 11 muaj" është rresht i fortë më vete.
+
+= Keep them specific: Salesforce, HubSpot, Outreach, Gong, MEDDICC, Challenger. "Strong communicator" belongs in your interview, not your skills list.
+Mbaji konkrete: Salesforce, HubSpot, Outreach, Gong, MEDDICC, Challenger. "Komunikues i fortë" i takon intervistës, jo listës së aftësive.
+
+= Marketing Resume Template, Free | ResumeElite
+Shabllon CV për marketing, falas | ResumeElite
+
+= A free marketing resume template with campaign cards, brand-voice headings and a skills rail. For growth, content, brand and digital marketers. PDF download.
+Shabllon CV falas për marketing me karta fushatash, tituj me karakter dhe kolonë aftësish. Për rritje, përmbajtje, markë dhe marketing digjital. PDF.
+
+= The Marketing resume template
+Shablloni i CV-së Marketing
+
+= Should a marketing resume be creative?
+A duhet të jetë kreative një CV marketingu?
+
+= Considered rather than decorated. A clear hierarchy and one confident accent colour show taste; illustrations and charts usually just take space from your results.
+E menduar, jo e zbukuruar. Një hierarki e qartë dhe një ngjyrë e sigurt tregojnë shije; ilustrimet dhe grafikët zakonisht thjesht u marrin vendin rezultateve.
+
+= What metrics should I put on a marketing resume?
+Çfarë matjesh të vendos në një CV marketingu?
+
+= The ones you owned: customer acquisition cost, return on ad spend, conversion rate, pipeline or revenue sourced, organic traffic growth. Always pair the number with the timeframe.
+Ato që i kishe në dorë ti: kosto e përvetësimit të klientit, kthimi nga reklamat, shkalla e konvertimit, mundësi ose të ardhura të sjella, rritja e trafikut organik. Shoqëroje gjithmonë numrin me periudhën.
+
+= Can I include a portfolio link?
+A mund të vë lidhjen e portofolit?
+
+= Yes. Add it in the website field of your contact details and on individual campaigns, and make sure the link opens without a login.
+Po. Shtoje te fusha e faqes në kontakte dhe te fushatat, dhe sigurohu që lidhja hapet pa hyrje në llogari.
+
+= A resume that looks like someone with taste made it, without becoming a portfolio. Headings end in an accent full stop, your best campaigns appear as cards above your experience, and channel skills sit in a tinted rail.
+Një CV që duket sikur e bëri dikush me shije, pa u kthyer në portofol. Titujt mbarojnë me një pikë me ngjyrë, fushatat më të mira dalin si karta mbi përvojën, dhe aftësitë sipas kanaleve rrinë në një kolonë me ngjyrë.
+
+= Growth, digital, content, brand, social, PMM
+Rritje, digjital, përmbajtje, markë, rrjete sociale, produkt
+
+= Right rail for skills, campaign cards first
+Kolonë djathtas për aftësitë, fushatat të parat
+
+= One page, two for heads of marketing
+Një faqe, dy për drejtues marketingu
+
+= Real text; keep a Simple version for portals
+Tekst i vërtetë; mbaj një version I thjeshtë për portale
+
+= More creative templates
+Më shumë shabllone kreative
+
+= Campaigns before job titles
+Fushatat para titujve
+
+= Marketing managers hire on work. Use the Projects section — it is titled <1>Campaigns</1> here — for two or three pieces with a result:
+Menaxherët e marketingut punësojnë sipas punës. Përdor seksionin Projektet — këtu titullohet <1>Fushatat</1> — për dy a tri punë me rezultat:
+
+= <1>Spring relaunch</1> — Paid social, CRM. Integrated campaign that lifted trial sign-ups 41% in six weeks on a flat budget.
+<1>Rilansimi i pranverës</1> — Reklama në rrjete sociale, CRM. Fushatë e integruar që i rriti regjistrimet provë me 41% për gjashtë javë me të njëjtin buxhet.
+
+= Name the channel and the budget scale if you can. A link to the live work or a case study belongs in the project URL.
+Emërto kanalin dhe, nëse mundesh, përmasën e buxhetit. Lidhja me punën ose me një rast studimi shkon te adresa e projektit.
+
+= Metrics that marketers trust
+Matjet që i besojnë marketerët
+
+= CAC, ROAS, conversion rate, pipeline sourced, organic traffic, email revenue share. Pick the ones your role actually owned. "Increased brand awareness" is not a metric.
+CAC, ROAS, shkalla e konvertimit, mundësitë e krijuara, trafiku organik, pjesa e të ardhurave nga emaili. Zgjidh ato që i mbante vërtet roli yt. "Rrita njohjen e markës" nuk është matje.
+
+= Skills by channel
+Aftësitë sipas kanalit
+
+= Group them: paid (Meta, Google, TikTok), lifecycle (Klaviyo, Braze), analytics (GA4, Looker), content and SEO (Ahrefs, Webflow). The bars give a quick read of where your depth is — be honest, because you will be asked.
+Grupoji: reklama (Meta, Google, TikTok), cikli i klientit (Klaviyo, Braze), analitikë (GA4, Looker), përmbajtje dhe SEO (Ahrefs, Webflow). Shiritat tregojnë shpejt ku e ke thellësinë; ji i sinqertë, sepse do të të pyesin.
+

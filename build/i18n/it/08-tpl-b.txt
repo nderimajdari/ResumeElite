@@ -1,0 +1,1182 @@
+= Colour
+Colore
+
+= The default rose suits consumer and creative brands. For B2B or fintech, switch the accent to ink or blue; the layout stays the same.
+Il rosa predefinito si adatta a marchi consumer e creativi. Per il B2B o il fintech passa a inchiostro o blu: il layout resta lo stesso.
+
+= Data Analyst Resume Template, Free | ResumeElite
+Modello di CV per data analyst, gratis | ResumeElite
+
+= A free data analyst resume template with a dark skills rail, analytics projects before experience and room for SQL, Python and BI tools. Live preview, PDF download.
+Modello di CV gratuito per data analyst con barra scura delle competenze, progetti prima dell'esperienza e spazio per SQL, Python e strumenti di BI. PDF.
+
+= The Data Analyst resume template
+Il modello di CV Data Analyst
+
+= What skills should a data analyst resume include?
+Quali competenze deve avere il CV di un data analyst?
+
+= SQL first, then a scripting language such as Python or R, a BI tool such as Tableau, Power BI or Looker, spreadsheet modelling and basic statistics like A/B testing. List the ones in the job description that you can use today.
+Prima SQL, poi un linguaggio come Python o R, uno strumento di BI come Tableau, Power BI o Looker, modelli su foglio di calcolo e statistica di base come i test A/B. Elenca quelle dell'annuncio che sai usare oggi.
+
+= Should projects come before experience?
+I progetti vanno prima dell'esperienza?
+
+= For junior analysts and career changers, yes. Once you have a few years of analyst work, experience can lead and one or two projects are enough.
+Per analisti junior e chi cambia carriera, sì. Con qualche anno di lavoro da analista può venire prima l'esperienza e bastano uno o due progetti.
+
+= Is a two-column resume OK for data jobs?
+Un CV a due colonne va bene per i ruoli data?
+
+= For most analyst roles it is fine, because the text exports cleanly. If you apply through a strict portal, switch to Simple or ATS Friendly before exporting.
+Per quasi tutti i ruoli da analista sì, perché il testo si esporta pulito. Se ti candidi su un portale rigido, passa a Semplice o ATS Friendly prima di esportare.
+
+= For analysts, BI developers and junior data scientists. A dark navy rail holds your tools with skill bars; the main column leads with <1>Analytics Projects</1> so the first thing a hiring manager reads is a problem you solved with data.
+Per analisti, sviluppatori BI e data scientist junior. Una barra blu scuro contiene gli strumenti con barre di livello; la colonna principale apre con <1>Progetti di analisi</1>, così la prima cosa che si legge è un problema risolto con i dati.
+
+= Data, BI, product and marketing analysts
+Analisti dati, BI, prodotto e marketing
+
+= Dark left rail, projects before experience
+Barra scura a sinistra, progetti prima dell'esperienza
+
+= Real text; projects parse as normal entries
+Testo reale; i progetti si leggono come voci normali
+
+= The question in every analyst interview
+La domanda di ogni colloquio da analista
+
+= "What decision changed because of your work?" Write your resume so it already answers it. For each project or role: the question, the method, the decision, the value.
+«Quale decisione è cambiata grazie al tuo lavoro?» Scrivi il CV in modo che risponda già. Per ogni progetto o ruolo: la domanda, il metodo, la decisione, il valore.
+
+= <1>Churn prediction dashboard</1> — SQL, Python, Tableau. Flagged at-risk accounts two months earlier; customer success saved an estimated $400K ARR in the first quarter.
+<1>Dashboard di previsione degli abbandoni</1> — SQL, Python, Tableau. Clienti a rischio segnalati due mesi prima; salvati circa 400 mila $ di ricavi annui nel primo trimestre.
+
+= Tools and methods
+Strumenti e metodi
+
+= The rail is titled <1>Tools & Methods</1>. Order by how often you use them:
+La barra si intitola <1>Strumenti e metodi</1>. Ordinali per frequenza d'uso:
+
+= SQL (Postgres, BigQuery) daily Python (pandas, scikit-learn) weekly Tableau / Power BI / Looker dashboards Statistics A/B testing, regression
+SQL (Postgres, BigQuery) ogni giorno Python (pandas, scikit-learn) ogni settimana Tableau / Power BI / Looker dashboard Statistica test A/B, regressione
+
+= Skill bars are a visual cue, not a test score — keep them honest and relative.
+Le barre sono un aiuto visivo, non il voto di un esame: tienile oneste e relative tra loro.
+
+= Career changers
+Chi cambia carriera
+
+= If you are moving into data, two or three solid portfolio projects using real public datasets beat any certificate. Link the notebook or dashboard.
+Se passi ai dati, due o tre solidi progetti con dataset pubblici reali battono qualsiasi certificato. Metti il link al notebook o alla dashboard.
+
+= Lists of every Python library, MOOCs completed in a weekend, and screenshots of charts. A recruiter has seconds; spend them on outcomes.
+Elenchi di ogni libreria Python, corsi finiti in un weekend e schermate di grafici. Un recruiter ha pochi secondi: spendili sui risultati.
+
+= Product Manager Resume Template, Free | ResumeElite
+Modello di CV per product manager, gratis | ResumeElite
+
+= A free product manager resume template with Product Impact metric cards and a timeline of roles. For PMs, senior PMs and product owners. PDF download, no signup.
+Modello di CV gratuito per product manager con schede dell'impatto sul prodotto e linea del tempo dei ruoli. Per PM, senior PM e product owner. PDF.
+
+= The Product Manager resume template
+Il modello di CV Product Manager
+
+= What should a product manager resume focus on?
+Su cosa deve puntare il CV di un product manager?
+
+= Outcomes you influenced, the decisions behind them, and the scope you owned. Feature lists without results read as project management rather than product management.
+Sui risultati che hai influenzato, sulle decisioni che li hanno prodotti e sull'ambito di cui eri responsabile. Elenchi di funzionalità senza risultati sembrano gestione di progetti, non di prodotto.
+
+= How many metrics should a PM resume have?
+Quante metriche deve avere?
+
+= Two to four headline numbers in the impact cards and roughly one per bullet in experience. Every number should be one you can explain in an interview.
+Da due a quattro numeri principali nelle schede e circa uno per ogni punto dell'esperienza. Ogni numero deve poter essere spiegato a un colloquio.
+
+= Should I list frameworks like RICE or Jobs to Be Done?
+Elenco framework come RICE o Jobs to Be Done?
+
+= A few in the skills list is fine, but it is stronger to show them in action in a bullet than to name them.
+Qualcuno tra le competenze va bene, ma mostrarli in azione in un punto è più forte che nominarli.
+
+= Product hiring managers read for outcomes and judgement. This template opens with <1>Product Impact</1> cards — two to four numbers you moved — and then a clean timeline of roles with a small role pill under your name.
+Chi assume nel prodotto cerca risultati e giudizio. Questo modello apre con le schede <1>Impatto sul prodotto</1> — da due a quattro numeri che hai spostato — e prosegue con una linea del tempo pulita e una piccola etichetta di ruolo sotto il nome.
+
+= PM, senior PM, product owner, group PM
+PM, senior PM, product owner, group PM
+
+= Impact cards, timeline experience, side card
+Schede d'impatto, esperienza in timeline, scheda laterale
+
+= One page, two for group PM and above
+Una pagina, due da group PM in su
+
+= Real text
+Testo reale
+
+= Impact cards
+Schede d'impatto
+
+= Use the Achievements section. Put the result in the title and the context in the description:
+Usa la sezione dei risultati. Metti il risultato nel titolo e il contesto nella descrizione:
+
+= +31% activation rebuilt onboarding around the first key action $2.1M new ARR usage-based pricing, launched Q2 -40% support tickets self-serve billing flows
++31% attivazione onboarding ricostruito attorno alla prima azione chiave 2,1 mln $ di nuovi ricavi annui prezzo a consumo, lanciato nel Q2 -40% ticket di assistenza fatturazione self-service
+
+= Choose numbers you can explain in depth, because the interview will go there.
+Scegli numeri che sai spiegare a fondo, perché il colloquio andrà lì.
+
+= Writing PM experience
+Scrivere l'esperienza da PM
+
+= One line of scope (product area, team size, users), then bullets in the shape <1>problem, decision, result.</1> Show the decision — what you chose not to build is often more convincing than what you shipped.
+Una riga di ambito (area di prodotto, team, utenti), poi punti nella forma <1>problema, decisione, risultato.</1> Mostra la decisione: ciò che hai scelto di non costruire spesso convince più di ciò che hai lanciato.
+
+= Cut the onboarding flow from 9 steps to 4 after interviews showed setup, not pricing, was the blocker. Activation +31% in a quarter.
+Onboarding ridotto da 9 a 4 passaggi dopo interviste che indicavano come ostacolo la configurazione e non il prezzo. Attivazione +31% in un trimestre.
+
+= Launches
+Lanci
+
+= The Projects section is titled <1>Launches</1>. Use it for zero-to-one products or big releases, with the date and adoption figure.
+La sezione Progetti si intitola <1>Lanci</1>. Usala per prodotti nati da zero o grandi rilasci, con data e dato di adozione.
+
+= Moving into product
+Passare al prodotto
+
+= From engineering, design or analytics: frame past work in product terms — users, trade-offs, metrics — and put any product-facing project first.
+Da ingegneria, design o analisi: racconta il lavoro passato con il lessico del prodotto — utenti, compromessi, metriche — e metti per primo ogni progetto a contatto con il prodotto.
+
+= Accountant Resume Template, Free (CPA, ACCA) | ResumeElite
+Modello di CV per contabile, gratis | ResumeElite
+
+= A free, ATS-friendly accountant resume template with ledger-style sections, tabular dates and space for CPA, ACCA and CIMA. Edit online and download a PDF.
+Modello di CV gratuito per contabili, adatto agli ATS, con sezioni in stile libro mastro, date incolonnate e spazio per abilitazioni e certificazioni. PDF.
+
+= The Accountant resume template
+Il modello di CV Contabile
+
+= Is this accountant resume template ATS-friendly?
+Questo modello per contabili è adatto agli ATS?
+
+= Yes. It is a single column with standard section names and real text, which applicant tracking systems parse reliably.
+Sì. Una colonna con nomi di sezione standard e testo reale, che i software leggono in modo affidabile.
+
+= Where should I put my CPA on a resume?
+Dove metto l'abilitazione professionale (CPA, ACCA, commercialista)?
+
+= After your name or in your job title line, and again in the certifications section with the issuing state or body and year.
+Dopo il nome o nella riga del ruolo, e di nuovo tra le certificazioni con ente e anno.
+
+= What skills should an accountant list?
+Quali competenze deve elencare un contabile?
+
+= Accounting standards such as GAAP or IFRS, the ERP systems you have used, month-end close, reconciliations, audit, tax where relevant, and advanced Excel.
+Principi contabili come IFRS, OIC o GAAP, i sistemi ERP usati, chiusura mensile, riconciliazioni, revisione, fiscalità dove serve ed Excel avanzato.
+
+= Conservative, exact and easy to scan — the way finance teams like documents. Section headings sit in shaded ledger rows, dates line up in a tabular left column, and every entry is separated by a hairline.
+Sobrio, preciso e facile da scorrere, come piace ai team finanziari. I titoli stanno in righe ombreggiate da libro mastro, le date si allineano in una colonna a sinistra e ogni voce è separata da un filetto sottile.
+
+= Staff and senior accountants, auditors, controllers
+Contabili junior e senior, revisori, controller
+
+= Single column, dates in a left column
+Una colonna, date a sinistra
+
+= One page, two for controllers and up
+Una pagina, due da controller in su
+
+= ATS-safe single column
+Una colonna, sicuro per gli ATS
+
+= What finance managers look for
+Cosa cercano i responsabili finanziari
+
+= Qualifications, systems, and scale. Put your designation in the job title line ("Senior Accountant, CPA") so it is the first thing read, and repeat it with the issuer under <1>Certifications & Licences.</1>
+Qualifiche, sistemi e dimensione. Metti l'abilitazione nella riga del ruolo («Contabile senior, ACCA») perché si legga per prima, e ripetila con l'ente in <1>Certificazioni e abilitazioni.</1>
+
+= Give every role a scale
+Dai una dimensione a ogni ruolo
+
+= Revenue, number of entities, close timeline, team size:
+Ricavi, numero di società, tempi di chiusura, dimensione del team:
+
+= Own the month-end close for three entities and $90M revenue; reduced close from 8 days to 4 by automating accruals in NetSuite.
+Responsabile della chiusura mensile di tre società con 90 mln $ di ricavi; chiusura ridotta da 8 a 4 giorni automatizzando i ratei in NetSuite.
+
+= Audit roles: client sectors, revenue range, and whether you led fieldwork.
+Ruoli di revisione: settori dei clienti, fascia di ricavi e se hai guidato il lavoro sul campo.
+
+= Systems and standards
+Sistemi e principi
+
+= The skills grid works well here: GAAP, IFRS, SOX, NetSuite, SAP, Oracle, Excel (modelling, Power Query), BlackLine. List the ERP from the job posting if you have used it — it is usually a filter.
+La griglia delle competenze qui funziona bene: IFRS, GAAP, SOX, NetSuite, SAP, Oracle, Excel (modelli, Power Query), BlackLine. Indica l'ERP dell'annuncio se l'hai usato: di solito è un filtro.
+
+= Students and trainees
+Studenti e praticanti
+
+= List exam progress precisely: "ACCA — 9 of 13 papers passed" or "CPA — FAR and AUD passed, REG scheduled". Specific progress reads as momentum.
+Indica con precisione gli esami superati: «ACCA — 9 esami su 13» o «CPA — FAR e AUD superati, REG in programma». Un progresso preciso trasmette slancio.
+
+= Customer Service Resume Template, Free | ResumeElite
+Modello di CV per servizio clienti, gratis | ResumeElite
+
+= A free customer service resume template with chat-bubble headings, a service-skills rail and soft skills. For support agents, call centre and customer success roles.
+Modello di CV gratuito per il servizio clienti con titoli a fumetto e barra delle competenze. Per assistenza, call center e customer success. PDF.
+
+= The Customer Service resume template
+Il modello di CV Servizio clienti
+
+= What should I put on a customer service resume?
+Cosa metto in un CV per il servizio clienti?
+
+= Your volume and quality metrics such as CSAT, first-contact resolution and handle time, the support tools you have used, languages, and one or two examples of solving a recurring problem.
+Metriche di volume e qualità come CSAT, risoluzione al primo contatto e tempi di gestione, gli strumenti usati, le lingue e uno o due esempi di problemi ricorrenti risolti.
+
+= What are good soft skills for customer service?
+Quali soft skill servono nel servizio clienti?
+
+= Patience, clear writing, de-escalation, empathy and ownership. Show them in a bullet with a result rather than only listing them.
+Pazienza, scrittura chiara, capacità di calmare le tensioni, empatia e senso di responsabilità. Mostrale in un punto con un risultato, non solo in elenco.
+
+= Can I use this template with no experience?
+Posso usarlo senza esperienza?
+
+= Yes. Put retail, hospitality or volunteer roles that involved customers in Experience and lead with your soft skills and languages.
+Sì. Metti in Esperienza i lavori in negozio, ristorazione o volontariato a contatto con il pubblico e parti da soft skill e lingue.
+
+= Friendly without being casual. Section headings look like chat bubbles, a warm side rail holds your <1>Service Skills</1>, <2>Soft Skills</2> and languages, and the main column has room for the metrics support teams care about.
+Cordiale senza essere informale. I titoli sembrano fumetti di chat, una barra calda contiene <1>Competenze di servizio</1>, <2>Soft skill</2> e lingue, e la colonna principale ha spazio per le metriche che contano nell'assistenza.
+
+= Support agents, call centre, retail, customer success
+Assistenza, call center, retail, customer success
+
+= Left rail for skills and languages, wide main column
+Barra sinistra per competenze e lingue, colonna ampia
+
+= Real text; Simple for strict portals
+Testo reale; Semplice per i portali rigidi
+
+= Use the numbers your team already tracks
+Usa i numeri che il team già misura
+
+= Customer service is one of the most measured jobs there is, so use that:
+Il servizio clienti è uno dei lavori più misurati che esistano, quindi approfittane:
+
+= <1>CSAT</1> or satisfaction score
+<1>CSAT</1> o punteggio di soddisfazione
+
+= <1>First-contact resolution</1> rate
+Tasso di <1>risoluzione al primo contatto</1>
+
+= <1>Average handle time</1> and volume per day
+<1>Tempo medio di gestione</1> e volume giornaliero
+
+= <1>NPS</1> or review mentions
+<1>NPS</1> o citazioni nelle recensioni
+
+= Handled 60+ chats and calls a day across billing and technical queries with a 97% CSAT over 9,000 tickets.
+Gestite oltre 60 chat e chiamate al giorno su fatturazione e problemi tecnici, con CSAT del 97% su 9.000 ticket.
+
+= Show that you fix causes
+Mostra che risolvi le cause
+
+= The difference between good and great support is noticing patterns. One bullet like "Spotted a recurring billing error and wrote the macro that cut those tickets by 30%" is worth more than any list of duties.
+La differenza tra una buona e un'ottima assistenza è notare gli schemi. Un punto come «Individuato un errore di fatturazione ricorrente e scritta la risposta predefinita che ha ridotto quei ticket del 30%» vale più di qualsiasi elenco di mansioni.
+
+= Languages
+Lingue
+
+= If you speak more than one, they go high in the rail with the level shown by dots. Bilingual agents are often hired on that alone.
+Se ne parli più di una, vanno in alto nella barra, con il livello indicato da pallini. Gli operatori bilingui spesso vengono assunti solo per questo.
+
+= Coming from retail or hospitality
+Se vieni da negozi o ristorazione
+
+= Those jobs are customer service. Use the same metrics where you can — complaints resolved, upsell rate, mystery-shopper scores.
+Quei lavori sono servizio clienti. Usa le stesse metriche dove puoi: reclami risolti, vendite aggiuntive, punteggi del cliente misterioso.
+
+= Project Manager Resume Template, Free (PMP) | ResumeElite
+Modello di CV per project manager, gratis (PMP) | ResumeElite
+
+= A free project manager resume template with a phase bar, Gantt-style date tags and room for PMP, PRINCE2 and Scrum certifications. Live preview and PDF.
+Modello di CV gratuito per project manager con barra delle fasi, date in stile Gantt e spazio per certificazioni PMP, PRINCE2 e Scrum. Anteprima e PDF.
+
+= The Project Manager resume template
+Il modello di CV Project Manager
+
+= What should a project manager resume include?
+Cosa deve contenere il CV di un project manager?
+
+= Project scope (budget, team size, methodology), delivery results, certifications such as PMP or PRINCE2, tools you plan and report in, and a short summary of the kind of projects you run best.
+Dimensione dei progetti (budget, team, metodologia), risultati di consegna, certificazioni come PMP o PRINCE2, strumenti di pianificazione e reportistica e un breve profilo sul tipo di progetti che gestisci meglio.
+
+= Do I need a PMP to use this template?
+Serve la PMP per usare questo modello?
+
+= No. Leave the certifications section out or list courses in progress; the layout rebalances automatically.
+No. Ometti la sezione certificazioni o indica i corsi in svolgimento: il layout si riequilibra da solo.
+
+= How do I show results as a project manager?
+Come mostro i risultati da project manager?
+
+= On-time and on-budget delivery, schedule recovered, cost saved, risks avoided, and adoption after go-live. Use the original plan as the baseline.
+Consegne nei tempi e nel budget, ritardi recuperati, costi risparmiati, rischi evitati e adozione dopo il rilascio. Usa il piano iniziale come riferimento.
+
+= A layout that thinks like a plan. A three-phase bar runs under your name, dates appear as small Gantt-style tags above each role, and the side card puts <1>Core Competencies</1> and certifications where they are seen first.
+Un layout che ragiona come un piano. Sotto il nome corre una barra a tre fasi, le date appaiono come piccole etichette Gantt sopra ogni ruolo e la scheda laterale mette <1>Competenze chiave</1> e certificazioni dove si vedono per prime.
+
+= Project, programme and delivery managers
+Responsabili di progetto, programma e delivery
+
+= Main column with date tags, side card
+Colonna principale con etichette data, scheda laterale
+
+= Scope first, then delivery
+Prima la dimensione, poi la consegna
+
+= Each role under <1>Project Leadership</1> should open with the shape of the work: budget, team size, number of concurrent projects, methodology.
+Ogni ruolo in <1>Gestione progetti</1> dovrebbe aprirsi con la forma del lavoro: budget, team, progetti in parallelo, metodologia.
+
+= Run four concurrent infrastructure projects up to $8M with teams of up to 25, hybrid Agile and stage-gate.
+Gestisco quattro progetti infrastrutturali in parallelo fino a 8 mln $ con team fino a 25 persone, metodo ibrido Agile e a fasi.
+
+= Then show delivery: on time, on budget, risks caught early, a stakeholder win.
+Poi mostra la consegna: nei tempi, nel budget, rischi individuati presto, uno stakeholder conquistato.
+
+= Certifications that filter
+Le certificazioni che fanno da filtro
+
+= PMP, PRINCE2, CAPM, PMI-ACP, CSM or PSM. Put them in the side card with issuer and year. Many postings filter on PMP specifically, so spell it out as well as abbreviating it once.
+PMP, PRINCE2, CAPM, PMI-ACP, CSM o PSM. Mettile nella scheda laterale con ente e anno. Molti annunci filtrano proprio per PMP: scrivila una volta per esteso e una abbreviata.
+
+= Tools
+Strumenti
+
+= Jira, MS Project, Smartsheet, Asana, Confluence, Power BI. Name the ones you planned and reported in, not every tool you have logged into.
+Jira, MS Project, Smartsheet, Asana, Confluence, Power BI. Indica quelli in cui hai pianificato e fatto report, non ogni strumento in cui sei entrato.
+
+= Avoid the duty list
+Evita l'elenco di mansioni
+
+= "Responsible for managing timelines and stakeholders" describes every project manager. "Recovered a CRM rollout running 6 weeks late and delivered on the original date" describes you.
+«Responsabile della gestione di scadenze e stakeholder» descrive qualsiasi project manager. «Recuperato un progetto CRM in ritardo di 6 settimane e consegnato alla data originale» descrive te.
+
+= UX Designer Resume Template, Free (UX/UI) | ResumeElite
+Modello di CV per UX designer, gratis (UX/UI) | ResumeElite
+
+= A free UX/UI designer resume template with a design-tool frame header and case-study cards before experience. Edit online and download a PDF, no signup.
+Modello di CV gratuito per UX/UI designer con testata a cornice da strumento di design e casi studio prima dell'esperienza. Online, PDF, senza registrazione.
+
+= The UX Designer resume template
+Il modello di CV UX Designer
+
+= Should a UX designer resume be designed?
+Il CV di un UX designer deve essere progettato?
+
+= Yes, but lightly. It should show hierarchy, spacing and restraint. The portfolio is where the visual work lives.
+Sì, ma con leggerezza. Deve mostrare gerarchia, spaziatura e misura. Il lavoro visivo sta nel portfolio.
+
+= How many case studies should I put on my resume?
+Quanti casi studio metto nel CV?
+
+= Two or three, each with a one-line outcome and a link. More than that turns the resume into a second portfolio.
+Due o tre, ognuno con un risultato in una riga e un link. Di più trasformano il CV in un secondo portfolio.
+
+= Do recruiters use ATS for design roles?
+Si usano gli ATS per i ruoli di design?
+
+= Many companies do, and this template exports real text that parsers can read. Keep job titles and section names standard so they are recognised.
+Molte aziende sì, e questo modello esporta testo reale che i software leggono. Mantieni standard ruoli e nomi delle sezioni perché vengano riconosciuti.
+
+= Your name sits inside a selected frame, the way it would on a design canvas, and your <1>Case Studies</1> appear as cards before your experience. It signals design fluency in one glance and then gets out of the way of the work.
+Il tuo nome sta dentro una cornice selezionata, come su un'area di lavoro, e i <1>Casi studio</1> appaiono come schede prima dell'esperienza. Comunica padronanza del design in uno sguardo e poi lascia spazio al lavoro.
+
+= UX, UI, product and interaction designers
+UX, UI, product e interaction designer
+
+= Single column, case-study cards first
+Una colonna, prima le schede dei casi studio
+
+= One page plus your portfolio
+Una pagina più il portfolio
+
+= The resume's only job
+L'unico compito del CV
+
+= For designers, the resume gets someone to open your portfolio. So it needs a portfolio link in the header and two case studies good enough to make the click obvious.
+Per un designer il CV serve a far aprire il portfolio. Servono quindi il link nella testata e due casi studio abbastanza buoni da rendere ovvio il clic.
+
+= Writing a case-study card
+Scrivere la scheda di un caso studio
+
+= Use the Projects section. Title, a one-line context (tool, type), and a single outcome:
+Usa la sezione Progetti. Titolo, una riga di contesto (strumento, tipo) e un solo risultato:
+
+= <1>Checkout redesign</1> — Case study, Figma. Cut checkout drop-off 23% after five rounds of usability testing.
+<1>Redesign del checkout</1> — Caso studio, Figma. Abbandoni al checkout ridotti del 23% dopo cinque cicli di test di usabilità.
+
+= Two cards fit side by side. Add the case-study URL so it is clickable in the PDF.
+Due schede stanno affiancate. Aggiungi l'indirizzo del caso studio perché sia cliccabile nel PDF.
+
+= Experience
+Esperienza
+
+= For each role: product, platform, team you worked with, and one or two outcomes. Name research methods you actually ran — interviews, usability tests, card sorts — rather than a generic "user-centred design".
+Per ogni ruolo: prodotto, piattaforma, team e uno o due risultati. Nomina i metodi di ricerca che hai davvero usato — interviste, test di usabilità, card sorting — invece di un generico «design centrato sull'utente».
+
+= Figma, prototyping, design systems, user research, accessibility (WCAG), basic HTML/CSS. Keep it to what a hiring manager would test you on.
+Figma, prototipazione, design system, ricerca utenti, accessibilità (WCAG), basi di HTML/CSS. Limitati a ciò su cui ti metterebbero alla prova.
+
+= The default pink suits consumer products. Pick the accent closest to your own portfolio so the two feel like a set.
+Il rosa predefinito si adatta ai prodotti consumer. Scegli l'accento più vicino al tuo portfolio, così i due sembrano un insieme.
+
+= Engineering Resume Template, Free (Mechanical, Civil, Electrical) | ResumeElite
+Modello di CV per ingegnere, gratis | ResumeElite
+
+= A free engineering resume template for mechanical, civil and electrical engineers, with a technical-skills rail and engineering projects. Live preview and PDF download.
+Modello di CV gratuito per ingegneri meccanici, civili ed elettrici con barra delle competenze tecniche e progetti di ingegneria. Anteprima e PDF.
+
+= The Engineering resume template
+Il modello di CV Ingegneria
+
+= What should an engineering resume include?
+Cosa deve contenere il CV di un ingegnere?
+
+= Technical skills and software, designs or projects with measurable results, licences such as PE or CEng, relevant standards, and education with any honours or capstone.
+Competenze tecniche e software, progetti con risultati misurabili, abilitazione e iscrizione all'albo, norme di riferimento e formazione con eventuali riconoscimenti o tesi.
+
+= Should engineers use a one-page resume?
+Il CV di un ingegnere deve stare in una pagina?
+
+= One page for graduates and early-career engineers. Two pages is normal once you have several substantial projects to describe.
+Una pagina per neolaureati e inizio carriera. Due sono normali quando hai diversi progetti importanti da descrivere.
+
+= Is this template suitable for software engineers?
+Va bene per sviluppatori software?
+
+= It works, but the Software Engineer and Blueprint templates are designed around code, stack and shipped products.
+Funziona, ma i modelli Sviluppatore software e Blueprint sono pensati per codice, stack e prodotti rilasciati.
+
+= For engineers who build physical things. A bold condensed name, a safety-yellow title label, hazard-stripe section markers and a dark rail for <1>Technical Skills</1>, software and certifications.
+Per ingegneri che costruiscono cose fisiche. Nome condensato e deciso, etichetta del ruolo in giallo sicurezza, segni di sezione a strisce e una barra scura per <1>Competenze tecniche</1>, software e certificazioni.
+
+= Mechanical, civil, electrical, manufacturing engineers
+Ingegneri meccanici, civili, elettrici, di produzione
+
+= Full-width header, dark left rail
+Testata a tutta larghezza, barra scura a sinistra
+
+= Real text; Simple for large-employer portals
+Testo reale; Semplice per i portali delle grandi aziende
+
+= Engineering managers read for evidence
+I responsabili tecnici cercano prove
+
+= What did you design, under what constraints, and how do we know it worked? Every entry should answer at least two of those.
+Cosa hai progettato, con quali vincoli, e come sappiamo che ha funzionato? Ogni voce dovrebbe rispondere ad almeno due di queste domande.
+
+= Designed drive assemblies for a 40,000-unit production run; FEA-led redesign cut bracket weight 18% with no change to fatigue life.
+Progettati gruppi di trasmissione per una produzione di 40.000 unità; redesign con analisi FEM e peso della staffa ridotto del 18% a parità di vita a fatica.
+
+= Technical skills rail
+La barra delle competenze tecniche
+
+= Group by type: CAD (SolidWorks, CATIA, AutoCAD, Revit), analysis (ANSYS, MATLAB), manufacturing (GD&T, DFM, lean), and codes and standards relevant to your discipline (ASME, Eurocodes, NEC).
+Raggruppa per tipo: CAD (SolidWorks, CATIA, AutoCAD, Revit), analisi (ANSYS, MATLAB), produzione (GD&T, DFM, lean) e norme della tua disciplina (ASME, Eurocodici, NEC).
+
+= Licences and chartership
+Abilitazione e albo
+
+= PE, EIT, CEng or IEng belong in your title line and in certifications. If you are working towards chartership, say so with the expected date.
+Abilitazione e iscrizione all'albo (o PE, CEng all'estero) vanno nella riga del ruolo e tra le certificazioni. Se la stai conseguendo, indicalo con la data prevista.
+
+= Engineering projects
+Progetti di ingegneria
+
+= The Projects section is titled <1>Engineering Projects</1>. Use it for capstone or competition work (Formula Student, robotics) early in your career, and for significant designs later on.
+La sezione Progetti si intitola <1>Progetti di ingegneria</1>. Usala per tesi o competizioni (Formula Student, robotica) all'inizio, e per i progetti più importanti in seguito.
+
+= Lawyer Resume Template, Free (Attorney, Associate) | ResumeElite
+Modello di CV per avvocato, gratis | ResumeElite
+
+= A free, ATS-friendly lawyer resume template in Garamond with employer-first entries, a centred caption and sections for bar admissions. For attorneys and law students.
+Modello di CV gratuito per avvocati, adatto agli ATS, in Garamond, con lo studio in primo piano e una sezione per l'abilitazione. Per avvocati e praticanti.
+
+= The Legal resume template
+Il modello di CV Legale
+
+= Is a one-page resume required for law firms?
+Gli studi legali richiedono un CV di una pagina?
+
+= For law students and junior associates, yes. Senior lawyers often use a two-page resume or a separate deal or case list.
+Per studenti e giovani avvocati è preferibile. I più esperti usano spesso due pagine o un elenco separato di operazioni e casi.
+
+= Where do bar admissions go on a lawyer resume?
+Dove va l'abilitazione forense nel CV?
+
+= Directly under education, or in their own short section. This template's Education and Admissions section is designed to hold both.
+Subito sotto la formazione o in una breve sezione propria. La sezione Formazione e abilitazioni di questo modello contiene entrambe.
+
+= Is this lawyer resume template ATS-friendly?
+Questo modello per avvocati è adatto agli ATS?
+
+= Yes. It is a single column with standard headings, no photo and real text.
+Sì. Una colonna con titoli standard, niente foto e testo reale.
+
+= Law firms read resumes conservatively, so this one is quiet and exact: EB Garamond, a centred caption, ruled section headings, and entries that lead with the firm or court — the convention legal recruiters expect.
+Gli studi legali leggono i CV con occhio conservatore, quindi questo è discreto e preciso: EB Garamond, testata centrata, titoli con filetto e voci che partono dallo studio o dal tribunale, come si aspettano i selezionatori del settore.
+
+= Associates, attorneys, clerks, law students
+Avvocati, associate, praticanti, studenti di giurisprudenza
+
+= Single column, employer first
+Una colonna, prima il datore di lavoro
+
+= One page for students and juniors
+Una pagina per studenti e junior
+
+= ATS-safe, no photo
+Sicuro per gli ATS, senza foto
+
+= Conventions that matter
+Le convenzioni che contano
+
+= <1>Employer first.</1> The firm, court or agency, then your title in italics.
+<1>Prima lo studio.</1> Studio, tribunale o ente, poi il tuo ruolo in corsivo.
+
+= <1>Education near the top</1> for students and juniors, with journal, moot court and honours. The section is titled <2>Education & Admissions</2> so bar admission sits with your JD.
+<1>Formazione in alto</1> per studenti e junior, con riviste giuridiche, processi simulati e riconoscimenti. La sezione si intitola <2>Formazione e abilitazioni</2>, così l'abilitazione sta accanto alla laurea.
+
+= <1>No photo, no colour blocks.</1> The accent is a muted gold used only for rules.
+<1>Niente foto, niente blocchi di colore.</1> L'accento è un oro spento usato solo nei filetti.
+
+= Describing legal work
+Descrivere il lavoro legale
+
+= Say what kind of matters, your role, and the scale:
+Indica il tipo di pratiche, il tuo ruolo e la dimensione:
+
+= Drafted and negotiated purchase agreements on 20+ M&A transactions from $5M to $400M; led due diligence teams of up to six associates.
+Redatti e negoziati contratti di acquisizione in oltre 20 operazioni M&A da 5 a 400 mln $; guidati team di due diligence fino a sei associate.
+
+= Litigators: motions drafted, depositions taken, trials or arbitrations supported, and outcomes where they are public.
+Contenzioso: atti redatti, testimonianze raccolte, processi o arbitrati seguiti e gli esiti, quando sono pubblici.
+
+= Bar admissions
+Abilitazioni forensi
+
+= List each jurisdiction and year: "Admitted, New York (2023); Massachusetts (2024)". Pending admission is fine to include with the exam date.
+Indica ogni giurisdizione con l'anno: «Abilitata, New York (2023); Massachusetts (2024)». Un'abilitazione in corso si può indicare con la data dell'esame.
+
+= Law students
+Studenti di giurisprudenza
+
+= Summer associate roles, clerkships, clinics and journal work go in Legal Experience. Grades and class rank go with education if they help you.
+Tirocini estivi, stage presso uffici giudiziari, cliniche legali e riviste vanno in Esperienza legale. Voti e graduatoria vanno con la formazione, se ti aiutano.
+
+= Hospitality Resume Template, Free (Hotel, Restaurant) | ResumeElite
+Modello di CV per hotel e ristorazione, gratis | ResumeElite
+
+= A free hospitality resume template for hotel, restaurant and front-of-house roles, with an elegant serif header and a guest-service skills rail. PDF download.
+Modello di CV gratuito per hotel, ristoranti e accoglienza, con elegante testata con grazie e barra delle competenze di servizio. Download in PDF.
+
+= The Hospitality resume template
+Il modello di CV Hotel e ristorazione
+
+= What should a hospitality resume include?
+Cosa deve contenere un CV per hotel e ristorazione?
+
+= Guest-facing experience with measurable results such as review scores or upsell revenue, the property and POS systems you know, languages, and any food safety or licensing certificates.
+Esperienza a contatto con gli ospiti con risultati misurabili come recensioni o vendite aggiuntive, i gestionali e i sistemi di cassa che conosci, le lingue e attestati come HACCP.
+
+= Should I add a photo to a hotel resume?
+Metto la foto in un CV per hotel?
+
+= In much of Europe, the Middle East and Asia a professional photo is normal. In the US, UK and Canada leave it off.
+In gran parte d'Europa, Medio Oriente e Asia una foto professionale è normale. Negli Stati Uniti, nel Regno Unito e in Canada omettila.
+
+= Can I use this template for restaurant jobs?
+Va bene per lavorare in un ristorante?
+
+= Yes. It suits front-of-house, sommelier, restaurant manager and events roles equally well.
+Sì. È adatto a sala, sommelier, responsabili di ristorante ed eventi.
+
+= Designed like a good hotel menu: an italic serif name, a quiet sand-coloured side rail, and plenty of white space. It suits front office, guest relations, food and beverage, and events.
+Disegnato come il menu di un buon hotel: nome in corsivo con grazie, barra laterale discreta color sabbia e molto spazio bianco. Adatto a ricevimento, guest relation, food and beverage ed eventi.
+
+= Hotels, restaurants, front office, events, concierge
+Hotel, ristoranti, ricevimento, eventi, concierge
+
+= Centred header, right side rail
+Testata centrata, barra laterale destra
+
+= What hospitality managers look for
+Cosa cercano i responsabili nell'ospitalità
+
+= Presentation, reliability and guest outcomes. The design handles presentation; your content needs to cover the other two.
+Presentazione, affidabilità e risultati con gli ospiti. Alla presentazione pensa la grafica; i contenuti devono coprire le altre due.
+
+= Guest outcomes you can quote
+Risultati che puoi citare
+
+= Review scores, mystery-shopper results, upsell revenue, repeat-guest rate, covers per night, events delivered:
+Punteggi delle recensioni, cliente misterioso, vendite aggiuntive, ospiti che tornano, coperti per sera, eventi realizzati:
+
+= Raised the property's review score from 8.6 to 9.3 by redesigning the arrival experience and training 22 front-desk staff.
+Punteggio delle recensioni salito da 8,6 a 9,3 riprogettando l'accoglienza e formando 22 addetti al ricevimento.
+
+= Systems
+Sistemi
+
+= Opera, Mews, Cloudbeds, Micros, Toast, SevenRooms — property and point-of-sale systems are a real filter for supervisor roles.
+Opera, Mews, Cloudbeds, Micros, Toast, SevenRooms: i gestionali e i sistemi di cassa sono un vero filtro per i ruoli di supervisione.
+
+= International hotels hire on languages. They sit in the rail with a level indicator; keep the levels honest.
+Gli hotel internazionali assumono in base alle lingue. Stanno nella barra con un indicatore di livello: sii onesto.
+
+= Photo
+Foto
+
+= Hospitality is one of the sectors where a professional photo is common outside the US and UK. Use a plain background and the uniform-level smartness of the role.
+L'ospitalità è uno dei settori in cui la foto professionale è comune fuori da Stati Uniti e Regno Unito. Usa uno sfondo semplice e la cura d'abbigliamento richiesta dal ruolo.
+
+= Entry Level Resume Template, Free (First Job) | ResumeElite
+Modello di CV primo impiego, gratis | ResumeElite
+
+= A free entry-level resume template for a first job: education, internships and projects lead, with friendly numbered sections. Edit online, download a PDF.
+Modello di CV gratuito per il primo lavoro: formazione, stage e progetti in testa, con sezioni numerate e amichevoli. Compila online, scarica il PDF.
+
+= The Entry Level resume template
+Il modello di CV Primo impiego
+
+= What do I put on a resume with no experience?
+Cosa metto in un CV senza esperienza?
+
+= Education, projects, internships, part-time jobs, volunteering and societies, each described with a concrete result. A short profile at the top explains what you are looking for.
+Formazione, progetti, stage, lavori part-time, volontariato e associazioni, ognuno con un risultato concreto. Un breve profilo in cima spiega cosa cerchi.
+
+= Should an entry-level resume be one page?
+Il primo CV deve stare in una pagina?
+
+= Yes. One tight page reads as good judgement; two thin pages read as padding.
+Sì. Una pagina densa dimostra buon giudizio; due pagine scarne sembrano riempitivo.
+
+= Should I include part-time jobs?
+Inserisco i lavori part-time?
+
+= Yes, briefly. They show reliability and customer skills, but should not take more space than your education or projects.
+Sì, in breve. Mostrano affidabilità e capacità con i clienti, ma non devono occupare più spazio di formazione o progetti.
+
+= For your first real job. Education, internships and projects are pulled to the top automatically, sections are numbered with small badges, and a soft card header keeps the page warm without looking young.
+Per il tuo primo vero lavoro. Formazione, stage e progetti salgono in cima da soli, le sezioni sono numerate con piccoli distintivi e una testata morbida rende la pagina calda senza farla sembrare infantile.
+
+= Graduates, school leavers, first jobs
+Neolaureati, diplomati, primi lavori
+
+= Single column, education and projects first
+Una colonna, prima formazione e progetti
+
+= You have more material than you think
+Hai più materiale di quanto pensi
+
+= Coursework, group projects, part-time work, volunteering, societies, competitions. The problem is usually that it is described too vaguely to count.
+Esami, lavori di gruppo, part-time, volontariato, associazioni, concorsi. Di solito il problema è che sono descritti in modo troppo vago per contare.
+
+= Weak: Member of the marketing society.
+Debole: Membro dell'associazione di marketing.
+
+= Strong: Ran social media for the 400-member marketing society; grew Instagram followers from 900 to 2,600 in one year.
+Forte: Gestiti i social di un'associazione di marketing da 400 iscritti; follower su Instagram da 900 a 2.600 in un anno.
+
+= The order this template uses
+L'ordine usato da questo modello
+
+= <1>Profile</1> — two lines: what you studied, what you want to do, one strength.
+<1>Profilo</1> — due righe: cosa hai studiato, cosa vuoi fare, un punto di forza.
+
+= <1>Education</1> — degree, institution, dates, relevant modules, grade if strong.
+<1>Formazione</1> — titolo, istituto, date, esami pertinenti, voto se alto.
+
+= <1>Internships</1> and <2>Projects</2> — described like jobs.
+<1>Stage</1> e <2>Progetti</2> — descritti come lavori.
+
+= <1>Experience</1> — part-time work, briefly.
+<1>Esperienza</1> — part-time, in breve.
+
+= <1>Skills</1> and languages.
+<1>Competenze</1> e lingue.
+
+= Once you have a year of real work, switch experience above education in the section order.
+Dopo un anno di lavoro vero, sposta l'esperienza sopra la formazione nell'ordine delle sezioni.
+
+= Specific and checkable: Excel (pivot tables, VLOOKUP), Canva, Python basics, a second language. Leave out "hard-working" and "team player".
+Precise e verificabili: Excel (tabelle pivot, CERCA.VERT), Canva, basi di Python, una seconda lingua. Lascia fuori «gran lavoratore» e «spirito di squadra».
+
+= Administrative Assistant Resume Template, Free | ResumeElite
+Modello di CV per assistente amministrativo, gratis | ResumeElite
+
+= A free administrative and executive assistant resume template with a folder-tab header and a checkbox skills grid. ATS-friendly, live preview, PDF download.
+Modello di CV gratuito per assistenti amministrativi e di direzione, con testata a cartella e griglia di competenze a caselle. Adatto agli ATS, PDF.
+
+= The Admin Assistant resume template
+Il modello di CV Assistente amministrativo
+
+= What skills should an administrative assistant list?
+Quali competenze deve elencare un assistente amministrativo?
+
+= Microsoft 365 or Google Workspace, calendar and travel management, minute-taking, expense and invoicing systems, CRM use, and clear written communication.
+Microsoft 365 o Google Workspace, gestione di agenda e viaggi, verbali, sistemi per note spese e fatturazione, uso di un CRM e comunicazione scritta chiara.
+
+= Is this executive assistant template ATS-friendly?
+Questo modello è adatto agli ATS?
+
+= Yes. It is a single column with standard section names and real text.
+Sì. Una colonna con nomi di sezione standard e testo reale.
+
+= How do I make an admin resume stand out?
+Come faccio risaltare un CV amministrativo?
+
+= Quantify the support you gave and add one example of judgement, such as a process you improved or a crisis you handled.
+Misura il supporto che hai dato e aggiungi un esempio di giudizio, come un processo migliorato o un'emergenza gestita.
+
+= Organised-looking because the job is about being organised. A folder-tab header, a checklist-style <1>Office & Software Skills</1> grid, and a single column that parses cleanly in any portal.
+Sembra ordinato perché il lavoro consiste nell'esserlo. Testata a linguetta di cartella, griglia <1>Competenze d'ufficio e software</1> in stile checklist e una sola colonna che si legge bene in ogni portale.
+
+= Executive, administrative and office assistants
+Assistenti di direzione, amministrativi e d'ufficio
+
+= Single column, skills grid
+Una colonna, griglia di competenze
+
+= Who you supported, and how much
+Chi hai supportato, e quanto
+
+= The scale of support is the headline. Who (CEO, a team of 40, three partners), what (calendar, travel, board packs, expenses), and how complex:
+La dimensione del supporto è il titolo. Chi (l'AD, un team di 40 persone, tre soci), cosa (agenda, viaggi, materiali per il consiglio, note spese) e con quale complessità:
+
+= Manage calendar, international travel and quarterly board materials for the CEO; coordinate 30+ meetings a week across four time zones.
+Gestisco agenda, viaggi internazionali e materiali trimestrali del consiglio per l'AD; coordino oltre 30 riunioni a settimana su quattro fusi orari.
+
+= Show judgement, not just tasks
+Mostra giudizio, non solo compiti
+
+= Executive assistants are trusted with priorities. One line about a decision you made or a problem you prevented sets you apart:
+A un assistente di direzione si affidano le priorità. Una riga su una decisione presa o un problema evitato ti distingue:
+
+= Rebuilt the meeting-request process, cutting the CEO's weekly meeting load by 20%.
+Riorganizzato il processo di richiesta delle riunioni, riducendo del 20% il carico settimanale dell'AD.
+
+= The skills grid
+La griglia delle competenze
+
+= Microsoft 365 (Outlook, Excel, PowerPoint), Google Workspace, calendar and travel tools, expense systems (Concur, Expensify), minute-taking, CRM. The checkbox grid reads quickly — list ten at most.
+Microsoft 365 (Outlook, Excel, PowerPoint), Google Workspace, strumenti per agenda e viaggi, note spese (Concur, Expensify), verbali, CRM. La griglia si legge in fretta: al massimo dieci voci.
+
+= Typing speed and certifications
+Velocità di battitura e certificazioni
+
+= Include typing speed only if the posting asks. Certifications such as CAP or a Microsoft Office Specialist belong in Certifications.
+Indica la velocità di battitura solo se l'annuncio la chiede. Certificazioni come ICDL o Microsoft Office Specialist vanno in Certificazioni.
+
+= Simple Resume Template, Free and ATS-Friendly | ResumeElite
+Modello di CV semplice, gratis e per ATS | ResumeElite
+
+= A free simple resume template: centred name, hairline rules and one column that any applicant tracking system reads. Edit online and download a PDF, no signup.
+Modello di CV semplice e gratuito: nome centrato, filetti sottili e una colonna che ogni ATS legge. Compila online, scarica il PDF, senza registrazione.
+
+= The Simple resume template
+Il modello di CV Semplice
+
+= What is the best simple resume template?
+Qual è il miglior modello di CV semplice?
+
+= One with a single column, standard section headings (Experience, Education, Skills) and no text inside images or tables. This template follows all three, which is why it reads correctly in applicant tracking systems.
+Uno a una colonna, con titoli standard (Esperienza, Formazione, Competenze) e senza testo in immagini o tabelle. Questo rispetta tutti e tre i punti, per questo viene letto correttamente dai software.
+
+= Is a simple resume better than a creative one?
+È meglio un CV semplice o uno creativo?
+
+= For most jobs, yes: it is faster to scan and parses reliably. A creative layout helps mainly in design, marketing and other roles where the resume itself shows your taste.
+Per quasi tutti i lavori quello semplice: si scorre più in fretta e si legge in modo affidabile. Un layout creativo aiuta soprattutto in design, marketing e ruoli in cui il CV mostra il tuo gusto.
+
+= Should a simple resume have a photo?
+Un CV semplice deve avere la foto?
+
+= Not in the US, UK, Canada or Australia. This template has no photo slot; if you apply in a country that expects one, Classic and Professional have a photo header.
+Non negli Stati Uniti, nel Regno Unito, in Canada o in Australia. Questo modello non ha spazio per la foto; se ti candidi dove è attesa, Classico e Professionale la prevedono in testata.
+
+= Can I download this simple resume template as a PDF?
+Posso scaricarlo in PDF?
+
+= Yes. Fill it in online and download a PDF with real, selectable text. It is free, with no account and no watermark.
+Sì. Compilalo online e scarica un PDF con testo reale e selezionabile. È gratis, senza account e senza filigrana.
+
+= A resume with nothing in it that is not information. Your name is centred, sections are separated by a hairline rule, and everything runs in one column from top to bottom. No photo, no icons, no sidebar.
+Un CV in cui tutto è informazione. Nome centrato, sezioni separate da un filetto sottile e tutto in una colonna dall'alto in basso. Niente foto, niente icone, niente barra laterale.
+
+= Any job, any industry, online application portals
+Qualsiasi lavoro, qualsiasi settore, portali online
+
+= One column, centred header, ruled sections
+Una colonna, testata centrata, sezioni con filetto
+
+= One page for most people; two for long careers
+Una pagina per quasi tutti; due per lunghe carriere
+
+= Safest choice: single text flow, standard headings
+La scelta più sicura: un flusso di testo, titoli standard
+
+= Why simple works
+Perché la semplicità funziona
+
+= A recruiter spends seconds on the first pass. On a simple layout their eye goes straight down the page: name, title, summary, the most recent job. Nothing competes for attention, so your content does all the work.
+Un recruiter dedica pochi secondi alla prima lettura. Con un layout semplice l'occhio scende dritto: nome, ruolo, profilo, ultimo lavoro. Nulla compete per l'attenzione, quindi fanno tutto i contenuti.
+
+= It is also the layout that survives every system it passes through. Applicant tracking systems, the "upload your resume" box on LinkedIn, a PDF opened on a phone, a page printed in black and white: one column of text in reading order comes through all of them unchanged.
+È anche il layout che sopravvive a ogni sistema. ATS, il riquadro «carica il CV» su LinkedIn, un PDF aperto sul telefono, una pagina stampata in bianco e nero: una colonna di testo in ordine li attraversa tutti intatta.
+
+= What to put in it
+Cosa inserire
+
+= In this order, which is the order a recruiter reads in:
+In quest'ordine, che è quello in cui legge un recruiter:
+
+= <1>Header</1>: name, the job title you want, email, phone, city, LinkedIn.
+<1>Intestazione</1>: nome, ruolo desiderato, email, telefono, città, LinkedIn.
+
+= <1>Professional summary</1>: two or three lines. What you do, for how long, and one result you are proud of.
+<1>Profilo professionale</1>: due o tre righe. Cosa fai, da quanto e un risultato di cui vai fiero.
+
+= <1>Work experience</1>: most recent first. Title, employer, city, dates, then two to five bullets that start with a verb and end with a result.
+<1>Esperienze lavorative</1>: prima la più recente. Ruolo, azienda, città, date, poi da due a cinque punti che iniziano con un verbo e finiscono con un risultato.
+
+= <1>Education</1>: degree, school, year. Move it above experience only if you graduated in the last two years.
+<1>Formazione</1>: titolo, istituto, anno. Mettila sopra l'esperienza solo se ti sei laureato negli ultimi due anni.
+
+= <1>Skills</1>: the ones the job posting asks for, in the posting's own words.
+<1>Competenze</1>: quelle chieste dall'annuncio, con le parole dell'annuncio.
+
+= Languages, certifications and projects go at the end if they help this application.
+Lingue, certificazioni e progetti vanno in fondo, se aiutano questa candidatura.
+
+= When to choose something else
+Quando scegliere altro
+
+= Simple is never the wrong answer, but it can be a missed chance. If you are a designer, a portfolio-led layout says more about you; if you are changing careers, a skills-first layout hides less well-matched job titles. You can switch at any time and your content moves with you.
+Semplice non è mai la risposta sbagliata, ma può essere un'occasione persa. Se sei designer, un layout centrato sul portfolio dice di più; se cambi carriera, uno con le competenze in testa mette meno in evidenza ruoli poco pertinenti. Puoi cambiare quando vuoi e i contenuti ti seguono.
+
+= Functional Resume Template for Career Changers | ResumeElite
+Modello di CV funzionale per cambiare carriera | ResumeElite
+
+= A free functional (skills-based) resume template for career changers and employment gaps: core competencies first, employment history below. Edit online, PDF download.
+Modello di CV funzionale gratuito per chi cambia carriera o ha periodi di inattività: prima le competenze chiave, poi lo storico. Online, download in PDF.
+
+= The Functional resume template
+Il modello di CV Funzionale
+
+= What is a functional resume?
+Cos'è un CV funzionale?
+
+= A resume organised around skills and achievements instead of job-by-job history. The skills come first; employment history follows in a short list.
+Un CV organizzato attorno a competenze e risultati invece che lavoro per lavoro. Prima le competenze, poi lo storico in un breve elenco.
+
+= Are functional resumes ATS-friendly?
+I CV funzionali sono adatti agli ATS?
+
+= The layout is: this template is one column with standard headings. The risk is content, not format. Always include employers, titles and dates, because many systems and recruiters look for them.
+Il layout sì: questo modello ha una colonna e titoli standard. Il rischio è nei contenuti, non nel formato. Includi sempre aziende, ruoli e date, perché molti software e recruiter li cercano.
+
+= When should I use a functional resume?
+Quando usare un CV funzionale?
+
+= When you are changing careers, returning after a gap, or have many short or unrelated jobs. If your recent titles match the job you want, a chronological resume is stronger.
+Quando cambi carriera, rientri dopo una pausa o hai molti lavori brevi o slegati. Se i tuoi ultimi ruoli corrispondono al lavoro che vuoi, è più forte un CV cronologico.
+
+= Can I explain an employment gap on a functional resume?
+Posso spiegare un periodo di inattività?
+
+= Yes. Add the period to Employment History with a short honest label, such as 'Career break: full-time carer' or 'Relocation and retraining', and list any course you took in that time.
+Sì. Aggiungi il periodo allo storico con un'etichetta breve e onesta, come «Pausa lavorativa: assistenza familiare a tempo pieno» o «Trasferimento e riqualificazione», e indica i corsi seguiti.
+
+= A skills-first resume. <1>Core Competencies</1> sit at the top of the page in a two-column checklist, followed by your strengths and achievements; <2>Employment History</2> comes after, kept short. Built for people whose job titles do not tell the story on their own.
+Un CV che parte dalle competenze. Le <1>Competenze chiave</1> stanno in cima in un elenco a due colonne, seguite da punti di forza e risultati; lo <2>Storico lavorativo</2> viene dopo, in breve. Per chi ha ruoli che da soli non raccontano la storia.
+
+= Career changers, gaps in employment, returners, freelancers
+Cambi di carriera, periodi vuoti, rientri, freelance
+
+= Competencies and achievements first, jobs below
+Prima competenze e risultati, sotto i lavori
+
+= Single column with standard headings; still list every job
+Una colonna con titoli standard; elenca comunque ogni lavoro
+
+= Who a functional resume is for
+Per chi è un CV funzionale
+
+= A reverse-chronological resume makes your latest job title the headline. That is a problem when the title is the wrong one: a teacher applying for instructional design, a parent returning after five years, a soldier moving into logistics management. A functional resume puts what you can do first and lets the job history support it.
+Un CV cronologico trasforma l'ultimo ruolo nel titolo principale. È un problema quando il ruolo è quello sbagliato: un insegnante che si candida come instructional designer, un genitore che rientra dopo cinque anni, un militare che passa alla logistica. Il CV funzionale mette prima ciò che sai fare e lascia che lo storico lo sostenga.
+
+= How to fill it in
+Come compilarlo
+
+= <1>Core Competencies.</1> Six to nine skills, taken from the job posting you are applying to. "Stakeholder communication" beats "good communicator".
+<1>Competenze chiave.</1> Da sei a nove, prese dall'annuncio. «Comunicazione con gli stakeholder» batte «buon comunicatore».
+
+= <1>Achievements.</1> This is the section that makes a functional resume credible. Group two or three results under each competency, wherever you earned them:
+<1>Risultati.</1> È la sezione che rende credibile un CV funzionale. Raggruppa due o tre risultati per competenza, ovunque li abbia ottenuti:
+
+= Training design: built a 6-week onboarding course for 40 new staff; time to full productivity fell from 10 weeks to 7.
+Progettazione formativa: corso di inserimento di 6 settimane per 40 nuovi assunti; tempo per la piena produttività da 10 a 7 settimane.
+
+= Budgeting: managed a $120,000 department budget and closed two years under plan.
+Budget: gestiti 120.000 $ di budget di reparto, con due anni chiusi sotto il preventivo.
+
+= <1>Employment History.</1> Every job, with employer, title and dates. Keep each one to a line or two. Leaving jobs out is what gave functional resumes a bad name; recruiters read missing dates as something to hide.
+<1>Storico lavorativo.</1> Ogni lavoro, con azienda, ruolo e date. Una o due righe ciascuno. È l'omissione dei lavori ad aver dato cattiva fama ai CV funzionali: i recruiter leggono le date mancanti come qualcosa da nascondere.
+
+= Many recruiters prefer chronological resumes because they can see what you did when. A functional resume is the right tool when chronology works against you, not a default. A useful middle ground: keep this layout but write two good bullets under each recent job, so the history carries weight too.
+Molti recruiter preferiscono i CV cronologici perché vedono cosa hai fatto e quando. Il funzionale è lo strumento giusto quando la cronologia gioca contro di te, non la scelta standard. Una via di mezzo: tieni questo layout ma scrivi due buoni punti sotto ogni lavoro recente, così anche lo storico ha peso.
+
+= Chronological Resume Template, Free | ResumeElite
+Modello di CV cronologico, gratis | ResumeElite
+
+= A free reverse-chronological resume template with dates in a left column and a timeline connector on every entry. The format recruiters prefer. Edit online, download PDF.
+Modello di CV in ordine cronologico inverso, gratuito, con date a sinistra e una linea che collega ogni voce. Il formato preferito dai recruiter. PDF.
+
+= The Chronological resume template
+Il modello di CV Cronologico
+
+= What is a reverse-chronological resume?
+Cos'è un CV in ordine cronologico inverso?
+
+= A resume that lists your work experience starting with the current or most recent job and moving backwards. It is the most common format and the one most recruiters prefer.
+Un CV che elenca le esperienze partendo dal lavoro attuale o più recente e andando indietro. È il formato più comune e quello preferito dalla maggior parte dei recruiter.
+
+= Is a chronological resume ATS-friendly?
+Il CV cronologico è adatto agli ATS?
+
+= Yes. This template is one column with real text, standard headings and dates in a consistent format, which is what applicant tracking systems read best.
+Sì. Questo modello ha una colonna con testo reale, titoli standard e date in formato coerente: ciò che i software leggono meglio.
+
+= How far back should a chronological resume go?
+Quanto indietro deve andare un CV cronologico?
+
+= Usually ten to fifteen years. Older roles can be cut or summarised in one line unless they are directly relevant to the job.
+Di solito da dieci a quindici anni. I ruoli più vecchi si tolgono o si riassumono in una riga, a meno che siano direttamente pertinenti.
+
+= Should education go before experience?
+La formazione va prima dell'esperienza?
+
+= Only if you graduated within the last two years or the job asks for a specific degree. Otherwise experience goes first.
+Solo se ti sei laureato negli ultimi due anni o il lavoro richiede un titolo preciso. Altrimenti prima l'esperienza.
+
+= The format most recruiters expect: your most recent job first, then back in time. Dates sit in their own left column and a dotted connector joins each entry, so progression is visible before anyone reads a word.
+Il formato che si aspetta la maggior parte dei recruiter: prima l'ultimo lavoro, poi indietro nel tempo. Le date stanno in una colonna a sinistra e un connettore punteggiato unisce le voci, così la progressione si vede prima di leggere una parola.
+
+= Steady career progression in one field
+Carriera in progressione costante in un settore
+
+= Single column, date column on the left, timeline dots
+Una colonna, date a sinistra, punti della timeline
+
+= One page; two after about ten years
+Una pagina; due dopo circa dieci anni
+
+= Real text in reading order; standard headings
+Testo reale in ordine di lettura; titoli standard
+
+= Why recruiters like chronological resumes
+Perché i recruiter amano i CV cronologici
+
+= They answer the recruiter's first three questions immediately: what are you doing now, how long have you done it, and is your career moving upward. The left-hand date column in this template makes the third one visible at a glance: promotions read as a staircase.
+Rispondono subito alle prime tre domande: cosa fai ora, da quanto, e la tua carriera sta salendo? La colonna delle date a sinistra rende visibile la terza a colpo d'occhio: le promozioni si leggono come una scala.
+
+= Writing each entry
+Scrivere ogni voce
+
+= Title, employer, city and dates on the first lines. Then two to five bullets, most impressive first:
+Ruolo, azienda, città e date nelle prime righe. Poi da due a cinque punti, prima il più notevole:
+
+= Promoted from analyst to senior analyst in 18 months, ahead of the usual three years.
+Promozione da analista a senior analyst in 18 mesi, contro i tre anni abituali.
+
+= Rebuilt the monthly reporting pack; preparation time fell from four days to one.
+Rifatta la reportistica mensile; preparazione ridotta da quattro giorni a uno.
+
+= Give recent jobs more bullets than older ones. Anything more than ten to fifteen years back can shrink to a single line, or go.
+Dai più punti ai lavori recenti che ai vecchi. Tutto ciò che ha più di dieci-quindici anni può ridursi a una riga o sparire.
+
+= Dates
+Date
+
+= Use month and year ("Mar 2021 - Present") for recent roles. Years alone are fine for jobs over five years ago. If you held two roles at one employer, list the employer once and both titles under it with their own dates; it shows the promotion.
+Usa mese e anno («Mar 2021 - Oggi») per i ruoli recenti. Bastano gli anni per i lavori di oltre cinque anni fa. Se hai avuto due ruoli nella stessa azienda, indicala una volta con entrambi i ruoli e le rispettive date: così si vede la promozione.
+
+= When chronological is not the right choice
+Quando il cronologico non è la scelta giusta
+
+= If your last few titles do not match the job you want, or there is a long gap at the top of the page, look at the Functional template. If you have no work history yet, Entry Level and Student put education first.
+Se gli ultimi ruoli non corrispondono al lavoro che vuoi, o c'è un lungo vuoto in cima, guarda il modello Funzionale. Se non hai ancora esperienze, Primo impiego e Studente mettono prima la formazione.
+
+= Federal Resume Template (USAJOBS), Free | ResumeElite
+Modello di CV federale USA (USAJOBS), gratis | ResumeElite
+
+= A free federal resume template for USAJOBS and government jobs: labelled personal details, boxed sections and room for the details federal HR checks. Edit online, PDF.
+Modello di CV federale gratuito per USAJOBS e impieghi pubblici negli USA: dati etichettati, sezioni riquadrate e spazio per i dettagli richiesti. PDF.
+
+= Federal Style resume template
+Modello di CV in stile federale
+
+= The Federal resume template
+Il modello di CV federale
+
+= What is a federal resume?
+Cos'è un CV federale?
+
+= A resume for US government jobs. It includes more detail than a private-sector resume, such as hours per week and month-and-year dates for each job, so HR can confirm you meet the announcement's qualifications.
+Un CV per impieghi nel governo degli Stati Uniti. Contiene più dettagli di uno per il settore privato, come le ore settimanali e le date con mese e anno per ogni lavoro, per verificare che tu soddisfi i requisiti del bando.
+
+= How long can a federal resume be?
+Quanto può essere lungo un CV federale?
+
+= Two pages. Since September 2025, USAJOBS accepts only resumes of two pages or less for federal job announcements. Check each announcement's 'How to apply' section for anything else it requires.
+Due pagine. Da settembre 2025 USAJOBS accetta solo CV di due pagine al massimo per gli annunci federali. Controlla in ogni annuncio la sezione «How to apply» per altri requisiti.
+
+= Can I use this template for USAJOBS?
+Posso usarlo per USAJOBS?
+
+= Yes. Download it as a PDF and upload it to your USAJOBS profile. The text is real and selectable, which the system needs.
+Sì. Scaricalo in PDF e caricalo nel tuo profilo USAJOBS. Il testo è reale e selezionabile, come richiede il sistema.
+
+= Do I need to include hours per week?
+Devo indicare le ore settimanali?
+
+= Yes, for each job. It is how HR calculates whether you have the required length of specialized experience, and missing hours can make an application ineligible.
+Sì, per ogni lavoro. Servono a calcolare se hai la durata richiesta di esperienza specializzata, e la loro assenza può rendere la candidatura non ammissibile.
+
+= A government-style resume: no photo, a boxed block of labelled personal details under your name, and clearly separated sections with heavy headings. It is designed for the extra detail federal and public-sector applications ask for.
+Un CV in stile governativo: niente foto, un riquadro di dati personali etichettati sotto il nome e sezioni ben separate con titoli marcati. Pensato per i dettagli in più che chiedono le candidature federali e pubbliche.
+
+= US federal jobs (USAJOBS), state and public-sector roles
+Impieghi federali USA (USAJOBS), statali e pubblici
+
+= Labelled contact block, single column, boxed headings
+Riquadro contatti etichettato, una colonna, titoli riquadrati
+
+= Two pages maximum on USAJOBS since September 2025
+Massimo due pagine su USAJOBS da settembre 2025
+
+= Plain text in one column, no graphics, no photo
+Testo semplice in una colonna, niente grafica né foto
+
+= How a federal resume differs
+In cosa è diverso un CV federale
+
+= Federal HR specialists check your resume against the qualifications in the job announcement, line by line. If a requirement is not visibly on the page, it does not count, however obvious it is from your job title. So a federal resume is more explicit than a private-sector one.
+Gli specialisti federali confrontano il CV con i requisiti dell'annuncio, riga per riga. Se un requisito non è visibile sulla pagina non conta, per quanto ovvio dal ruolo. Per questo un CV federale è più esplicito di uno per il settore privato.
+
+= For each job, include:
+Per ogni lavoro indica:
+
+= Job title, series and grade (if federal) e.g. Program Analyst, GS-0343-11 Employer and city, state Start and end dates month and year Hours per week e.g. 40
+Ruolo, serie e livello (se federale) es. Program Analyst, GS-0343-11 Datore di lavoro, città e Stato Date di inizio e fine mese e anno Ore settimanali es. 40
+
+= Then describe the duties and results that match the announcement's <1>specialized experience</1> paragraph, using its wording where it is true for you.
+Poi descrivi mansioni e risultati che corrispondono al paragrafo <1>specialized experience</1> dell'annuncio, con le sue parole quando sono vere per te.
+
+= Federal resumes used to run four or five pages. Since September 2025, under OPM's Merit Hiring Plan, USAJOBS only accepts resumes of two pages or less, so the detail has to be precise rather than long. Always check the "How to apply" section of the announcement you are applying to, as requirements vary.
+I CV federali arrivavano a quattro o cinque pagine. Da settembre 2025, con il Merit Hiring Plan dell'OPM, USAJOBS accetta solo CV di due pagine al massimo: i dettagli devono essere precisi, non lunghi. Controlla sempre la sezione «How to apply» dell'annuncio, perché i requisiti variano.
+
+= No photo, no date of birth, no Social Security number. Salary history is not needed for most announcements. Keep references off the resume unless asked.
+Niente foto, niente data di nascita, niente numero di Social Security. Lo storico degli stipendi di solito non serve. Referenze fuori dal CV, a meno che siano richieste.
+
+= State and local government
+Enti statali e locali
+
+= The same habits help: match the posting's language, give dates and hours, and make every required qualification easy to find.
+Aiutano le stesse abitudini: usa il lessico dell'annuncio, indica date e ore e rendi facile da trovare ogni requisito.
+
+= LaTeX Resume Template Look, No Code Needed | ResumeElite
+CV in stile LaTeX senza scrivere codice | ResumeElite
+
+= The classic LaTeX resume look, without writing LaTeX: Times-style serif, dates in the margin and ruled section headings. Edit in your browser and download a PDF free.
+L'aspetto classico di un CV in LaTeX senza scrivere LaTeX: grazie in stile Times, date a margine e titoli con filetto. Compila nel browser, PDF gratis.
+
+= The LaTeX Style resume template
+Il modello di CV Stile LaTeX
+
+= Do I need to know LaTeX to use this template?
+Devo conoscere LaTeX per usarlo?
+
+= No. You fill in a form in your browser and download a PDF. The template reproduces the typographic style of a LaTeX resume without any code.
+No. Compili un modulo nel browser e scarichi il PDF. Il modello riproduce lo stile tipografico di un CV in LaTeX senza alcun codice.
+
+= Is a LaTeX-style resume ATS-friendly?
+Un CV in stile LaTeX è adatto agli ATS?
+
+= This one is: it exports real text in a single column with standard headings. Some LaTeX-compiled PDFs break ligatures or column order; this export does not rely on LaTeX.
+Questo sì: esporta testo reale in una colonna con titoli standard. Alcuni PDF compilati con LaTeX rovinano le legature o l'ordine delle colonne; questa esportazione non usa LaTeX.
+
+= Is this like Jake's resume or the Overleaf templates?
+È come il Jake's resume o i modelli di Overleaf?
+
+= It is in the same tradition: a serif, single-column, information-dense layout. It is an original template, edited in a browser instead of in Overleaf.
+Segue la stessa tradizione: grazie, una colonna, molta informazione in poco spazio. È un modello originale, che si modifica nel browser e non in Overleaf.
+
+= Can I use it for a PhD or faculty application?
+Posso usarlo per un dottorato o un posto accademico?
+
+= Yes, for a short CV. For a long research CV with many publications, the Academic CV template is better suited.
+Sì, per un CV breve. Per un lungo CV di ricerca con molte pubblicazioni è più adatto il modello CV accademico.
+
+= The look of a resume written in LaTeX, with none of the setup. A Times-style serif, dates hung in the left margin and quiet ruled headings, the style familiar from computer science departments and academic CVs. You type into a form; there is no code, no compiler and no Overleaf project.
+L'aspetto di un CV scritto in LaTeX, senza alcuna preparazione. Grazie in stile Times, date nel margine sinistro e titoli discreti con filetto: lo stile noto nei dipartimenti di informatica e nei CV accademici. Compili un modulo: niente codice, niente compilatore, niente progetto Overleaf.
+
+= Computer science, engineering, research, quant and academia
+Informatica, ingegneria, ricerca, finanza quantitativa, università
+
+= Single column, dates in the margin, serif type
+Una colonna, date a margine, carattere con grazie
+
+= One page for industry; longer for academic CVs
+Una pagina per l'azienda; di più per l'università
+
+= Real text in one column; no photo
+Testo reale in una colonna; senza foto
+
+= Why people want the LaTeX look
+Perché piace lo stile LaTeX
+
+= In technical fields the LaTeX resume has become a signal of its own: clean typography, dense but readable, no decoration. Hiring managers in software, research and finance see hundreds of them and read them quickly.
+Nei settori tecnici il CV in LaTeX è diventato un segnale in sé: tipografia pulita, denso ma leggibile, nessuna decorazione. Chi assume in software, ricerca e finanza ne vede centinaia e li legge in fretta.
+
+= Getting that look usually means learning a document class, fixing compile errors and fighting with spacing. This template gives you the same typographic result in a regular editor, with a live preview.
+Per ottenerlo di solito bisogna imparare una classe di documento, correggere errori di compilazione e lottare con gli spazi. Questo modello offre lo stesso risultato in un editor normale, con anteprima dal vivo.
+
+= Filling it in for a technical role
+Compilarlo per un ruolo tecnico
+
+= <1>Education first</1> if you are a student or recent graduate: university, degree, expected graduation, GPA if it is strong, and relevant coursework.
+<1>Prima la formazione</1> se sei studente o neolaureato: ateneo, corso, data prevista di laurea, voto se alto ed esami pertinenti.
+
+= <1>Experience and projects</1> with one-line bullets that lead with a verb and include a number or a technology:
+<1>Esperienza e progetti</1> con punti di una riga che partono da un verbo e contengono un numero o una tecnologia:
+
+= Cut p95 API latency from 480 ms to 120 ms by adding a Redis read-through cache.
+Latenza p95 dell'API ridotta da 480 ms a 120 ms aggiungendo una cache Redis read-through.
+
+= Built a CUDA kernel for sparse attention; 3.1x faster than the PyTorch baseline.
+Sviluppato un kernel CUDA per la sparse attention; 3,1 volte più veloce della versione base in PyTorch.
+
+= <1>Skills</1> as plain lists: languages, frameworks, tools. Skip rating bars; they mean nothing to the reader.
+<1>Competenze</1> come semplici elenchi: linguaggi, framework, strumenti. Niente barre di valutazione: a chi legge non dicono nulla.
+
+= For academic CVs
+Per i CV accademici
+
+= Add Publications, Teaching, Grants and Conferences as sections. The margin date column keeps a long list of entries easy to scan. For a full research CV, the Academic CV template has hanging-indent publication entries.
+Aggiungi come sezioni Pubblicazioni, Didattica, Finanziamenti e Convegni. La colonna delle date a margine mantiene leggibile un lungo elenco. Per un CV di ricerca completo, il modello CV accademico ha pubblicazioni con rientro sporgente.
+

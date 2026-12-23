@@ -1,0 +1,333 @@
+= <1>PDF.</1> Fine everywhere. Send PDF unless asked for .docx.
+<1>PDF.</1> Va bene ovunque. Invia PDF, a meno che chiedano .docx.
+
+= <1>Any standard font.</1> Arial, Calibri, Georgia, Times, Helvetica — all fine.
+<1>Qualsiasi carattere standard.</1> Arial, Calibri, Georgia, Times, Helvetica: tutti a posto.
+
+= <1>Colour.</1> Ignored, harmless.
+<1>Il colore.</1> Ignorato, innocuo.
+
+= <1>A photo.</1> Ignored by the parser. Whether to include one is a <2>regional question</2>, not a technical one.
+<1>La foto.</1> Il software la ignora. Se inserirla è una <2>questione di Paese</2>, non tecnica.
+
+= <1>Two pages.</1> No parser cares.
+<1>Due pagine.</1> A nessun software importa.
+
+= <1>Bullets.</1> Standard bullet or hyphen characters are fine. Only unusual decorative glyphs occasionally mangle.
+<1>I punti elenco.</1> Punti o trattini standard vanno bene. Solo i simboli decorativi insoliti a volte si rovinano.
+
+= Better than any "ATS checker" tool:
+Meglio di qualsiasi «verificatore ATS»:
+
+= Open your exported PDF.
+Apri il PDF esportato.
+
+= Select all, copy.
+Seleziona tutto, copia.
+
+= Paste into a plain text editor — Notepad, TextEdit, anything with no formatting.
+Incolla in un editor di testo semplice: Blocco note, TextEdit, qualsiasi cosa senza formattazione.
+
+= Read it from the top.
+Leggi dall'inizio.
+
+= What you see is approximately what the parser sees. If the reading order is wrong, if your phone number is missing, if two sections have run together, that is a real problem and you have just found it for free.
+Ciò che vedi è più o meno ciò che vede il software. Se l'ordine è sbagliato, se manca il telefono, se due sezioni si sono fuse, è un problema vero e l'hai appena trovato gratis.
+
+= Also check: does your name appear as text? If not, it is in an image.
+Controlla anche: il tuo nome compare come testo? Se no, è in un'immagine.
+
+= Where it is switched on, it is cruder than people imagine: overlap between the requisition text and your resume, plus years of experience, plus sometimes location and education level.
+Quando è attivo, è più rozzo di quanto si immagini: sovrapposizione tra il testo della posizione e il CV, più anni di esperienza, più a volte sede e titolo di studio.
+
+= Which means the sensible response is also crude. Use the posting's own vocabulary for things you genuinely did. If it says "stakeholder management", write that rather than "worked with people across the business". Spell an acronym out once, then use the posting's form.
+Quindi anche la risposta sensata è semplice. Usa il lessico dell'annuncio per ciò che hai fatto davvero. Se dice «gestione degli stakeholder», scrivi quello e non «ho lavorato con persone di tutta l'azienda». Scrivi una volta l'acronimo per esteso, poi usa la forma dell'annuncio.
+
+= What not to do:
+Cosa non fare:
+
+= <1>Keyword lists at the bottom.</1> Obvious to a human, and humans decide.
+<1>Elenchi di parole chiave in fondo.</1> Evidenti per una persona, e decidono le persone.
+
+= <1>White text.</1> Detectable by the same paste test above. This gets people blacklisted, not just rejected.
+<1>Testo bianco.</1> Si scopre con la stessa prova dell'incolla. Porta in lista nera, non solo al rifiuto.
+
+= <1>Claiming tools you have not used.</1> It works until the interview, which is worse than not getting the interview.
+<1>Dichiarare strumenti mai usati.</1> Funziona fino al colloquio, ed è peggio che non ottenerlo.
+
+= There is a fuller method in <1>resume keywords</1>.
+Il metodo completo è in <1>parole chiave nel CV</1>.
+
+= In rough order of impact:
+In ordine approssimativo di impatto:
+
+= <1>Genuinely matching the role.</1> No formatting rescues a real mismatch.
+<1>Corrispondere davvero al ruolo.</1> Nessuna formattazione salva una distanza reale.
+
+= <1>Applying early.</1> Recruiters read from the top of a list that is often sorted by date, and stop when they have enough. Week one beats week three substantially.
+<1>Candidarsi presto.</1> I recruiter leggono dall'alto un elenco spesso ordinato per data e si fermano quando ne hanno abbastanza. La prima settimana batte nettamente la terza.
+
+= <1>A clean, well-ordered document,</1> so nothing is lost in parsing.
+<1>Un documento pulito e ben ordinato,</1> così nella lettura non si perde nulla.
+
+= <1>The posting's vocabulary,</1> for things you actually did.
+<1>Il lessico dell'annuncio,</1> per ciò che hai fatto davvero.
+
+= <1>A referral,</1> which usually skips the queue entirely.
+<1>Una segnalazione,</1> che di solito salta del tutto la coda.
+
+= Formatting is number three, and it is the only one on the list that people spend all their time on.
+La formattazione è al terzo posto, ed è l'unica voce su cui tutti spendono tutto il tempo.
+
+= Keep two versions. A single-column plain layout for portals — see <1>ATS resume templates</1> — and a designed one for when a person opens the file.
+Tieni due versioni. Un layout semplice a una colonna per i portali — vedi i <1>modelli di CV per ATS</1> — e uno curato per quando il file lo apre una persona.
+
+= Because content is stored separately from design in the builder, that is one click rather than two documents to keep in sync.
+Poiché qui i contenuti sono separati dalla grafica, è un clic e non due documenti da tenere allineati.
+
+= Use a layout that parses cleanly
+Usa un layout che si legge senza errori
+
+= Single column, standard headings, real selectable PDF text.
+Una colonna, titoli standard, testo reale e selezionabile nel PDF.
+
+= Open the ATS template
+Apri il modello per ATS
+
+= 17 Common Resume Mistakes and Their Fixes | ResumeElite
+17 errori comuni nel CV e come correggerli | ResumeElite
+
+= The resume mistakes that actually cost interviews, ordered by how much damage they do, with a specific fix for each one and a five-minute pre-send checklist.
+Gli errori nel CV che costano davvero i colloqui, in ordine di danno, con una correzione precisa per ognuno e un controllo di cinque minuti prima dell'invio.
+
+= Common resume mistakes
+Errori comuni nel CV
+
+= What is the biggest mistake on a resume?
+Qual è l'errore più grave in un CV?
+
+= Listing duties instead of results. Almost every weak resume describes what the job involved rather than what the person achieved, and fixing that improves a resume more than any formatting change.
+Elencare mansioni invece di risultati. Quasi ogni CV debole descrive cosa prevedeva il lavoro e non cosa ha ottenuto la persona: correggerlo migliora il CV più di qualsiasi modifica grafica.
+
+= Do typos really matter on a resume?
+I refusi contano davvero?
+
+= A typo in body text is survivable. A typo in your email address, your phone number or the company's name is not, because the first two make you uncontactable and the third looks like carelessness about them specifically.
+Un refuso nel testo è perdonabile. Un refuso nell'email, nel telefono o nel nome dell'azienda no: i primi due ti rendono irraggiungibile, il terzo sembra trascuratezza proprio verso di loro.
+
+= Should I explain an employment gap on my resume?
+Devo spiegare un periodo di inattività?
+
+= State it briefly and factually -- caring responsibilities, study, illness, redundancy and a search. An unexplained gap invites a worse assumption than the truth almost always is.
+Dichiaralo in breve e con i fatti: assistenza familiare, studio, malattia, licenziamento e ricerca. Un vuoto non spiegato fa pensare quasi sempre a qualcosa di peggio della verità.
+
+= Is it a mistake to use a template?
+È un errore usare un modello?
+
+= No. Recruiters do not object to templates; they object to documents where nothing is quantified. A template fixes the spacing so you can spend your attention on the words.
+No. I recruiter non hanno nulla contro i modelli, ma contro i documenti in cui nulla è misurato. Il modello sistema gli spazi, così puoi dedicarti alle parole.
+
+= 1. Duties instead of results
+1. Mansioni invece di risultati
+
+= 2. No numbers anywhere
+2. Nessun numero
+
+= 3. A typo in the contact block
+3. Un refuso nei contatti
+
+= 4. The wrong company name
+4. Il nome dell'azienda sbagliato
+
+= 5. A summary made of adjectives
+5. Un profilo fatto di aggettivi
+
+= 6. Inconsistent dates
+6. Date incoerenti
+
+= 7. Skill rating dots
+7. Pallini per valutare le competenze
+
+= 8. Text inside an image
+8. Testo dentro un'immagine
+
+= 9. Contact details only in the header
+9. Contatti solo nell'intestazione
+
+= 10. A two-column layout for a portal application
+10. Un layout a due colonne per un portale
+
+= 11. A second page of padding
+11. Una seconda pagina di riempitivo
+
+= 12. Nine-point type and no margins
+12. Carattere a nove punti e niente margini
+
+= 13. An unexplained gap
+13. Un vuoto non spiegato
+
+= 14. Every skill you have ever touched
+14. Ogni competenza mai sfiorata
+
+= 16. Sending a Word document with tracked changes or comments
+16. Un documento Word con revisioni o commenti
+
+= 17. An objective statement
+17. Un obiettivo professionale generico
+
+= The five-minute pre-send check
+Il controllo di cinque minuti prima dell'invio
+
+= Ordered by how much damage each one actually does, which is not the order these usually get listed in.
+In ordine di danno reale, che non è l'ordine in cui di solito vengono elencati.
+
+= The one that costs the most, and the most common.
+Quello che costa di più, e il più comune.
+
+= Responsible for managing the company's social media presence.
+Responsabile della gestione della presenza social dell'azienda.
+
+= The reader learned nothing they could not guess from your job title.
+Chi legge non ha imparato nulla che non intuisse già dal titolo del ruolo.
+
+= <1>Fix:</1> what changed, by how much.
+<1>Correzione:</1> cosa è cambiato e di quanto.
+
+= Grew Instagram from 4k to 31k in 14 months by moving to short-form video; became the second-largest source of trial signups.
+Instagram cresciuto da 4.000 a 31.000 in 14 mesi passando ai video brevi; diventato la seconda fonte di iscrizioni di prova.
+
+= Every bullet should survive the question <1>so what?</1> If it does not, cut it or add the outcome. There is a method for this in <2>resume action verbs</2>.
+Ogni punto deve reggere alla domanda <1>e allora?</1> Se non regge, taglialo o aggiungi il risultato. Il metodo è in <2>verbi d'azione per il CV</2>.
+
+= A resume with no figures is a set of claims. One with figures is a record.
+Un CV senza cifre è un insieme di pretese. Uno con le cifre è un resoconto.
+
+= <1>Fix:</1> volume, money, time, people, or percentage change. Confidential? Give the shape — "a seven-figure budget", "a team of eleven", "roughly a third".
+<1>Correzione:</1> volume, denaro, tempo, persone o variazione percentuale. Riservato? Dai l'ordine di grandezza: «un budget a sette cifre», «un team di undici persone», «circa un terzo».
+
+= A typo in a bullet is survivable. A typo in your email or phone number means the company cannot reach you and never finds out why you did not respond.
+Un refuso in un punto è perdonabile. Un refuso in email o telefono significa che l'azienda non può raggiungerti e non saprà mai perché non hai risposto.
+
+= <1>Fix:</1> send yourself an email at the address on the resume, and call the number. Ninety seconds.
+<1>Correzione:</1> manda un'email all'indirizzo scritto nel CV e chiama il numero. Novanta secondi.
+
+= From tailoring the last application. It happens constantly and it is close to fatal — it says you are sending volume and did not read.
+Resta dall'adattamento della candidatura precedente. Succede di continuo ed è quasi fatale: dice che invii in serie e non hai letto.
+
+= <1>Fix:</1> search the document for the previous employer's name before every send.
+<1>Correzione:</1> cerca nel documento il nome dell'azienda precedente prima di ogni invio.
+
+= Motivated, detail-oriented team player with a proven track record.
+Motivato, attento ai dettagli, con spirito di squadra e comprovata esperienza.
+
+= Describes nobody, so it distinguishes you from nobody, and it sits at the most valuable point on the page.
+Non descrive nessuno, quindi non ti distingue da nessuno, e occupa il punto più prezioso della pagina.
+
+= <1>Fix:</1> three lines with a field, a scale and one piece of evidence. Examples in <2>professional summary examples</2>.
+<1>Correzione:</1> tre righe con un settore, una scala e una prova. Esempi negli <2>esempi di profilo professionale</2>.
+
+= <1>Jan 2018 - Mar 2021</1> in one entry and <2>2021-Present</2> in the next. It looks careless, and it makes total experience harder for both a person and a parser to compute.
+<1>Gen 2018 - Mar 2021</1> in una voce e <2>2021-Oggi</2> nella successiva. Sembra trascuratezza e rende più difficile calcolare l'esperienza totale, per una persona e per un software.
+
+= <1>Fix:</1> one format everywhere. <2>2021 - Present</2> is enough unless months matter.
+<1>Correzione:</1> un solo formato ovunque. Basta <2>2021 - Oggi</2>, a meno che i mesi contino.
+
+= Four stars out of five at Excel is unverifiable, and it invites a question you cannot answer well. What is three-out-of-five SQL?
+Quattro stelle su cinque in Excel non sono verificabili e invitano a una domanda a cui non sai rispondere bene. Cos'è un SQL tre su cinque?
+
+= <1>Fix:</1> name the tools. Show the level through what you did with them. No template on this site rates your skills, deliberately.
+<1>Correzione:</1> nomina gli strumenti. Mostra il livello con ciò che ci hai fatto. Nessun modello di questo sito valuta le competenze, di proposito.
+
+= Your name as a logo, a skills chart, a headshot with your title baked in. A parser sees an image and moves on. If your name is only in the image, you are a nameless record.
+Il nome come logo, un grafico delle competenze, un ritratto con la qualifica incorporata. Il software vede un'immagine e prosegue. Se il nome è solo lì, sei una scheda senza nome.
+
+= <1>Fix:</1> never put words in a graphic. Paste your PDF as plain text — if your name is not there, that is why.
+<1>Correzione:</1> mai parole in una grafica. Incolla il PDF come testo semplice: se il nome non c'è, ecco perché.
+
+= Many parsers skip document headers and footers entirely.
+Molti software saltano del tutto intestazioni e piè di pagina.
+
+= <1>Fix:</1> contact details in the body of the page. Every template here already does this.
+<1>Correzione:</1> contatti nel corpo della pagina. Tutti i modelli qui lo fanno già.
+
+= A sidebar next to job history can be read across rather than down, interleaving your skills into your employers. See <1>how ATS works</1> for what that looks like.
+Una barra laterale accanto alle esperienze può essere letta in orizzontale, mescolando competenze e aziende. Vedi <1>come funzionano gli ATS</1> per capire l'effetto.
+
+= <1>Fix:</1> single column for portals. Keep a designed version for humans — switching template keeps your content.
+<1>Correzione:</1> una sola colonna per i portali. Tieni una versione curata per le persone: cambiando modello i contenuti restano.
+
+= Skills lists, hobbies, "references available on request". That is a one-page resume with a formatting problem.
+Elenchi di competenze, hobby, «referenze disponibili su richiesta». È un CV di una pagina con un problema di formattazione.
+
+= <1>Fix:</1> cut to one page, or fill the second with quantified work. See <2>how long should a resume be</2>.
+<1>Correzione:</1> taglia a una pagina o riempi la seconda di lavoro misurato. Vedi <2>quanto deve essere lungo un CV</2>.
+
+= Solving a length problem by shrinking. It reads as trying to hide the length rather than fix it.
+Risolvere la lunghezza rimpicciolendo. Sembra un tentativo di nasconderla invece di sistemarla.
+
+= <1>Fix:</1> cut two words from three bullets. "Successfully", "responsible for", "helped to" and "various" usually get you there.
+<1>Correzione:</1> togli due parole da tre punti. «Con successo», «responsabile di», «contribuito a» e «vari» di solito bastano.
+
+= Silence invites the worst assumption available.
+Il silenzio invita all'ipotesi peggiore.
+
+= <1>Fix:</1> one line, factual. "Career break — full-time caring, 2023-2025." "Redundancy and search, 2024." Nobody minds a stated reason; everybody notices an unstated one.
+<1>Correzione:</1> una riga, con i fatti. «Pausa lavorativa — assistenza familiare a tempo pieno, 2023-2025.» «Licenziamento collettivo e ricerca, 2024.» Un motivo dichiarato non disturba nessuno; uno taciuto lo notano tutti.
+
+= Thirty items in one list forces the reader to guess what you are actually good at, and every entry is an interview question.
+Trenta voci in un elenco costringono a indovinare in cosa sei bravo, e ogni voce è una domanda da colloquio.
+
+= <1>Fix:</1> three or four groups, five or six items each, strongest first, and nothing you would not want to be tested on.
+<1>Correzione:</1> tre o quattro gruppi da cinque o sei voci, prima le più forti, e nulla su cui non vorresti essere messo alla prova.
+
+= 15. A file named <1>resume-final-v3.pdf</1>
+15. Un file chiamato <1>cv-finale-v3.pdf</1>
+
+= That filename is what sits in a recruiter's inbox next to forty others.
+È il nome che resta nella posta del recruiter accanto ad altri quaranta.
+
+= <1>Fix:</1> <2>firstname-lastname-resume.pdf</2>.
+<1>Correzione:</1> <2>nome-cognome-cv.pdf</2>.
+
+= It happens more than you would think, and the comments are sometimes about the employer.
+Succede più di quanto pensi, e a volte i commenti riguardano proprio l'azienda.
+
+= <1>Fix:</1> send PDF. Accept all changes and remove comments first if you drafted in Word.
+<1>Correzione:</1> invia un PDF. Se hai scritto in Word, prima accetta tutte le revisioni ed elimina i commenti.
+
+= Seeking a challenging position in a dynamic organisation where I can grow.
+Cerco una posizione stimolante in un'azienda dinamica in cui crescere.
+
+= It describes what you want, before the reader has decided to care.
+Descrive ciò che vuoi tu, prima che a chi legge interessi.
+
+= <1>Fix:</1> delete it, or replace it with a summary about what you bring.
+<1>Correzione:</1> eliminalo o sostituiscilo con un profilo su ciò che porti.
+
+= Email and phone are correct — test them.
+Email e telefono sono giusti: provali.
+
+= No previous employer's name anywhere it should not be.
+Nessun nome di aziende precedenti dove non deve stare.
+
+= Dates consistent, no unintended gaps or overlaps.
+Date coerenti, nessun vuoto o sovrapposizione involontari.
+
+= Every bullet survives <1>so what?</1>
+Ogni punto regge alla domanda <1>e allora?</1>
+
+= Copy the PDF, paste as plain text, read the order.
+Copia il PDF, incollalo come testo semplice, leggi l'ordine.
+
+= File named <1>firstname-lastname-resume.pdf</1>.
+File chiamato <1>nome-cognome-cv.pdf</1>.
+
+= Five minutes, and it catches everything on this list except the writing itself.
+Cinque minuti, e scopre tutto ciò che è in questo elenco tranne la scrittura stessa.
+
+= Fix them with the page in front of you
+Correggili con la pagina davanti
+
+= Live preview, live page breaks, and a template switch that keeps every word.
+Anteprima dal vivo, interruzioni di pagina visibili e un cambio di modello che conserva ogni parola.
+

@@ -1,0 +1,417 @@
+# Strings app.js and consent.js pass to tr(). One per line; outer spaces matter.
+Clear all resume data?
+Untitled
+Click to edit
+Done
+Present
+Month
+Year
+Bold
+Italic
+Underline
+Link
+Bulleted List
+Numbered List
+Align Left
+Align Center
+AI Suggestions
+ in 
+Signature
+Your
+Name
+Your Name
+Job Title
+Reference
+Award
+Generating...
+Download PDF
+PDF export failed
+Please refresh the page and try again.
+Add your details before downloading. The preview is only an example.
+% complete
+Next: 
+Looks complete. Tailor the summary and skills to each job before you send it.
+Saving…
+Saved in this browser
+Known for turning complex requirements into simple, well-tested solutions that teams and customers rely on.
+Resume completeness
+The preview shows an example. Start typing to make it yours.
+Edit the example
+Example preview
+Live preview
+Position
+Job title
+Employer
+Company name
+City
+City, Country
+Start date
+End date
+Description
+Start typing here...
+Employer, City
+Education
+Degree / Field of study
+School
+University name
+Degree
+School, City
+Proficient
+Skill
+JavaScript
+Level
+Beginner
+Elementary
+Intermediate
+Advanced
+Expert
+Fluent
+Language
+English
+Proficiency
+Native
+Project Name
+My App
+URL / Link
+Technologies
+React, Node.js, PostgreSQL
+What the project does...
+Certification
+AWS Certified
+Issuing Org
+Amazon
+Date
+URL
+credential link
+Intern title
+What you did...
+Internship
+Company
+Activity Name
+Volunteer, Member...
+Organization
+Club, Non-profit...
+Details...
+Activity
+Course Name
+Computer Science 101
+Institution
+Coursera, University...
+Course
+Full Name
+John Smith
+Company X
+Email
+Phone
+Quality
+Problem Solver
+Achievement
+Employee of the Month
+Short description...
+Jan
+Feb
+Mar
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+Nov
+Dec
+Employment
+Skills
+Languages
+Certificates
+Projects
+Internships
+Activities
+Hobbies
+Courses
+References
+Qualities
+Achievements
+Custom
+Custom Section
+Profile
+Professional Summary
+Work Experience
+Certifications
+Interests
+Strengths
+Contact
+Address
+LinkedIn
+Website
+Date of birth
+Place of birth
+Driving licence
+Gender
+Nationality
+Marital status
+Other
+Curriculum Vitae
+Available for projects
+Résumé
+The Professional Record
+Frame 01 — Résumé
+About Myself
+Education and Training
+Language Skills
+Digital and Job-related Skills
+Services
+Selected Work
+About
+Core Competencies
+Employment History
+Clinical Experience
+Licenses & Certifications
+Clinical Skills
+Teaching Profile
+Teaching Experience
+Classroom Skills
+Certification & Licensure
+Key Wins
+Sales Experience
+Sales Skills
+Campaigns
+Marketing Skills
+Analytics Projects
+Tools & Methods
+Product Impact
+Launches
+Professional Experience
+Certifications & Licences
+Service Skills
+Soft Skills
+Project Leadership
+Case Studies
+Technical Skills
+Engineering Projects
+Legal Experience
+Education & Admissions
+Guest Service Skills
+Office & Software Skills
+Registered Nurse, ICU
+ICU nurse with six years of acute-care experience, trusted with ventilated patients and the preceptor for new graduates on a 32-bed unit.
+ICU Registered Nurse
+Cared for 2–3 critical patients per shift; cut central-line infections to zero for 14 months.
+Staff Nurse, Med-Surg
+Led discharge teaching that lowered 30-day readmissions on the unit.
+BSc Nursing
+Critical Care
+Patient Assessment
+IV Therapy
+Registered Nurse Licence
+BLS & ACLS
+Secondary English Teacher
+English teacher with eight years in mixed-ability classrooms; raised GCSE pass rates 18 points through structured feedback and reading programmes.
+Leeds
+UK
+English Teacher
+Teach five classes across Years 9–13; designed the department reading curriculum.
+Teaching Assistant
+Supported SEN learners and ran small-group literacy interventions.
+PGCE Secondary English
+Curriculum Design
+Classroom Management
+Differentiation
+Senior Account Executive
+B2B SaaS seller who builds pipeline as well as closing it. Five years over quota in mid-market and enterprise.
+Closed $3.4M new ARR in 2025 across 41 mid-market accounts.
+Sales Development Rep
+Booked 210 qualified meetings; promoted in 11 months.
+BA Business
+Pipeline Generation
+Negotiation
+Salesforce
+142% of annual quota
+Top performer of 28 AEs in 2025.
+President's Club ×2
+Awarded in 2024 and 2025.
+Growth Marketing Manager
+Full-funnel marketer who pairs brand instinct with experiment discipline. Grew paid acquisition 3× at a flat CAC.
+Milan
+Italy
+Own a $1.2M paid budget across Meta, Google and TikTok.
+Marketing Specialist
+Launched lifecycle email that drove 22% of revenue.
+BA Marketing
+Paid Social
+SEO & Content
+Analytics
+Spring Relaunch Campaign
+Paid social, CRM
+Integrated campaign that lifted trial sign-ups 41% in six weeks.
+Data Analyst
+Analyst who turns messy product data into decisions. SQL-first, comfortable owning a dashboard from query to stakeholder review.
+Toronto
+Canada
+Built the weekly revenue model used by finance and leadership.
+Junior Analyst
+Automated reporting, saving the team ten hours a week.
+BSc Statistics
+SQL
+Python
+Tableau
+Churn Prediction Dashboard
+SQL, Python, Tableau
+Flagged at-risk accounts two months earlier, saving $400K ARR.
+Senior Product Manager
+Product manager for B2B platforms. Ships in small increments, measures everything, and writes the spec people actually read.
+Berlin
+Germany
+Lead a 9-person squad on billing and onboarding.
+Product Manager
+Launched mobile scheduling, now 60% of weekly active use.
+MSc Computer Science
+Discovery
+Roadmapping
+SQL & Analytics
++31% activation
+Rebuilt onboarding around the first key action.
+$2.1M new ARR
+From usage-based pricing launched in Q2.
+Senior Accountant, CPA
+CPA with seven years in audit and corporate accounting. Closes the month in four days and leaves a clean audit trail behind.
+Senior Accountant
+Own the month-end close for three entities and $90M revenue.
+Audit Associate
+Audited manufacturing and retail clients up to $250M revenue.
+BSc Accounting
+GAAP & IFRS
+Month-End Close
+NetSuite
+Certified Public Accountant
+Customer Success Specialist
+Support specialist with a 97% satisfaction score across 9,000+ tickets. Calm on the phone, fast in chat, and good at fixing the cause.
+Handle 60+ chats and calls a day across billing and technical issues.
+Customer Service Associate
+Resolved in-store escalations and trained four new hires.
+Associate Degree, Business
+Zendesk
+De-escalation
+Product Knowledge
+Project Manager, PMP
+PMP-certified project manager delivering infrastructure and software programmes up to $8M, on schedule and on budget.
+Manchester
+Project Manager
+Run four concurrent projects with teams of up to 25.
+Project Coordinator
+Kept 30+ milestones on track across a CRM rollout.
+BEng Civil Engineering
+Agile & Scrum
+Risk Management
+MS Project
+PMP
+UX/UI Designer
+Checkout Redesign
+Case study · Figma
+Cut checkout drop-off 23% through research-led simplification.
+Design System 2.0
+Case study · Tokens
+Unified 4 products on one component library.
+Mechanical Engineer
+Chartered mechanical engineer with eight years in product design and manufacturing, from CAD model to production line.
+London
+Designed drive assemblies for a 40,000-unit production run.
+Graduate Engineer
+Ran FEA studies that cut bracket weight 18%.
+MEng Mechanical Engineering
+SolidWorks
+FEA / ANSYS
+GD&T
+Corporate Associate
+Corporate associate focused on M&A and venture financings, with deal experience from seed rounds to $400M acquisitions.
+New York
+USA
+Drafted and negotiated purchase agreements on 20+ transactions.
+Judicial Law Clerk
+Drafted bench memoranda and opinions for a sitting judge.
+Juris Doctor
+M&A
+Due Diligence
+Contract Drafting
+Front Office Manager
+Hospitality manager from five-star hotels, known for calm service recovery and front desks that guests mention in reviews.
+Nice
+France
+Lead a 22-person team across reception, concierge and reservations.
+Guest Relations Supervisor
+Raised review scores from 8.6 to 9.3.
+BA Hospitality Management
+Guest Relations
+Opera PMS
+Revenue Management
+Business Graduate
+Business graduate with two internships and a final-year project on retail pricing. Quick to learn, organised, and comfortable with data.
+Sales Assistant (part-time)
+Served 150+ customers a day during peak trading.
+BA Business Administration
+Excel
+Research
+Presentation
+Executive Assistant
+Executive assistant to C-level leaders for six years. Runs complex calendars, travel and board packs so nothing slips.
+Executive Assistant to the CEO
+Manage calendar, travel and board materials for the CEO.
+Office Administrator
+Ran office operations for a team of 40.
+Diploma, Business Administration
+Microsoft 365
+Calendar Management
+Minute Taking
+Austin
+Miami
+Product Designer
+Paris
+Creative professional with experience building clear, elegant products and leading cross-functional projects.
+Senior Designer
+Led product design systems and improved user workflows across web and mobile platforms.
+Designer
+Lyon
+Created brand, UX and visual design assets for SaaS and editorial teams.
+BA Visual Design
+Product Design
+Brand Systems
+French
+Portfolio Platform
+Figma, Web
+Designed a modular profile builder.
+UX Strategy
+Design Intern
+Supported research and visual design delivery.
+Design Club Mentor
+Local University
+Mentored students on portfolio projects.
+Photography, typography, travel
+Design Systems Foundations
+Marie Laurent
+Detail-oriented
+Collaborative
+Design Excellence Award
+Recognized for improving onboarding clarity.
+ResumeElite sample resume
+Available portfolio case studies on request.
+Add your <strong>full name</strong>.
+Add the <strong>job title</strong> you are applying for.
+Add an <strong>email address</strong> so employers can reply.
+Add a <strong>phone number</strong>.
+Add your <strong>city</strong>; many employers filter by location.
+Add your <strong>most recent job</strong> under Work Experience.
+Describe a <strong>result</strong> in your latest job, e.g. "cut response time by 30%".
+Write a <strong>2-3 sentence summary</strong> of who you are and what you want.
+Add your <strong>education</strong>.
+List at least <strong>5 skills</strong> that match the job advert.
+Communication
+Project Planning
+Stakeholder Management
+Spanish
+Chicago
+Cookie consent
+Cookies on this site
+Cookie policy
+Reject non-essential
+Accept all
+Your resume never leaves your browser. Separately, we would like to use cookies for advertising and anonymous analytics so the site can stay free. You can change this at any time.

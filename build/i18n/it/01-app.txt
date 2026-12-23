@@ -1,0 +1,1119 @@
+= Clear all resume data?
+Cancellare tutti i dati del CV?
+
+= Untitled
+Senza titolo
+
+= Click to edit
+Clicca per modificare
+
+= Done
+Fatto
+
+= Present
+Oggi
+
+= Month
+Mese
+
+= Year
+Anno
+
+= Italic
+Corsivo
+
+= Underline
+Sottolineato
+
+= Link
+Link
+
+= Bulleted List
+Elenco puntato
+
+= Numbered List
+Elenco numerato
+
+= Align Left
+Allinea a sinistra
+
+= Align Center
+Allinea al centro
+
+= AI Suggestions
+Suggerimenti AI
+
+= in
+in
+
+= Your
+Il tuo
+
+= Job Title
+Professione
+
+= Reference
+Referenza
+
+= Award
+Premio
+
+= Generating...
+Creazione in corso...
+
+= PDF export failed
+Esportazione PDF non riuscita
+
+= Please refresh the page and try again.
+Ricarica la pagina e riprova.
+
+= Add your details before downloading. The preview is only an example.
+Aggiungi i tuoi dati prima di scaricare. L'anteprima è solo un esempio.
+
+= % complete
+% completato
+
+= Next:
+Prossimo passo:
+
+= Looks complete. Tailor the summary and skills to each job before you send it.
+Sembra completo. Adatta profilo e competenze a ogni offerta prima di inviarlo.
+
+= Saving…
+Salvataggio…
+
+= Saved in this browser
+Salvato in questo browser
+
+= Known for turning complex requirements into simple, well-tested solutions that teams and customers rely on.
+Trasforma requisiti complessi in soluzioni semplici e ben collaudate, su cui team e clienti fanno affidamento.
+
+= Resume completeness
+Completezza del CV
+
+= The preview shows an example. Start typing to make it yours.
+L'anteprima mostra un esempio. Inizia a scrivere per farlo tuo.
+
+= Edit the example
+Modifica l'esempio
+
+= Example preview
+Anteprima di esempio
+
+= Position
+Posizione
+
+= Job title
+Ruolo
+
+= Employer
+Datore di lavoro
+
+= Company name
+Nome dell'azienda
+
+= City, Country
+Città, Paese
+
+= Start date
+Data di inizio
+
+= End date
+Data di fine
+
+= Description
+Descrizione
+
+= Start typing here...
+Inizia a scrivere qui...
+
+= Employer, City
+Datore di lavoro, città
+
+= Degree / Field of study
+Titolo / corso di studi
+
+= School
+Istituto
+
+= University name
+Nome dell'università
+
+= Degree
+Titolo di studio
+
+= School, City
+Istituto, città
+
+= Proficient
+Competente
+
+= Skill
+Competenza
+
+= JavaScript
+JavaScript
+
+= Level
+Livello
+
+= Beginner
+Principiante
+
+= Elementary
+Elementare
+
+= Intermediate
+Intermedio
+
+= Advanced
+Avanzato
+
+= Expert
+Esperto
+
+= Fluent
+Fluente
+
+= English
+Inglese
+
+= Proficiency
+Livello
+
+= Native
+Madrelingua
+
+= Project Name
+Nome del progetto
+
+= My App
+La mia app
+
+= URL / Link
+URL / link
+
+= Technologies
+Tecnologie
+
+= React, Node.js, PostgreSQL
+React, Node.js, PostgreSQL
+
+= What the project does...
+Cosa fa il progetto...
+
+= Certification
+Certificazione
+
+= AWS Certified
+AWS Certified
+
+= Issuing Org
+Ente di rilascio
+
+= Amazon
+Amazon
+
+= Date
+Data
+
+= URL
+URL
+
+= credential link
+link alla certificazione
+
+= Intern title
+Ruolo dello stage
+
+= What you did...
+Cosa hai fatto...
+
+= Internship
+Stage
+
+= Company
+Azienda
+
+= Activity Name
+Nome dell'attività
+
+= Volunteer, Member...
+Volontario, socio...
+
+= Organization
+Organizzazione
+
+= Club, Non-profit...
+Associazione, onlus...
+
+= Details...
+Dettagli...
+
+= Activity
+Attività
+
+= Course Name
+Nome del corso
+
+= Computer Science 101
+Fondamenti di informatica
+
+= Institution
+Ente
+
+= Coursera, University...
+Coursera, università...
+
+= Course
+Corso
+
+= Full Name
+Nome e cognome
+
+= John Smith
+Mario Rossi
+
+= Company X
+Azienda X
+
+= Quality
+Qualità
+
+= Problem Solver
+Problem solving
+
+= Achievement
+Risultato
+
+= Employee of the Month
+Dipendente del mese
+
+= Short description...
+Breve descrizione...
+
+= Jan
+Gen
+
+= Feb
+Feb
+
+= Mar
+Mar
+
+= Apr
+Apr
+
+= May
+Mag
+
+= Jun
+Giu
+
+= Jul
+Lug
+
+= Aug
+Ago
+
+= Sep
+Set
+
+= Oct
+Ott
+
+= Nov
+Nov
+
+= Dec
+Dic
+
+= Employment
+Esperienza
+
+= Certificates
+Certificati
+
+= Interests
+Interessi
+
+= Strengths
+Punti di forza
+
+= Contact
+Contatti
+
+= Address
+Indirizzo
+
+= LinkedIn
+LinkedIn
+
+= Website
+Sito web
+
+= Driving licence
+Patente
+
+= Marital status
+Stato civile
+
+= Other
+Altro
+
+= Curriculum Vitae
+Curriculum Vitae
+
+= Available for projects
+Disponibile per nuovi progetti
+
+= Résumé
+Curriculum
+
+= The Professional Record
+Cronaca professionale
+
+= Frame 01 — Résumé
+Frame 01 — CV
+
+= About Myself
+Presentazione
+
+= Education and Training
+Istruzione e formazione
+
+= Language Skills
+Competenze linguistiche
+
+= Digital and Job-related Skills
+Competenze digitali e professionali
+
+= About
+Chi sono
+
+= Core Competencies
+Competenze chiave
+
+= Employment History
+Esperienze lavorative
+
+= Clinical Experience
+Esperienza clinica
+
+= Licenses & Certifications
+Abilitazioni e certificazioni
+
+= Clinical Skills
+Competenze cliniche
+
+= Teaching Profile
+Profilo docente
+
+= Teaching Experience
+Esperienza di insegnamento
+
+= Classroom Skills
+Competenze didattiche
+
+= Certification & Licensure
+Certificazioni e abilitazioni
+
+= Key Wins
+Risultati chiave
+
+= Sales Experience
+Esperienza nelle vendite
+
+= Sales Skills
+Competenze di vendita
+
+= Campaigns
+Campagne
+
+= Marketing Skills
+Competenze di marketing
+
+= Analytics Projects
+Progetti di analisi
+
+= Tools & Methods
+Strumenti e metodi
+
+= Product Impact
+Impatto sul prodotto
+
+= Professional Experience
+Esperienza professionale
+
+= Certifications & Licences
+Certificazioni e abilitazioni
+
+= Service Skills
+Competenze di servizio
+
+= Soft Skills
+Competenze trasversali
+
+= Project Leadership
+Gestione di progetti
+
+= Case Studies
+Casi studio
+
+= Technical Skills
+Competenze tecniche
+
+= Engineering Projects
+Progetti di ingegneria
+
+= Legal Experience
+Esperienza legale
+
+= Education & Admissions
+Formazione e abilitazioni
+
+= Guest Service Skills
+Competenze di accoglienza
+
+= Office & Software Skills
+Competenze d'ufficio e informatiche
+
+= Registered Nurse, ICU
+Infermiera di terapia intensiva
+
+= ICU nurse with six years of acute-care experience, trusted with ventilated patients and the preceptor for new graduates on a 32-bed unit.
+Infermiera di terapia intensiva con sei anni di esperienza in area critica; segue pazienti ventilati e affianca i neolaureati in un reparto da 32 letti.
+
+= ICU Registered Nurse
+Infermiera di terapia intensiva
+
+= Cared for 2–3 critical patients per shift; cut central-line infections to zero for 14 months.
+Assistenza a 2–3 pazienti critici per turno; zero infezioni da catetere centrale per 14 mesi.
+
+= Staff Nurse, Med-Surg
+Infermiera di reparto, area medico-chirurgica
+
+= Led discharge teaching that lowered 30-day readmissions on the unit.
+Ha guidato l'educazione alla dimissione, riducendo i ricoveri ripetuti entro 30 giorni.
+
+= BSc Nursing
+Laurea in Infermieristica
+
+= Critical Care
+Area critica
+
+= Patient Assessment
+Valutazione del paziente
+
+= IV Therapy
+Terapia endovenosa
+
+= Registered Nurse Licence
+Iscrizione all'albo degli infermieri
+
+= BLS & ACLS
+BLS e ACLS
+
+= Secondary English Teacher
+Docente di inglese, scuola secondaria
+
+= English teacher with eight years in mixed-ability classrooms; raised GCSE pass rates 18 points through structured feedback and reading programmes.
+Docente di inglese con otto anni di esperienza in classi eterogenee; +18 punti nel tasso di promozione grazie a feedback strutturato e percorsi di lettura.
+
+= Leeds
+Leeds
+
+= UK
+Regno Unito
+
+= English Teacher
+Docente di inglese
+
+= Teach five classes across Years 9–13; designed the department reading curriculum.
+Insegna in cinque classi della secondaria; ha progettato il programma di lettura del dipartimento.
+
+= Teaching Assistant
+Assistente alla didattica
+
+= Supported SEN learners and ran small-group literacy interventions.
+Ha seguito studenti con bisogni educativi speciali e piccoli gruppi di lettura.
+
+= PGCE Secondary English
+Abilitazione all'insegnamento dell'inglese
+
+= Curriculum Design
+Progettazione didattica
+
+= Classroom Management
+Gestione della classe
+
+= Differentiation
+Didattica differenziata
+
+= Senior Account Executive
+Senior Account Executive
+
+= B2B SaaS seller who builds pipeline as well as closing it. Five years over quota in mid-market and enterprise.
+Venditore B2B SaaS che costruisce la pipeline oltre a chiuderla. Cinque anni sopra obiettivo con medie e grandi aziende.
+
+= Closed $3.4M new ARR in 2025 across 41 mid-market accounts.
+3,4 mln $ di nuovi ricavi ricorrenti nel 2025 con 41 medie imprese.
+
+= Sales Development Rep
+Sales Development Representative
+
+= Booked 210 qualified meetings; promoted in 11 months.
+210 incontri qualificati fissati; promozione dopo 11 mesi.
+
+= BA Business
+Laurea in Economia aziendale
+
+= Pipeline Generation
+Generazione di contatti
+
+= Negotiation
+Negoziazione
+
+= Salesforce
+Salesforce
+
+= 142% of annual quota
+142% dell'obiettivo annuo
+
+= Top performer of 28 AEs in 2025.
+Miglior risultato su 28 venditori nel 2025.
+
+= President's Club ×2
+President's Club ×2
+
+= Awarded in 2024 and 2025.
+Riconoscimento ottenuto nel 2024 e nel 2025.
+
+= Growth Marketing Manager
+Growth Marketing Manager
+
+= Full-funnel marketer who pairs brand instinct with experiment discipline. Grew paid acquisition 3× at a flat CAC.
+Specialista di marketing che unisce istinto per il brand e metodo sperimentale. Ha triplicato i clienti da campagne a pagamento a costo invariato.
+
+= Milan
+Milano
+
+= Italy
+Italia
+
+= Own a $1.2M paid budget across Meta, Google and TikTok.
+Gestisce un budget pubblicitario di 1,2 mln $ su Meta, Google e TikTok.
+
+= Marketing Specialist
+Specialista marketing
+
+= Launched lifecycle email that drove 22% of revenue.
+Ha lanciato email automatiche che hanno generato il 22% dei ricavi.
+
+= BA Marketing
+Laurea in Marketing
+
+= Paid Social
+Pubblicità sui social
+
+= SEO & Content
+SEO e contenuti
+
+= Spring Relaunch Campaign
+Campagna di rilancio primaverile
+
+= Paid social, CRM
+Social a pagamento, CRM
+
+= Integrated campaign that lifted trial sign-ups 41% in six weeks.
+Campagna integrata: +41% di iscrizioni di prova in sei settimane.
+
+= Analyst who turns messy product data into decisions. SQL-first, comfortable owning a dashboard from query to stakeholder review.
+Analista che trasforma dati disordinati in decisioni. Forte in SQL, segue una dashboard dalla query alla presentazione ai responsabili.
+
+= Toronto
+Toronto
+
+= Canada
+Canada
+
+= Built the weekly revenue model used by finance and leadership.
+Ha costruito il modello settimanale dei ricavi usato da finanza e direzione.
+
+= Junior Analyst
+Junior Data Analyst
+
+= Automated reporting, saving the team ten hours a week.
+Ha automatizzato i report, facendo risparmiare al team dieci ore a settimana.
+
+= BSc Statistics
+Laurea in Statistica
+
+= SQL
+SQL
+
+= Python
+Python
+
+= Tableau
+Tableau
+
+= Churn Prediction Dashboard
+Dashboard di previsione degli abbandoni
+
+= SQL, Python, Tableau
+SQL, Python, Tableau
+
+= Flagged at-risk accounts two months earlier, saving $400K ARR.
+Clienti a rischio segnalati con due mesi di anticipo: 400.000 $ di ricavi annui salvati.
+
+= Senior Product Manager
+Senior Product Manager
+
+= Product manager for B2B platforms. Ships in small increments, measures everything, and writes the spec people actually read.
+Product manager per piattaforme B2B. Rilascia a piccoli passi, misura tutto e scrive specifiche che la gente legge davvero.
+
+= Berlin
+Berlino
+
+= Germany
+Germania
+
+= Lead a 9-person squad on billing and onboarding.
+Guida un team di 9 persone su fatturazione e onboarding.
+
+= Launched mobile scheduling, now 60% of weekly active use.
+Ha lanciato la pianificazione da mobile, oggi il 60% dell'uso settimanale.
+
+= MSc Computer Science
+Laurea magistrale in Informatica
+
+= Discovery
+Analisi dei bisogni
+
+= Roadmapping
+Roadmap di prodotto
+
+= SQL & Analytics
+SQL e analisi
+
+= +31% activation
++31% di attivazione
+
+= Rebuilt onboarding around the first key action.
+Onboarding riprogettato attorno alla prima azione chiave.
+
+= $2.1M new ARR
+2,1 mln $ di nuovi ricavi annui
+
+= From usage-based pricing launched in Q2.
+Dai prezzi a consumo lanciati nel secondo trimestre.
+
+= Senior Accountant, CPA
+Contabile senior, CPA
+
+= CPA with seven years in audit and corporate accounting. Closes the month in four days and leaves a clean audit trail behind.
+Contabile CPA con sette anni tra revisione e contabilità aziendale. Chiude il mese in quattro giorni e lascia una traccia di controllo pulita.
+
+= Senior Accountant
+Contabile senior
+
+= Own the month-end close for three entities and $90M revenue.
+Responsabile della chiusura mensile di tre società con 90 mln $ di ricavi.
+
+= Audit Associate
+Assistente revisore
+
+= Audited manufacturing and retail clients up to $250M revenue.
+Revisione di clienti industriali e retail fino a 250 mln $ di ricavi.
+
+= BSc Accounting
+Laurea in Economia e commercio
+
+= GAAP & IFRS
+GAAP e IFRS
+
+= Month-End Close
+Chiusura mensile
+
+= NetSuite
+NetSuite
+
+= Certified Public Accountant
+Certified Public Accountant
+
+= Customer Success Specialist
+Specialista customer success
+
+= Support specialist with a 97% satisfaction score across 9,000+ tickets. Calm on the phone, fast in chat, and good at fixing the cause.
+Specialista dell'assistenza con il 97% di soddisfazione su oltre 9.000 ticket. Calma al telefono, veloce in chat, brava a risolvere la causa.
+
+= Handle 60+ chats and calls a day across billing and technical issues.
+Gestisce oltre 60 chat e chiamate al giorno su fatturazione e problemi tecnici.
+
+= Customer Service Associate
+Addetta al servizio clienti
+
+= Resolved in-store escalations and trained four new hires.
+Ha risolto reclami in negozio e formato quattro nuovi assunti.
+
+= Associate Degree, Business
+Diploma biennale in Economia
+
+= Zendesk
+Zendesk
+
+= De-escalation
+Gestione dei conflitti
+
+= Product Knowledge
+Conoscenza del prodotto
+
+= Project Manager, PMP
+Project Manager, PMP
+
+= PMP-certified project manager delivering infrastructure and software programmes up to $8M, on schedule and on budget.
+Project manager certificato PMP: programmi infrastrutturali e software fino a 8 mln $, nei tempi e nel budget.
+
+= Manchester
+Manchester
+
+= Run four concurrent projects with teams of up to 25.
+Gestisce quattro progetti in parallelo con team fino a 25 persone.
+
+= Project Coordinator
+Coordinatore di progetto
+
+= Kept 30+ milestones on track across a CRM rollout.
+Oltre 30 milestone rispettate durante l'introduzione di un CRM.
+
+= BEng Civil Engineering
+Laurea in Ingegneria civile
+
+= Agile & Scrum
+Agile e Scrum
+
+= Risk Management
+Gestione del rischio
+
+= MS Project
+MS Project
+
+= UX/UI Designer
+UX/UI Designer
+
+= Checkout Redesign
+Riprogettazione del checkout
+
+= Case study · Figma
+Caso studio · Figma
+
+= Cut checkout drop-off 23% through research-led simplification.
+Abbandoni al checkout ridotti del 23% semplificando sulla base della ricerca.
+
+= Design System 2.0
+Design system 2.0
+
+= Case study · Tokens
+Caso studio · Token
+
+= Unified 4 products on one component library.
+4 prodotti unificati su un'unica libreria di componenti.
+
+= Mechanical Engineer
+Ingegnere meccanico
+
+= Chartered mechanical engineer with eight years in product design and manufacturing, from CAD model to production line.
+Ingegnere meccanico abilitato con otto anni in progettazione e produzione, dal modello CAD alla linea.
+
+= London
+Londra
+
+= Designed drive assemblies for a 40,000-unit production run.
+Ha progettato gruppi di trasmissione per una serie da 40.000 unità.
+
+= Graduate Engineer
+Ingegnere neolaureato
+
+= Ran FEA studies that cut bracket weight 18%.
+Analisi FEA che hanno ridotto del 18% il peso di una staffa.
+
+= MEng Mechanical Engineering
+Laurea magistrale in Ingegneria meccanica
+
+= SolidWorks
+SolidWorks
+
+= FEA / ANSYS
+FEA / ANSYS
+
+= GD&T
+GD&T
+
+= Corporate Associate
+Avvocata, diritto societario
+
+= Corporate associate focused on M&A and venture financings, with deal experience from seed rounds to $400M acquisitions.
+Avvocata specializzata in M&A e venture capital, con operazioni dai primi round di investimento ad acquisizioni da 400 mln $.
+
+= Drafted and negotiated purchase agreements on 20+ transactions.
+Ha redatto e negoziato contratti di acquisizione in oltre 20 operazioni.
+
+= Judicial Law Clerk
+Assistente giudiziaria
+
+= Drafted bench memoranda and opinions for a sitting judge.
+Ha redatto relazioni e bozze di sentenza per un giudice in carica.
+
+= Juris Doctor
+Juris Doctor
+
+= Due Diligence
+Due diligence
+
+= Contract Drafting
+Redazione di contratti
+
+= Front Office Manager
+Front Office Manager
+
+= Hospitality manager from five-star hotels, known for calm service recovery and front desks that guests mention in reviews.
+Manager alberghiera con esperienza in hotel a cinque stelle, nota per la gestione serena dei disservizi e per reception lodate nelle recensioni.
+
+= Nice
+Nizza
+
+= France
+Francia
+
+= Lead a 22-person team across reception, concierge and reservations.
+Guida un team di 22 persone tra reception, concierge e prenotazioni.
+
+= Guest Relations Supervisor
+Responsabile relazioni con gli ospiti
+
+= Raised review scores from 8.6 to 9.3.
+Punteggio delle recensioni salito da 8,6 a 9,3.
+
+= BA Hospitality Management
+Laurea in Gestione alberghiera
+
+= Guest Relations
+Relazioni con gli ospiti
+
+= Opera PMS
+Opera PMS
+
+= Revenue Management
+Revenue management
+
+= Business Graduate
+Laureata in Economia
+
+= Business graduate with two internships and a final-year project on retail pricing. Quick to learn, organised, and comfortable with data.
+Laureata in economia con due stage e una tesi sui prezzi nel retail. Impara in fretta, è organizzata e a suo agio con i dati.
+
+= Sales Assistant (part-time)
+Addetta alle vendite (part-time)
+
+= Served 150+ customers a day during peak trading.
+Oltre 150 clienti serviti al giorno nei periodi di punta.
+
+= BA Business Administration
+Laurea in Economia aziendale
+
+= Excel
+Excel
+
+= Research
+Ricerca
+
+= Presentation
+Presentazione
+
+= Executive Assistant
+Assistente di direzione
+
+= Executive assistant to C-level leaders for six years. Runs complex calendars, travel and board packs so nothing slips.
+Assistente di direzione da sei anni al fianco dei vertici. Gestisce agende complesse, viaggi e documenti del consiglio senza perdere nulla.
+
+= Executive Assistant to the CEO
+Assistente dell'amministratore delegato
+
+= Manage calendar, travel and board materials for the CEO.
+Gestisce agenda, viaggi e documenti del consiglio per l'amministratore delegato.
+
+= Office Administrator
+Responsabile amministrativa d'ufficio
+
+= Ran office operations for a team of 40.
+Ha gestito l'ufficio per un team di 40 persone.
+
+= Diploma, Business Administration
+Diploma in Amministrazione aziendale
+
+= Microsoft 365
+Microsoft 365
+
+= Calendar Management
+Gestione dell'agenda
+
+= Minute Taking
+Redazione di verbali
+
+= Austin
+Austin
+
+= Miami
+Miami
+
+= Product Designer
+Product Designer
+
+= Paris
+Parigi
+
+= Creative professional with experience building clear, elegant products and leading cross-functional projects.
+Professionista creativa con esperienza nella creazione di prodotti chiari ed eleganti e nella guida di progetti interfunzionali.
+
+= Senior Designer
+Senior Designer
+
+= Led product design systems and improved user workflows across web and mobile platforms.
+Ha guidato i design system e migliorato i flussi utente su web e mobile.
+
+= Designer
+Designer
+
+= Lyon
+Lione
+
+= Created brand, UX and visual design assets for SaaS and editorial teams.
+Ha creato materiali di brand, UX e visual design per team SaaS ed editoriali.
+
+= BA Visual Design
+Laurea in Visual Design
+
+= Product Design
+Product design
+
+= Brand Systems
+Sistemi di brand
+
+= French
+Francese
+
+= Portfolio Platform
+Piattaforma per portfolio
+
+= Figma, Web
+Figma, web
+
+= Designed a modular profile builder.
+Ha progettato un editor di profili modulare.
+
+= UX Strategy
+Strategia UX
+
+= Design Intern
+Stagista design
+
+= Supported research and visual design delivery.
+Supporto alla ricerca e alla produzione visiva.
+
+= Design Club Mentor
+Mentor del club di design
+
+= Local University
+Università locale
+
+= Mentored students on portfolio projects.
+Ha seguito studenti nei progetti di portfolio.
+
+= Photography, typography, travel
+Fotografia, tipografia, viaggi
+
+= Design Systems Foundations
+Fondamenti di design system
+
+= Marie Laurent
+Marie Laurent
+
+= Detail-oriented
+Attenta ai dettagli
+
+= Collaborative
+Collaborativa
+
+= Design Excellence Award
+Premio per l'eccellenza nel design
+
+= Recognized for improving onboarding clarity.
+Riconoscimento per aver reso più chiaro l'onboarding.
+
+= ResumeElite sample resume
+CV di esempio ResumeElite
+
+= Available portfolio case studies on request.
+Casi studio del portfolio disponibili su richiesta.
+
+= Add your <strong>full name</strong>.
+Aggiungi <strong>nome e cognome</strong>.
+
+= Add the <strong>job title</strong> you are applying for.
+Aggiungi il <strong>ruolo</strong> per cui ti candidi.
+
+= Add an <strong>email address</strong> so employers can reply.
+Aggiungi un <strong>indirizzo email</strong> per farti rispondere.
+
+= Add a <strong>phone number</strong>.
+Aggiungi un <strong>numero di telefono</strong>.
+
+= Add your <strong>city</strong>; many employers filter by location.
+Aggiungi la <strong>città</strong>: molte aziende filtrano per località.
+
+= Add your <strong>most recent job</strong> under Work Experience.
+Aggiungi il <strong>lavoro più recente</strong> in Esperienze lavorative.
+
+= Describe a <strong>result</strong> in your latest job, e.g. "cut response time by 30%".
+Descrivi un <strong>risultato</strong> dell'ultimo lavoro, ad es. "tempi di risposta ridotti del 30%".
+
+= Write a <strong>2-3 sentence summary</strong> of who you are and what you want.
+Scrivi un <strong>profilo di 2-3 frasi</strong> su chi sei e cosa cerchi.
+
+= Add your <strong>education</strong>.
+Aggiungi la <strong>formazione</strong>.
+
+= List at least <strong>5 skills</strong> that match the job advert.
+Elenca almeno <strong>5 competenze</strong> in linea con l'annuncio.
+
+= Communication
+Comunicazione
+
+= Project Planning
+Pianificazione di progetti
+
+= Stakeholder Management
+Gestione degli stakeholder
+
+= Spanish
+Spagnolo
+
+= Chicago
+Chicago
+
+= Cookie consent
+Consenso ai cookie
+
+= Cookies on this site
+Cookie su questo sito
+
+= Reject non-essential
+Rifiuta i non essenziali
+
+= Accept all
+Accetta tutti
+
+= Your resume never leaves your browser. Separately, we would like to use cookies for advertising and anonymous analytics so the site can stay free. You can change this at any time.
+Il tuo CV non lascia mai il tuo browser. A parte questo, vorremmo usare cookie per la pubblicità e statistiche anonime, così il sito resta gratuito. Puoi cambiare idea in qualsiasi momento.
+

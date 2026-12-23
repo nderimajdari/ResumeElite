@@ -1,0 +1,843 @@
+= Publication lists, coursework, funding, teaching -- all sections you can add and reorder.
+Elenchi di pubblicazioni, esami, finanziamenti, didattica: tutte sezioni che puoi aggiungere e riordinare.
+
+= How to Write a Resume With No Experience | ResumeElite
+Come scrivere un CV senza esperienza | ResumeElite
+
+= A practical method for a first resume: what to put in place of work history, how to turn coursework into projects, and the specific wording that makes it credible.
+Un metodo pratico per il primo CV: cosa mettere al posto delle esperienze, come trasformare gli esami in progetti e quali parole lo rendono credibile.
+
+= What do I put on a resume if I have never had a job?
+Cosa scrivo nel CV se non ho mai lavorato?
+
+= Education first, then projects with real outcomes, then relevant coursework, then volunteering and activities, then skills. Specificity does the work that employment history normally would.
+Prima la formazione, poi progetti con risultati reali, esami pertinenti, volontariato e attività, infine le competenze. La concretezza fa il lavoro che di solito fanno le esperienze.
+
+= Should a first resume be one page?
+Il primo CV deve stare in una pagina?
+
+= Yes. Two pages without work history means padding, and padding is easy to spot. One tight page reads as better judgement.
+Sì. Due pagine senza esperienze significano riempitivo, e il riempitivo si nota subito. Una pagina densa dimostra più giudizio.
+
+= Do I include part-time retail or hospitality work?
+Inserisco i lavoretti in negozi o ristoranti?
+
+= Yes, at the bottom in one or two lines. It shows you have held a job and turned up reliably, which matters more than people expect. Just do not give it more space than your degree or projects.
+Sì, in fondo, in una o due righe. Mostrano che hai tenuto un lavoro con puntualità, e questo conta più di quanto si pensi. Basta non dare loro più spazio della laurea o dei progetti.
+
+= Is it okay to include an unfinished degree?
+Posso indicare una laurea non ancora conclusa?
+
+= Yes. List the institution, the course and an expected completion date. Leaving it off creates a gap that looks worse than an in-progress qualification.
+Sì. Indica l'ateneo, il corso e la data prevista di conclusione. Ometterla crea un vuoto che fa una figura peggiore di un titolo in corso.
+
+= On this page
+In questa pagina
+
+= The problem is specificity, not experience
+Il problema è la concretezza, non l'esperienza
+
+= Section order
+Ordine delle sezioni
+
+= Turning coursework into projects
+Trasformare gli esami in progetti
+
+= Getting numbers into a first resume
+Mettere numeri nel primo CV
+
+= The summary, if you use one
+Il profilo, se lo usi
+
+= Grades
+Voti
+
+= Skills without lying
+Competenze, senza mentire
+
+= What to cut
+Cosa togliere
+
+= One page
+Una pagina
+
+= Templates that suit this
+Modelli adatti
+
+= And apply early
+E candidati presto
+
+= The standard advice for a first resume is "highlight transferable skills", which is useless because it does not tell you what to write. Here is the concrete version.
+Il consiglio tipico per il primo CV è «valorizza le competenze trasversali», inutile perché non dice cosa scrivere. Ecco la versione concreta.
+
+= Two people with identical backgrounds:
+Due persone con lo stesso identico percorso:
+
+= <1>Dissertation</1> — Wrote a dissertation on urban transport policy.
+<1>Tesi</1> — Ho scritto una tesi sulle politiche del trasporto urbano.
+
+= <1>Dissertation</1> — Analysed 12 years of bus punctuality data across 4 UK cities. Found that timetable padding accounted for around 60% of reported reliability improvement. Presented findings to the department; cited in a follow-up study.
+<1>Tesi</1> — Analisi di 12 anni di dati sulla puntualità degli autobus in 4 città britanniche. È emerso che l'allungamento degli orari spiegava circa il 60% del miglioramento dichiarato. Risultati presentati al dipartimento e citati in uno studio successivo.
+
+= Same work. The first is a fact about your degree. The second is a piece of research with a method, a scope, a finding and an outcome — and it reads like professional work, because it is.
+Stesso lavoro. La prima è un'informazione sulla laurea. La seconda è una ricerca con metodo, ambito, scoperta e risultato, e si legge come lavoro professionale, perché lo è.
+
+= Almost every weak first resume is the first version of everything. You are not short of material; you are describing it in a way that cannot be assessed.
+Quasi ogni primo CV debole è la prima versione di tutto. Non ti manca il materiale: lo descrivi in un modo che non si può valutare.
+
+= <1>Education</1> — while it is your strongest asset
+<1>Formazione</1> — finché è il tuo punto più forte
+
+= <1>Projects</1> — academic, personal, competition, freelance
+<1>Progetti</1> — universitari, personali, concorsi, freelance
+
+= <1>Relevant coursework</1> — named modules, with grades if strong
+<1>Esami pertinenti</1> — con il nome, e il voto se è alto
+
+= <1>Internships or placements</1> — however short
+<1>Stage e tirocini</1> — anche brevi
+
+= <1>Volunteering and activities</1> — with responsibility described
+<1>Volontariato e attività</1> — descrivendo le responsabilità
+
+= <1>Skills</1> — grouped, honest
+<1>Competenze</1> — raggruppate e oneste
+
+= <1>Other employment</1> — retail, hospitality, warehouse. One line each, at the bottom
+<1>Altri lavori</1> — negozi, ristorazione, magazzino. Una riga ciascuno, in fondo
+
+= That last one gets debated. Keep it. A summer in a supermarket says you have held a job, turned up on time and dealt with the public. Recruiters do read that. It just is not a headline, so give it one line and no bullets.
+Su quest'ultima voce si discute. Tienila. Un'estate al supermercato dice che hai tenuto un lavoro, sei arrivato puntuale e hai trattato con il pubblico. I recruiter lo leggono. Solo che non è un titolo: dagli una riga e nessun punto elenco.
+
+= A project section is the single biggest upgrade available to a first resume, and most people leave it out because they think a coursework assignment does not count.
+Una sezione progetti è il miglioramento più grande per un primo CV, e quasi tutti la omettono perché pensano che un lavoro d'esame non conti.
+
+= It counts if you describe it like work: <1>what it was, what you did, what came out.</1>
+Conta, se lo descrivi come lavoro: <1>cos'era, cosa hai fatto tu, cosa ne è uscito.</1>
+
+= <1>Retail demand forecasting model</1> — Python, pandas, scikit-learn Built a weekly demand forecast for a 40-store dataset as a final-year project. Reduced mean absolute error 23% against the naive baseline by adding holiday and weather features. Wrote up the method for a group of 30 in the department seminar.
+<1>Modello di previsione della domanda retail</1> — Python, pandas, scikit-learn Previsione settimanale della domanda per 40 negozi come progetto dell'ultimo anno. Errore medio assoluto ridotto del 23% rispetto al modello di base aggiungendo festività e meteo. Metodo presentato a 30 persone nel seminario del dipartimento.
+
+= Three lines, and it demonstrates tooling, a measurable result and communication.
+Tre righe che dimostrano strumenti, un risultato misurabile e capacità di comunicare.
+
+= What qualifies as a project:
+Cosa vale come progetto:
+
+= Your dissertation or final-year project
+La tesi o il progetto dell'ultimo anno
+
+= A group assignment where you built something
+Un lavoro di gruppo in cui avete costruito qualcosa
+
+= A hackathon or case competition entry, including ones you did not win
+Un hackathon o un concorso di casi, anche se non hai vinto
+
+= A society you ran, an event you organised
+Un'associazione che hai guidato, un evento che hai organizzato
+
+= Anything you built for yourself — a site, a bot, a game, a zine, a shop
+Qualsiasi cosa creata per te: un sito, un bot, un gioco, una rivista, un negozio
+
+= Freelance or family-business work, however small
+Lavori freelance o nell'azienda di famiglia, anche piccoli
+
+= Numbers are what turn "was involved in" into evidence. You have them:
+I numeri trasformano «mi sono occupato di» in una prova. Li hai:
+
+= <1>Study</1> — cohort rank, grade average, module marks, dataset size, sample size
+<1>Studi</1> — media, voti d'esame, posizione in graduatoria, dimensione dei dati o del campione
+
+= <1>Societies</1> — members before and after, events run, attendance, money raised
+<1>Associazioni</1> — iscritti prima e dopo, eventi, partecipanti, fondi raccolti
+
+= <1>Retail and hospitality</1> — covers per shift, till accuracy, people trained, shifts scheduled
+<1>Negozi e ristorazione</1> — coperti per turno, precisione di cassa, persone formate, turni organizzati
+
+= <1>Sport and volunteering</1> — team size, sessions run, participants, hours
+<1>Sport e volontariato</1> — dimensione del gruppo, incontri, partecipanti, ore
+
+= <1>Anything online</1> — readers, downloads, subscribers, contributions merged
+<1>Tutto ciò che è online</1> — lettori, download, iscritti, contributi accettati
+
+= <1>Treasurer, Economics Society</1> — Grew membership from 42 to 118 in one year by moving events to a paid-speaker format. Managed a GBP 6k budget with a GBP 300 surplus at handover.
+<1>Tesoriere, associazione di Economia</1> — Iscritti cresciuti da 42 a 118 in un anno passando a eventi con relatori a pagamento. Gestione di un budget di 6.000 sterline con 300 di avanzo al passaggio di consegne.
+
+= That is a first resume line that a recruiter can actually use.
+È una riga di primo CV che un recruiter può davvero usare.
+
+= Most first resumes should have one, because your job titles do not exist yet to do the positioning for you. Three lines, and it must say something only you could write.
+Quasi tutti i primi CV dovrebbero averlo, perché non esistono ancora ruoli che ti posizionino. Tre righe, e deve dire qualcosa che solo tu potresti scrivere.
+
+= Not this:
+Non così:
+
+= Motivated and hardworking recent graduate seeking a challenging role in a dynamic organisation where I can develop my skills.
+Neolaureato motivato e volenteroso in cerca di un ruolo stimolante in un'azienda dinamica in cui sviluppare le proprie competenze.
+
+= This:
+Così:
+
+= Economics graduate (2:1, Manchester) focused on applied data work — dissertation used 12 years of transport data to test a policy claim. Comfortable in Python and SQL, and looking for an analyst role where the output is a decision rather than a dashboard.
+Laureato in economia (Manchester, voto alto) orientato ai dati applicati: la tesi ha usato 12 anni di dati sui trasporti per verificare una tesi politica. A mio agio con Python e SQL, cerco un ruolo da analista in cui il risultato sia una decisione e non una dashboard.
+
+= The second one has a field, evidence, tools and a preference. Worked examples in <1>professional summary examples</1>.
+Il secondo ha un settore, delle prove, degli strumenti e una preferenza. Esempi svolti negli <1>esempi di profilo professionale</1>.
+
+= Include your average if it is strong — around 3.5 out of 4, or a UK 2:1 and above. Leave it off otherwise, and nobody will ask.
+Indica il voto se è alto, indicativamente da 105/110 in su o una media dal 28. Altrimenti omettilo: nessuno chiederà nulla.
+
+= Often more persuasive than an average:
+Spesso convincono più della media:
+
+= A cohort rank: "top 5% of 240"
+Una posizione in graduatoria: «primo 5% su 240»
+
+= A single relevant module mark: "Econometrics 82%"
+Il voto di un solo esame pertinente: «Econometria 30/30»
+
+= A prize or scholarship, with what it was for
+Un premio o una borsa di studio, con il motivo
+
+= The temptation is to list everything you have ever opened. Do not, because everything listed is an interview question.
+La tentazione è elencare tutto ciò che hai mai aperto. Non farlo, perché ogni voce è una domanda da colloquio.
+
+= Group them and be honest about level:
+Raggruppale e sii onesto sul livello:
+
+= Technical Python (pandas, scikit-learn), SQL, Excel, Git Analysis Regression, A/B testing, survey design Languages English (native), Spanish (B2)
+Tecniche Python (pandas, scikit-learn), SQL, Excel, Git Analisi Regressione, test A/B, progettazione di questionari Lingue Italiano (madrelingua), Inglese (B2)
+
+= Leave out Microsoft Word. It reads as filler and makes the rest look padded.
+Lascia fuori Microsoft Word. Sembra riempitivo e fa apparire gonfiato anche il resto.
+
+= <1>"References available on request."</1> Everyone knows. It wastes a line.
+<1>«Referenze disponibili su richiesta».</1> Lo sanno tutti. Spreca una riga.
+
+= <1>Secondary school results,</1> once you have a degree.
+<1>I voti delle superiori,</1> una volta che hai una laurea.
+
+= <1>An objective statement</1> about seeking a challenging opportunity.
+<1>Un obiettivo generico</1> sulla ricerca di un'opportunità stimolante.
+
+= <1>Hobbies with no relevance.</1> "Reading, music, socialising" is worse than the whitespace.
+<1>Hobby non pertinenti.</1> «Lettura, musica, uscire con gli amici» è peggio dello spazio bianco.
+
+= <1>A personal logo.</1> On a first resume it reads as a student exercise.
+<1>Un logo personale.</1> In un primo CV sembra un esercizio da studente.
+
+= <1>Anything you cannot discuss for two minutes</1> in an interview.
+<1>Tutto ciò di cui non sapresti parlare per due minuti</1> a un colloquio.
+
+= One page. Not because of a rule, but because two pages of undergraduate material means padding, and padding is visible immediately.
+Una pagina. Non per una regola, ma perché due pagine di materiale universitario significano riempitivo, e si vede subito.
+
+= If you are over, cut the retail bullets before you cut a project, and cut a project before you cut your dissertation. Do not shrink the font below about 10pt — it reads as trying to hide the length rather than solving it.
+Se sfori, taglia i dettagli sul negozio prima di un progetto, e un progetto prima della tesi. Non scendere sotto i 10pt circa: sembra un tentativo di nascondere la lunghezza invece di risolverla.
+
+= <1>Graduate</1> puts education first with a formal double-rule header. <2>Student</2> is friendlier — rounded cards, colour-coded sections — and makes coursework and activities look substantial. Both are in the <3>academic collection</3>.
+<1>Neolaureato</1> mette la formazione in testa con un'intestazione formale a doppia linea. <2>Studente</2> è più amichevole, con schede arrotondate e sezioni a colori, e dà peso a esami e attività. Entrambi sono nella <3>raccolta accademica</3>.
+
+= For graduate schemes, which are usually automated and very high volume, use <1>Chronological</1> or <2>ATS Friendly</2> from the <3>ATS collection</3> instead.
+Per i graduate program, di solito automatizzati e con moltissime candidature, usa invece <1>Cronologico</1> o <2>ATS Friendly</2> dalla <3>raccolta ATS</3>.
+
+= Graduate schemes especially. Recruiters work through a list and stop when they have enough people to interview. Being in the first week beats being in the third by more than any wording change you can make.
+Soprattutto nei graduate program. I recruiter scorrono un elenco e si fermano quando hanno abbastanza persone da incontrare. Essere nella prima settimana vale più di qualsiasi ritocco alle parole.
+
+= Start from a layout built for this
+Parti da un layout fatto per questo
+
+= The Graduate and Student templates lead with education, projects and coursework.
+I modelli Neolaureato e Studente aprono con formazione, progetti ed esami.
+
+= Open the Graduate template
+Apri il modello Neolaureato
+
+= Keep reading
+Continua a leggere
+
+= Templates that fit this guide
+Modelli adatti a questa guida
+
+= Common questions
+Domande comuni
+
+= Resume vs CV: The Real Difference | ResumeElite
+Resume o CV: la vera differenza | ResumeElite
+
+= The difference between a resume and a CV, why the same words mean different things in the US, UK and Europe, and which document to send.
+La differenza tra resume e CV, perché le stesse parole hanno significati diversi negli USA, nel Regno Unito e in Europa, e quale documento inviare.
+
+= Resume vs CV
+Resume o CV
+
+= Is a CV the same as a resume?
+Il CV è la stessa cosa del resume?
+
+= It depends where you are. In the UK, Ireland and much of Europe, CV is simply the word for a two-page resume. In the US and Canada a CV means a long academic record and a resume means the short job-application document.
+Dipende da dove ti trovi. Nel Regno Unito, in Irlanda e in gran parte d'Europa, Italia compresa, CV è semplicemente il nome del documento di due pagine. Negli Stati Uniti e in Canada CV indica un lungo percorso accademico e resume il documento breve per le candidature.
+
+= Which should I send if the posting says CV?
+Quale invio se l'annuncio dice CV?
+
+= Look at where the employer is. A UK or European posting asking for a CV wants a normal two-page application document. A US university asking for a CV wants the full academic record.
+Guarda dove si trova l'azienda. Un annuncio britannico o europeo che chiede un CV vuole il normale documento di due pagine. Un'università americana che chiede un CV vuole il percorso accademico completo.
+
+= How long is a CV?
+Quanto è lungo un CV?
+
+= In the UK and European sense, two pages. In the US academic sense, as long as the record requires -- ten or more pages is normal for an established researcher.
+In senso britannico ed europeo, due pagine. In senso accademico americano, quanto serve: dieci o più pagine sono normali per un ricercatore affermato.
+
+= Can I use the same document for both?
+Posso usare lo stesso documento per entrambi?
+
+= Not really. An academic CV sent for an industry role reads as misjudging the audience, and a two-page resume sent for a fellowship looks like an incomplete record.
+Non proprio. Un CV accademico inviato per un ruolo in azienda fa pensare che tu non abbia capito chi legge, e due pagine inviate per una borsa di ricerca sembrano un percorso incompleto.
+
+= The two documents
+I due documenti
+
+= The naming collision
+L'equivoco dei nomi
+
+= How to tell which is wanted
+Come capire quale vogliono
+
+= What differs, section by section
+Cosa cambia, sezione per sezione
+
+= Regional details worth knowing
+Dettagli per Paese che vale la pena conoscere
+
+= Choosing a template for each
+Scegliere un modello per ciascuno
+
+= Keeping both
+Tenerli entrambi
+
+= Most of the confusion here is vocabulary rather than substance. There are two real documents. There are also two different naming conventions, and they overlap in a way that produces genuinely wrong advice.
+Gran parte della confusione è di vocabolario, non di sostanza. Esistono due documenti reali. Esistono anche due convenzioni di nomi, che si sovrappongono in un modo che genera consigli davvero sbagliati.
+
+= <1>The short one.</1> One or two pages, arguing that you can do a specific job. Tailored per application. Experience first. Everything that does not support the argument gets cut.
+<1>Quello breve.</1> Una o due pagine che dimostrano che sai fare un lavoro preciso. Adattato a ogni candidatura. Prima l'esperienza. Tutto ciò che non sostiene l'argomento viene tagliato.
+
+= <1>The long one.</1> A complete scholarly or professional record with no length limit. Publications, funding, teaching, conferences, service. Education first. Nothing gets cut; it grows for your whole career.
+<1>Quello lungo.</1> Un percorso scientifico o professionale completo, senza limiti di lunghezza. Pubblicazioni, finanziamenti, didattica, convegni, incarichi. Prima la formazione. Non si taglia nulla: cresce per tutta la carriera.
+
+= Those are genuinely different documents with different jobs, and that distinction is the part that matters.
+Sono davvero documenti diversi con compiti diversi, ed è questa la distinzione che conta.
+
+= Region
+Area
+
+= "Resume"
+«Resume»
+
+= "CV"
+«CV»
+
+= United States, Canada
+Stati Uniti, Canada
+
+= The short one
+Quello breve
+
+= The long academic one
+Quello lungo, accademico
+
+= UK, Ireland
+Regno Unito, Irlanda
+
+= Rarely used
+Usato raramente
+
+= Australia, New Zealand
+Australia, Nuova Zelanda
+
+= Also the short one
+Anche quello breve
+
+= Continental Europe
+Europa continentale
+
+= South Africa, India
+Sudafrica, India
+
+= Both used
+Si usano entrambi
+
+= Usually the short one
+Di solito quello breve
+
+= Academia, anywhere
+Università, ovunque
+
+= The long one
+Quello lungo
+
+= So a London posting asking for your CV wants two pages. A US university asking for your CV wants twelve. Same word.
+Quindi un annuncio di Londra che chiede il CV vuole due pagine. Un'università americana che chiede il CV ne vuole dodici. Stessa parola.
+
+= Look at the employer, not the word.
+Guarda chi assume, non la parola.
+
+= UK, Irish, European or Australian company → send the short document, whatever they called it.
+Azienda britannica, irlandese, europea o australiana → invia il documento breve, comunque lo chiamino.
+
+= US or Canadian company → send the short document; they will have said "resume".
+Azienda americana o canadese → invia il documento breve; avranno scritto «resume».
+
+= Any university, research institute, hospital research post, fellowship or grant application → send the long one.
+Università, istituti di ricerca, ricerca ospedaliera, borse o bandi → invia quello lungo.
+
+= US or Canadian company that said "CV" → almost always still the short one. Occasional usage drift, not a request for your publication list.
+Azienda americana o canadese che ha scritto «CV» → quasi sempre ancora quello breve. È un uso impreciso della parola, non la richiesta delle tue pubblicazioni.
+
+= <1>When genuinely ambiguous,</1> send two pages. A concise document is never penalised for being readable, whereas an unexpected ten-page CV for a marketing role is.
+<1>Quando è davvero ambiguo,</1> invia due pagine. Un documento conciso non viene mai penalizzato perché si legge bene, mentre un inatteso CV di dieci pagine per un ruolo marketing sì.
+
+= Short (resume / UK CV)
+Breve (resume / CV europeo)
+
+= Long (academic CV)
+Lungo (CV accademico)
+
+= 1-2 pages
+1-2 pagine
+
+= No limit
+Nessun limite
+
+= Order
+Ordine
+
+= Experience first
+Prima l'esperienza
+
+= Summary
+Profilo
+
+= Often
+Spesso
+
+= Selected, or none
+Selezionate o nessuna
+
+= Full list, formatted
+Elenco completo, formattato
+
+= Conferences
+Convegni
+
+= No
+No
+
+= Talks and posters
+Relazioni e poster
+
+= Referees
+Referenti
+
+= On request
+Su richiesta
+
+= Often named with contacts
+Spesso indicati con i contatti
+
+= Tailoring
+Adattamento
+
+= Per application
+A ogni candidatura
+
+= Barely changes
+Cambia pochissimo
+
+= <1>United Kingdom.</1> Two pages, no photo, no date of birth. A short personal statement at the top is normal. Referees usually "available on request".
+<1>Regno Unito.</1> Due pagine, niente foto, niente data di nascita. Una breve presentazione in cima è normale. Referenti di solito «su richiesta».
+
+= <1>Germany, Austria, Switzerland.</1> A <2>Lebenslauf</2> is more formal: photo expected, date and place of birth common, reverse-chronological, often signed and dated. Formal applications may still include certificates and references as attachments.
+<1>Germania, Austria, Svizzera.</1> Il <2>Lebenslauf</2> è più formale: foto attesa, data e luogo di nascita comuni, ordine cronologico inverso, spesso firmato e datato. Le candidature formali possono ancora includere certificati e referenze in allegato.
+
+= <1>France.</1> Two pages, photo common, personal details in a compact block. Formal register.
+<1>Francia.</1> Due pagine, foto comune, dati personali in un blocco compatto. Registro formale.
+
+= <1>Netherlands and the Nordics.</1> Closer to the UK convention. Photo increasingly optional and often omitted.
+<1>Paesi Bassi e Paesi nordici.</1> Più vicini all'uso britannico. Foto sempre più facoltativa e spesso assente.
+
+= <1>Japan.</1> The <2>rirekisho</2> is a standard form rather than a document you design, with a defined photo box and set fields. A Western-style resume is used for foreign-affiliated and multinational employers.
+<1>Giappone.</1> Il <2>rirekisho</2> è un modulo standard e non un documento da progettare, con un riquadro per la foto e campi fissi. Un CV di tipo occidentale si usa per aziende estere e multinazionali.
+
+= <1>United States federal.</1> A category of its own. USAJOBS applications want detail that a normal resume omits — hours per week, supervisor contact, series and grade, explicit duties — and three to five pages is normal. Being brief is the actual risk. The Federal Style template has the fields.
+<1>Governo federale USA.</1> Una categoria a sé. Le candidature su USAJOBS vogliono dettagli che un CV normale omette — ore settimanali, contatto del superiore, serie e livello, mansioni esplicite — e da tre a cinque pagine sono normali. Il vero rischio è essere brevi. Il modello Stile federale ha i campi giusti.
+
+= There is a country-by-country photo guide in <1>should you put a photo on your resume</1>.
+C'è una guida alla foto Paese per Paese in <1>si deve mettere la foto nel CV</1>.
+
+= For the short document, anything from the <1>professional</1> or <2>modern</2> collections. <3>Europass</3> if a European institution asks for it by name, and <4>Minimal Formal</4> or <5>Traditional Serif</5> for formal continental applications.
+Per il documento breve, qualsiasi modello delle raccolte <1>professionali</1> o <2>moderni</2>. <3>Europass</3> se un'istituzione europea lo chiede per nome, <4>Minimal formale</4> o <5>Tradizionale con grazie</5> per candidature formali nel continente.
+
+= For the long one, <1>Academic CV</1> — hanging indents on every entry, small-caps headings and no page limit. <2>Harvard Style</2> and <3>LaTeX Style</3> are the discipline conventions for finance-adjacent and mathematical fields respectively. All three are in the <4>academic collection</4>.
+Per quello lungo, <1>CV accademico</1>: rientri sporgenti su ogni voce, titoli in maiuscoletto e nessun limite di pagine. <2>Stile Harvard</2> e <3>Stile LaTeX</3> sono le convenzioni rispettivamente dei settori vicini alla finanza e di quelli matematici. Tutti e tre sono nella <4>raccolta accademica</4>.
+
+= This is the practical point. Your content is stored separately from the design, so the same underlying record can be output as either document — switch template, hide the sections the short version does not need, export.
+Ecco il punto pratico. I contenuti sono separati dalla grafica, quindi dallo stesso materiale puoi ottenere entrambi i documenti: cambia modello, nascondi le sezioni che alla versione breve non servono, esporta.
+
+= That is genuinely useful if you are applying to a postdoc and an industry research role in the same month, which is a common enough position to be in.
+È davvero utile se nello stesso mese ti candidi a un assegno di ricerca e a un ruolo di ricerca in azienda, situazione piuttosto comune.
+
+= Both, from the same content
+Entrambi, dagli stessi contenuti
+
+= Switch between a two-page resume and a full academic CV without retyping anything.
+Passa da un CV di due pagine a un CV accademico completo senza riscrivere nulla.
+
+= Open the Academic CV template
+Apri il modello di CV accademico
+
+= Should You Put a Photo on Your Resume? | ResumeElite
+Foto nel CV: sì o no? Guida per Paese | ResumeElite
+
+= A country-by-country guide to resume photos, why US and UK employers strip them, and what makes a photo help rather than hurt when it is expected.
+Una guida Paese per Paese alla foto nel CV: perché le aziende americane e britanniche la eliminano e cosa la rende utile quando è attesa, come in Italia.
+
+= Photo on a resume
+Foto nel CV
+
+= Should I put a photo on my resume in the US?
+Devo mettere la foto nel CV per gli Stati Uniti?
+
+= No. US employers commonly strip photos to reduce discrimination-claim exposure, and some ATS configurations reject documents with images attached to the candidate record. It creates a problem rather than solving one.
+No. Le aziende americane di solito eliminano le foto per ridurre il rischio di cause per discriminazione, e alcuni ATS rifiutano documenti con immagini. Crea un problema invece di risolverlo.
+
+= Do European employers expect a photo?
+Le aziende europee si aspettano la foto?
+
+= In much of continental Europe -- Germany, Austria, Switzerland, France, Spain, Italy and most of central and eastern Europe -- a photo is normal and its absence can be noticed. The UK and Ireland are the exception and follow the US convention.
+In gran parte dell'Europa continentale — Germania, Austria, Svizzera, Francia, Spagna, Italia e quasi tutta l'Europa centrale e orientale — la foto è normale e la sua assenza può essere notata. Regno Unito e Irlanda fanno eccezione e seguono l'uso americano.
+
+= Does a photo affect ATS parsing?
+La foto influisce sulla lettura degli ATS?
+
+= The parser ignores the image, so it does no parsing harm. The risk is human and policy-based, not technical -- except where a specific employer configuration rejects image-bearing files.
+Il software ignora l'immagine, quindi non danneggia la lettura. Il rischio è umano e legato alle regole aziendali, non tecnico, salvo configurazioni che rifiutano i file con immagini.
+
+= What should a resume photo look like?
+Come deve essere la foto del CV?
+
+= A recent head-and-shoulders shot, plain background, even light, business dress matching the sector, neutral or slightly warm expression. Not a cropped holiday photo and not a passport picture.
+Uno scatto recente dalle spalle in su, sfondo semplice, luce uniforme, abbigliamento adatto al settore, espressione neutra o leggermente cordiale. Non una foto di vacanza ritagliata e non una fototessera.
+
+= The short version
+In breve
+
+= Why the English-speaking markets removed it
+Perché i mercati anglofoni l'hanno tolta
+
+= Why continental Europe kept it
+Perché l'Europa continentale l'ha mantenuta
+
+= Asia
+Asia
+
+= When it is expected, make it good
+Quando è attesa, falla bene
+
+= Where the photo sits
+Dove va la foto
+
+= The practical setup
+L'organizzazione pratica
+
+= LinkedIn is different
+LinkedIn è diverso
+
+= This question gets answered as if there were one right answer. There is not — there is a regional convention, and the cost of getting it wrong is that you look like someone who does not know the market they are applying to.
+A questa domanda si risponde come se esistesse una sola risposta giusta. Non c'è: c'è una convenzione locale, e sbagliarla ti fa sembrare qualcuno che non conosce il mercato a cui si candida.
+
+= <1>Leave it off:</1> United States, Canada, United Kingdom, Ireland, Australia, New Zealand.
+<1>Lasciala fuori:</1> Stati Uniti, Canada, Regno Unito, Irlanda, Australia, Nuova Zelanda.
+
+= <1>Put it on:</1> Germany, Austria, Switzerland, France, Spain, Portugal, Italy, Belgium, Netherlands (increasingly optional), Poland, Czechia, Hungary, Romania, the Balkans, most of Latin America, China, Japan, South Korea, Taiwan, much of the Middle East, parts of Africa.
+<1>Mettila:</1> Germania, Austria, Svizzera, Francia, Spagna, Portogallo, Italia, Belgio, Paesi Bassi (sempre più facoltativa), Polonia, Cechia, Ungheria, Romania, Balcani, gran parte dell'America Latina, Cina, Giappone, Corea del Sud, Taiwan, gran parte del Medio Oriente, parte dell'Africa.
+
+= <1>Check first:</1> Nordics (varies, often omitted), India (varies by sector), Singapore and Hong Kong (often omitted in multinationals, common in local firms), South Africa.
+<1>Verifica prima:</1> Paesi nordici (varia, spesso assente), India (dipende dal settore), Singapore e Hong Kong (spesso assente nelle multinazionali, comune nelle aziende locali), Sudafrica.
+
+= When you genuinely cannot tell: leave it off. A missing photo is a smaller deviation than an unexpected one.
+Quando proprio non lo sai: lasciala fuori. Una foto mancante è uno scostamento più piccolo di una inattesa.
+
+= Not squeamishness — liability.
+Non per pudore, ma per responsabilità legale.
+
+= In the US, a rejected candidate can allege discrimination on the basis of race, age, sex or disability. A photo in the file makes that allegation easier to make and harder to defend, because it proves the employer had the information. Many companies therefore strip photos before a hiring manager sees anything, and some ask you not to send one. The UK, Ireland, Canada, Australia and New Zealand follow the same logic.
+Negli Stati Uniti un candidato scartato può denunciare una discriminazione per etnia, età, sesso o disabilità. Una foto nel file rende l'accusa più facile da sollevare e più difficile da respingere, perché prova che l'azienda aveva l'informazione. Per questo molte aziende eliminano le foto prima che il responsabile veda qualcosa, e alcune chiedono di non inviarle. Regno Unito, Irlanda, Canada, Australia e Nuova Zelanda seguono la stessa logica.
+
+= The practical consequence is that a photo does not help you in those markets even slightly, and it can send your file down a different path.
+La conseguenza pratica è che in quei mercati la foto non ti aiuta nemmeno un po' e può mandare il tuo file su un percorso diverso.
+
+= A CV there is closer to a formal personal record than a marketing document. Personal details — date of birth, nationality, sometimes marital status — have historically been part of it, and the photo goes with that. The Europass format, which some EU institutions still request by name, has fields for exactly these.
+Lì il CV è più vicino a un documento personale formale che a uno di marketing. I dati personali — data di nascita, nazionalità, a volte stato civile — ne hanno sempre fatto parte, e la foto va con quelli. Il formato Europass, che alcune istituzioni dell'UE chiedono ancora per nome, ha campi proprio per questo.
+
+= In Germany the convention is particularly strong: a <1>Bewerbungsfoto</1> is a specific category of professional photography, and a cheap or casual photo reads worse than none. In France, Spain and Italy it is normal but less formalised.
+In Germania la convenzione è particolarmente forte: la <1>Bewerbungsfoto</1> è una categoria specifica di fotografia professionale, e una foto economica o casuale fa una figura peggiore di nessuna. In Francia, Spagna e Italia è normale ma meno formalizzata.
+
+= There is a working note on Europass and its optional fields on the <1>Europass template page</1>.
+C'è una nota pratica su Europass e i suoi campi facoltativi nella <1>pagina del modello Europass</1>.
+
+= <1>Japan</1> has the most structured convention of all: the <2>rirekisho</2> is a standard form with a defined photo box, and the photo is expected to follow specific rules on size, background and dress.
+<1>Giappone</1>: la convenzione più strutturata. Il <2>rirekisho</2> è un modulo standard con un riquadro per la foto, che deve rispettare regole precise su dimensioni, sfondo e abbigliamento.
+
+= <1>South Korea, China and Taiwan</1> generally expect a photo on a local-format resume.
+<1>Corea del Sud, Cina e Taiwan</1> si aspettano in genere una foto nel CV di formato locale.
+
+= <1>India</1> varies — common in some sectors, absent in tech and multinationals.
+<1>India</1>: varia. Comune in alcuni settori, assente nel tech e nelle multinazionali.
+
+= <1>Singapore and Hong Kong</1> often omit it at multinationals and include it at local firms.
+<1>Singapore e Hong Kong</1> spesso la omettono nelle multinazionali e la includono nelle aziende locali.
+
+= A weak photo is worse than no photo in a market where photos are normal, because it becomes evidence of judgement.
+Dove le foto sono normali, una foto debole è peggio di nessuna foto, perché diventa una prova del tuo giudizio.
+
+= Do:
+Da fare:
+
+= Recent — within about two years
+Recente, entro circa due anni
+
+= Head and shoulders, face taking up most of the frame
+Dalle spalle in su, con il viso che occupa gran parte dell'inquadratura
+
+= Plain, uncluttered background
+Sfondo semplice e ordinato
+
+= Even, soft light from the front
+Luce morbida e uniforme, frontale
+
+= Business dress matching the sector you are applying to
+Abbigliamento adatto al settore in cui ti candidi
+
+= Neutral or slightly warm expression, looking at the camera
+Espressione neutra o leggermente cordiale, sguardo in camera
+
+= Sharp, correctly exposed, decent resolution
+Nitida, ben esposta, con una buona risoluzione
+
+= Do not:
+Da evitare:
+
+= Crop yourself out of a group photo — someone's shoulder is always still there
+Ritagliarti da una foto di gruppo: la spalla di qualcuno resta sempre
+
+= Use a passport photo; the lighting and expression are wrong for this
+Usare una fototessera: luce ed espressione non sono adatte
+
+= Use a holiday, wedding or gym photo
+Usare foto di vacanze, matrimoni o palestra
+
+= Use sunglasses, a hat, or heavy filters
+Occhiali da sole, cappello o filtri pesanti
+
+= Use a selfie, unless it is genuinely indistinguishable from a portrait
+I selfie, a meno che siano davvero indistinguibili da un ritratto
+
+= Use a photo where you are visibly ten years younger
+Una foto in cui hai visibilmente dieci anni di meno
+
+= If a professional shot is not realistic, a plain wall, a window for light and someone else holding a phone at eye level gets you most of the way there.
+Se uno scatto professionale non è possibile, una parete semplice, la luce di una finestra e qualcuno che tiene il telefono all'altezza degli occhi bastano quasi del tutto.
+
+= Position is set by the template, and the difference is real: a small circular avatar in a header reads as a modern touch, while a large formal portrait top-right reads as a traditional European CV.
+La posizione la decide il modello, e la differenza è reale: un piccolo ritratto tondo in testata sembra un tocco moderno, un grande ritratto formale in alto a destra sembra un CV europeo tradizionale.
+
+= <1>Small header avatar</1> — Professional, Modern, Classic, Aurora, Student
+<1>Piccola in testata</1> — Professionale, Moderno, Classico, Aurora, Studente
+
+= <1>Formal portrait block</1> — Europass, Minimal Formal, Modern Right, Portfolio
+<1>Ritratto formale</1> — Europass, Minimal formale, Moderno destro, Portfolio
+
+= <1>Sidebar portrait</1> — Portfolio, Freelancer, Infographic, Software Engineer
+<1>Ritratto nella barra laterale</1> — Portfolio, Freelance, Infografica, Sviluppatore software
+
+= <1>No photo by design</1> — ATS Friendly, Harvard Style, LaTeX Style, Academic CV, Swiss, Consulting
+<1>Senza foto per scelta</1> — ATS Friendly, Stile Harvard, Stile LaTeX, CV accademico, Svizzero, Consulenza
+
+= In every template the photo is optional, and removing it rebalances the header rather than leaving a hole — so keeping one version with and one without costs nothing.
+In ogni modello la foto è facoltativa, e toglierla riequilibra l'intestazione senza lasciare un buco: tenere una versione con e una senza non costa nulla.
+
+= If you are applying across regions, this is the thing worth doing: keep the same content and switch the photo per market.
+Se ti candidi in più Paesi, è la cosa da fare: stessi contenuti, foto accesa o spenta secondo il mercato.
+
+= Applying to Berlin and Boston in the same week? Photo on for one, off for the other.
+Ti candidi a Berlino e Boston nella stessa settimana? Con foto per una, senza per l'altra.
+
+= Not sure about the market? Off.
+Non sei sicuro del mercato? Senza.
+
+= Explicitly asked for one? On, and make it a good one.
+La chiedono espressamente? Con foto, e che sia buona.
+
+= Always have a photo on LinkedIn, everywhere, including the US and UK. It is a network profile rather than an application document, the norms are different, and profiles without a photo get materially less engagement.
+Su LinkedIn metti sempre una foto, ovunque, anche negli USA e nel Regno Unito. È un profilo di rete e non una candidatura, le norme sono diverse e i profili senza foto ricevono decisamente meno attenzione.
+
+= Photo on or off in one click
+Con o senza foto, in un clic
+
+= Every template rebalances its header automatically when you remove the photo.
+Ogni modello riequilibra da solo l'intestazione quando togli la foto.
+
+= Open the Europass template
+Apri il modello Europass
+
+= How Long Should a Resume Be? (One Page or Two) | ResumeElite
+Quanto deve essere lungo un CV? Una o due pagine | ResumeElite
+
+= When one page is right, when two is better, what belongs on the second page, and how to cut a line without shrinking the font to nine point.
+Quando basta una pagina, quando due sono meglio, cosa va nella seconda e come tagliare una riga senza ridurre il carattere a nove punti.
+
+= How long should a resume be
+Quanto deve essere lungo un CV
+
+= Should a resume be one page or two?
+Il CV deve essere di una o due pagine?
+
+= One page for early career and most industry roles. Two once you have several roles worth genuine detail. The deciding factor is whether the second page is quantified work or padding.
+Una pagina a inizio carriera e per la maggior parte dei ruoli. Due quando hai diversi ruoli che meritano dettagli. Decide se la seconda pagina è lavoro misurato o riempitivo.
+
+= Is a two-page resume unprofessional?
+Un CV di due pagine è poco professionale?
+
+= No, and the one-page rule is often overstated. A two-page resume full of specific, quantified work reads better than a single page that had to shrink to 9pt to fit.
+No, e la regola della pagina unica è spesso esagerata. Due pagine piene di lavoro concreto e misurato si leggono meglio di una sola ridotta a 9pt per farci stare tutto.
+
+= What should go on the second page of a resume?
+Cosa va nella seconda pagina del CV?
+
+= Continuation of your work history, then education, then anything supporting -- certifications, publications, selected projects. Never start page two with skills and hobbies.
+Il seguito delle esperienze, poi la formazione, poi ciò che sostiene il resto: certificazioni, pubblicazioni, progetti scelti. Non iniziare mai la seconda pagina con competenze e hobby.
+
+= Does an ATS care how long my resume is?
+All'ATS interessa la lunghezza del CV?
+
+= No. Parsers handle multiple pages without difficulty. Length is a human-attention question, not a technical one.
+No. I software leggono più pagine senza difficoltà. La lunghezza è una questione di attenzione umana, non tecnica.
+
+= The short answer
+La risposta breve
+
+= The real rule
+La vera regola
+
+= What makes a second page legitimate
+Cosa giustifica una seconda pagina
+
+= What makes a second page padding
+Cosa rende la seconda pagina un riempitivo
+
+= Cutting without shrinking the font
+Tagliare senza ridurre il carattere
+
+= Templates for when you genuinely have too much
+Modelli per quando hai davvero troppo
+
+= The federal and academic exceptions
+Le eccezioni: federale e accademico
+
+= The one-line-over problem
+Quando avanza una riga
+
+= Ask ten recruiters and you will get "one page" from some and "however long it needs" from others. Both are right, because they are answering about different candidates.
+Chiedi a dieci recruiter: alcuni diranno «una pagina», altri «quanto serve». Hanno ragione tutti, perché pensano a candidati diversi.
+
+= Situation
+Situazione
+
+= Student or new graduate
+Studente o neolaureato
+
+= Under about five years of experience
+Meno di circa cinque anni di esperienza
+
+= Five to fifteen years
+Da cinque a quindici anni
+
+= One or two
+Una o due
+
+= Senior, or a long specialised record
+Senior, o lungo percorso specializzato
+
+= Two
+Due
+
+= As long as the record needs
+Quanto richiede il percorso
+
+= US federal application
+Candidatura federale USA
+
+= Often three to five
+Spesso da tre a cinque
+
+= <1>Every line has to be information.</1> Length stops being the question once that is true.
+<1>Ogni riga deve essere informazione.</1> Quando è così, la lunghezza smette di essere la domanda.
+
+= A tight single page of specific, quantified work beats two pages where the second is skills lists and hobbies. Two pages of specific, quantified work beats a single page that had to shrink to 9pt and lose the whitespace to fit.
+Una pagina densa di lavoro concreto e misurato batte due pagine in cui la seconda è fatta di competenze e hobby. Due pagine di lavoro concreto e misurato battono una pagina ridotta a 9pt che ha perso lo spazio bianco per farci stare tutto.
+
+= So the test is not "how many pages" but: <1>if I removed this line, would the reader know less about whether I can do the job?</1> If not, cut it.
+Quindi la prova non è «quante pagine», ma: <1>se tolgo questa riga, chi legge saprà meno se so fare il lavoro?</1> Se no, tagliala.
+
+= More roles that are still relevant, each with real detail
+Altri ruoli ancora pertinenti, ognuno con dettagli reali
+
+= Certifications that matter in your field
+Certificazioni che contano nel tuo settore
+
+= Publications, patents, conference talks
+Pubblicazioni, brevetti, interventi a convegni
+
+= Selected projects, described with outcomes
+Progetti scelti, descritti con i risultati
+
+= Professional service, board or committee roles
+Incarichi in ordini, consigli o commissioni
+
+= A skills list that repeats what the bullets already show
+Un elenco di competenze che ripete ciò che i punti già dimostrano
+
+= Hobbies and interests, unless genuinely notable
+Hobby e interessi, a meno che siano davvero notevoli
+
+= "References available on request"
+«Referenze disponibili su richiesta»
+
+= Jobs from more than fifteen years ago with full bullets
+Lavori di oltre quindici anni fa con tutti i dettagli
+
+= Anything from before your degree, once you have a degree
+Tutto ciò che precede la laurea, una volta laureati
+
+= A second summary, or a "career objective" restating the first
+Un secondo profilo o un «obiettivo professionale» che ripete il primo
+
+= If your second page is mostly the padding list, you have a one-page resume with a formatting problem.
+Se la tua seconda pagina è fatta soprattutto di riempitivo, hai un CV di una pagina con un problema di formattazione.
+
+= Do not go below about 10pt, and do not remove the margins. A cramped page reads as someone trying to hide the length. Instead:
+Non scendere sotto i 10pt circa e non eliminare i margini. Una pagina stipata sembra un tentativo di nascondere la lunghezza. Piuttosto:
+
+= <1>Cut the oldest bullets first.</1> Your 2014 job needs one line. Nobody has been rejected for saying less about a job they left a decade ago.
+<1>Taglia prima i punti più vecchi.</1> Al lavoro del 2014 basta una riga. Nessuno è stato scartato per aver detto meno di un lavoro lasciato dieci anni fa.
+
+= <1>Delete the duties.</1> Any bullet that only describes what the role involved rather than what you achieved is a free cut.
+<1>Elimina le mansioni.</1> Ogni punto che descrive solo cosa prevedeva il ruolo, e non cosa hai ottenuto, si taglia senza perdite.
+
+= <1>Merge repeated work.</1> If you did the same job at three companies, say the common part once at the most recent, then note only what was different.
+<1>Unisci il lavoro ripetuto.</1> Se hai fatto la stessa cosa in tre aziende, scrivi la parte comune una volta, nella più recente, poi annota solo le differenze.
+
+= <1>Shorten the summary.</1> Four lines becomes three. Most summaries have a first sentence that says nothing.
+<1>Accorcia il profilo.</1> Quattro righe diventano tre. Quasi tutti i profili hanno una prima frase che non dice nulla.
+

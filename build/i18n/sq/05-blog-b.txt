@@ -1,0 +1,1110 @@
+= <1>Cut adjectives.</1> "Successfully delivered a comprehensive redesign" is "Delivered a redesign". No information lost.
+<1>Hiq mbiemrat.</1> "Realizova me sukses një ridizajnim gjithëpërfshirës" është "Realizova një ridizajnim". Nuk humbet asnjë informacion.
+
+= <1>Drop the address.</1> City and country is enough. Nobody posts letters.
+<1>Hiq adresën.</1> Mjaftojnë qyteti dhe shteti. Askush nuk dërgon letra.
+
+= <1>Drop the skills that are implied.</1> If you list a role as a data analyst, "Microsoft Excel" is not news.
+<1>Hiq aftësitë që nënkuptohen.</1> Nëse ke punuar si analist të dhënash, "Microsoft Excel" nuk është lajm.
+
+= That list usually finds five to ten lines without touching anything that matters.
+Kjo listë zakonisht gjen pesë deri në dhjetë rreshta pa prekur asgjë të rëndësishme.
+
+= Some careers do not fit a page without help.
+Disa karriera nuk hyjnë në një faqe pa ndihmë.
+
+= <1>Compact</1> is the densest layout here — tighter leading, smaller section gaps, still readable. <2>Consulting</2> is the McKinsey-style convention, built to put a lot on one page. <3>Clean Sidebar</3> takes a different approach: it moves the short items — skills, languages, courses — into a quiet right rail so the main column stays spacious.
+<1>Kompakt</1> është pamja më e dendur këtu: rreshta më të afërt, hapësira më të vogla mes seksioneve, por ende e lexueshme. <2>Konsulencë</2> ndjek stilin McKinsey, i bërë për të futur shumë në një faqe. <3>Kolonë e pastër</3> bën ndryshe: i kalon zërat e shkurtër — aftësi, gjuhë, kurse — në një kolonë të qetë djathtas, që kolona kryesore të mbetet e hapur.
+
+= All three are in the <1>professional collection</1>, and the editor shows the page edges live so you can see the moment you cross onto page two.
+Të tri janë te <1>koleksioni profesional</1>, dhe editori i tregon kufijtë e faqes drejtpërdrejt, ndaj e sheh menjëherë kur kalon në faqen e dytë.
+
+= <1>US federal applications</1> work differently. USAJOBS resumes are expected to be detailed: hours per week, supervisor contact details, series and grade, explicit duties. Three to five pages is normal, and being too brief is the actual risk. The Federal Style template has the fields for this.
+<1>Aplikimet federale në SHBA</1> funksionojnë ndryshe. CV-të për USAJOBS pritet të jenë të hollësishme: orë në javë, kontakti i eprorit, seria dhe grada, detyrat e shprehura. Tri deri në pesë faqe janë normale, dhe rreziku i vërtetë është të jesh tepër i shkurtër. Shablloni Stil federal i ka fushat për këtë.
+
+= <1>Academic CVs</1> have no page limit and are not resumes. Publications, funding, teaching and service all belong there in full. See <2>resume vs CV</2> and the <3>academic templates</3>.
+<1>CV-të akademike</1> nuk kanë kufi faqesh dhe nuk janë CV pune. Botimet, financimet, mësimdhënia dhe shërbimi hyjnë aty të plota. Shiko <2>resume apo CV</2> dhe <3>shabllonet akademike</3>.
+
+= Almost everyone hits this: one or two lines onto page two.
+Pothuajse të gjithëve u ndodh: një a dy rreshta kalojnë në faqen e dytë.
+
+= Do not solve it by shrinking type or removing white space. Cut two words from three bullets. Adjectives and hedges — "successfully", "responsible for", "helped to", "various" — are usually enough on their own, and the resume reads better afterwards.
+Mos e zgjidh duke ulur shkronjën ose duke hequr hapësirën e bardhë. Hiq nga dy fjalë në tri pika. Mbiemrat dhe mbushjet — "me sukses", "përgjegjës për", "ndihmova në", "të ndryshme" — zakonisht mjaftojnë, dhe CV-ja lexohet më mirë pas kësaj.
+
+= See your page breaks as you type
+Shihi ndarjet e faqes ndërsa shkruan
+
+= The editor shows the A4 page edges live, so you know when you have gone over.
+Editori i tregon kufijtë e faqes A4 drejtpërdrejt, ndaj e di kur ke kaluar.
+
+= Open the Compact template
+Hap shabllonin Kompakt
+
+= Resume Keywords: Matching a Job Post | ResumeElite
+Fjalët kyçe në CV: si të përputhesh me shpalljen | ResumeElite
+
+= A repeatable ten-minute method for pulling the right keywords out of a job posting and getting them into your resume without keyword stuffing.
+Një metodë dhjetëminutëshe për të nxjerrë fjalët e duhura kyçe nga një shpallje pune dhe për t'i futur në CV pa e mbushur kot.
+
+= Resume keywords
+Fjalët kyçe në CV
+
+= How many keywords should a resume have?
+Sa fjalë kyçe duhet të ketë një CV?
+
+= There is no target number. Cover the posting's must-haves in your own true sentences and stop. If you are counting keywords rather than describing work, you have already gone wrong.
+Nuk ka një numër të caktuar. Mbuloji kërkesat e domosdoshme të shpalljes me fjali të tuat, të vërteta, dhe ndalu. Nëse po numëron fjalë kyçe në vend që të përshkruash punë, ke gabuar tashmë.
+
+= Where should keywords go on a resume?
+Ku duhet të vendosen fjalët kyçe në CV?
+
+= Inside the experience bullets first, because that is where they are evidenced. The skills section second. A summary can carry two or three. Never a standalone keyword block.
+Së pari brenda pikave të përvojës, sepse aty dëshmohen. Seksioni i aftësive vjen i dyti. Përmbledhja mban dy a tri. Asnjëherë një bllok më vete me fjalë kyçe.
+
+= Is keyword stuffing detectable?
+A zbulohet mbushja me fjalë kyçe?
+
+= Easily. Paste any resume as plain text and a padded list is obvious in seconds. Since a human makes the actual decision, it fails at exactly the point that matters.
+Lehtë. Ngjite çdo CV si tekst të thjeshtë dhe lista e fryrë duket brenda sekondash. Meqë vendimin e merr një njeri, dështon pikërisht aty ku ka rëndësi.
+
+= Should I copy phrases directly from the job description?
+A duhet t'i kopjoj frazat drejtpërdrejt nga shpallja?
+
+= Copy the vocabulary for things you genuinely did -- if they say 'stakeholder management', use that phrase. Do not copy whole responsibility sentences; that reads as if you have described their job rather than yours.
+Merr fjalorin për gjëra që i ke bërë vërtet: nëse thonë 'menaxhim i palëve të interesit', përdore atë frazë. Mos kopjo fjali të tëra detyrash; duket sikur ke përshkruar punën e tyre dhe jo tënden.
+
+= Why vocabulary matters at all
+Pse ka rëndësi fjalori
+
+= The ten-minute method
+Metoda dhjetëminutëshe
+
+= What not to do
+Çfarë të mos bësh
+
+= A worked example
+Një shembull i punuar
+
+= Where this stops mattering
+Ku nuk ka më rëndësi
+
+= Two things get called keyword optimisation and they are not the same.
+Dy gjëra quhen optimizim me fjalë kyçe, dhe nuk janë e njëjta gjë.
+
+= <1>Mirroring</1> is using the employer's words for work you genuinely did. It is legitimate, it helps both parsers and human readers, and it takes ten minutes.
+<1>Pasqyrimi</1> është përdorimi i fjalëve të punëdhënësit për punë që e ke bërë vërtet. Është i ndershëm, ndihmon si sistemet ashtu edhe njerëzit, dhe zgjat dhjetë minuta.
+
+= <1>Stuffing</1> is padding the document with terms to game a score. It is detectable in seconds and it ends applications.
+<1>Mbushja</1> është fryrja e dokumentit me terma për të mashtruar një pikëzim. Zbulohet brenda sekondash dhe e mbyll aplikimin.
+
+= This is the method for the first one.
+Kjo është metoda për të parën.
+
+= Two mechanisms, both mundane.
+Dy mekanizma, të dy krejt të zakonshëm.
+
+= Where an ATS scores at all, it usually scores overlap between the requisition text and your document. It does not know that "worked with people across the business" and "stakeholder management" describe the same thing.
+Kur një ATS jep pikë, zakonisht mat përputhjen mes tekstit të shpalljes dhe dokumentit tënd. Nuk e di se "punova me njerëz nga gjithë kompania" dhe "menaxhim i palëve të interesit" përshkruajnë të njëjtën gjë.
+
+= More importantly, a <1>human</1> skimming for seven seconds is pattern-matching against the posting they just wrote. If they are looking for "revenue operations" and your resume says "sales support", you are asking them to do a translation they have no time for.
+Më e rëndësishmja, një <1>njeri</1> që hedh një sy shtatë sekonda e krahason me shpalljen që sapo ka shkruar. Nëse kërkon "operacione të ardhurash" dhe CV-ja jote thotë "mbështetje shitjesh", po i kërkon një përkthim për të cilin nuk ka kohë.
+
+= There is more on what parsers actually do in <1>how ATS software works</1>.
+Më shumë për atë që bëjnë vërtet këto sisteme te <1>si funksionon ATS-ja</1>.
+
+= 1. Paste the posting into a plain document
+1. Ngjite shpalljen në një dokument të thjeshtë
+
+= Strip the boilerplate: benefits, company mission, equal-opportunity statement. What is left is the requirement.
+Hiq pjesët standarde: përfitimet, misionin e kompanisë, deklaratën për mundësi të barabarta. Ajo që mbetet është kërkesa.
+
+= 2. Mark three groups
+2. Shëno tri grupe
+
+= <1>Hard requirements</1> — named tools, certifications, languages, degrees, years. These are the ones a filter might key on.
+<1>Kërkesat e forta</1> — mjete me emër, certifikime, gjuhë, diploma, vite. Këto janë ato që mund t'i përdorë një filtër.
+
+= <1>Repeated concepts</1> — anything said twice or in both the responsibilities and requirements. Repetition is the employer telling you what matters.
+<1>Konceptet e përsëritura</1> — çdo gjë e thënë dy herë, ose si te detyrat ashtu edhe te kërkesat. Përsëritja është punëdhënësi që të thotë çfarë ka rëndësi.
+
+= <1>Their vocabulary choices</1> — where they picked one term over an equivalent: "revenue operations" not "sales ops"; "stakeholder management" not "cross-functional collaboration"; "SRE" not "DevOps".
+<1>Zgjedhjet e tyre të fjalëve</1> — aty ku kanë zgjedhur një term në vend të një tjetri: "revenue operations" dhe jo "sales ops"; "menaxhim i palëve të interesit" dhe jo "bashkëpunim ndërfunksional"; "SRE" dhe jo "DevOps".
+
+= That third group is the one people miss, and it is the cheapest to fix.
+Grupi i tretë është ai që njerëzit e harrojnë, dhe rregullohet më lehtë se të tjerët.
+
+= 3. Sort your list honestly
+3. Ndaje listën me sinqeritet
+
+= Three columns:
+Tri kolona:
+
+= <1>Have it, said it.</1> Already on your resume in their words. Nothing to do.
+<1>E kam dhe e kam thënë.</1> Është tashmë në CV me fjalët e tyre. Asgjë për të bërë.
+
+= <1>Have it, said it differently.</1> The real work. Rewrite in their vocabulary.
+<1>E kam, por e kam thënë ndryshe.</1> Këtu është puna e vërtetë. Rishkruaje me fjalorin e tyre.
+
+= <1>Do not have it.</1> Leave alone. Do not add it.
+<1>Nuk e kam.</1> Lëre. Mos e shto.
+
+= That last column is where the temptation lives. Adding a tool you have not used gets you an interview you will fail, which is worse than the rejection.
+Te kjo kolona e fundit tundohesh. Nëse shton një mjet që nuk e ke përdorur, fiton një intervistë ku do të dështosh, gjë që është më keq se refuzimi.
+
+= 4. Rewrite the middle column
+4. Rishkruaj kolonën e mesit
+
+= Not by appending keywords — by changing the words already in the sentence.
+Jo duke shtuar fjalë kyçe në fund, por duke ndryshuar fjalët që janë tashmë në fjali.
+
+= Posting says <1>stakeholder management</1>. You have:
+Shpallja thotë <1>menaxhim i palëve të interesit</1>. Ti ke:
+
+= Worked with people across the business to agree priorities.
+Punova me njerëz nga gjithë kompania për të rënë dakord për prioritetet.
+
+= Rewrite:
+Rishkruaje:
+
+= Ran stakeholder management across finance, ops and engineering to agree a single quarterly priority list for 40+ requests.
+Drejtova menaxhimin e palëve të interesit mes financës, operacioneve dhe inxhinierisë për një listë të vetme tremujore prioritetesh me mbi 40 kërkesa.
+
+= Same fact, their vocabulary, and now with scope.
+I njëjti fakt, fjalori i tyre, dhe tani me shtrirje.
+
+= Posting says <1>incident response</1> and you wrote <2>fixing outages</2>:
+Shpallja thotë <1>reagim ndaj incidenteve</1> dhe ti ke shkruar <2>rregullim ndërprerjesh</2>:
+
+= Owned incident response on a 24/7 rota; cut mean time to recovery from 90 to 25 minutes across 18 months.
+Përgjigjesha për reagimin ndaj incidenteve në turne 24/7; ula kohën mesatare të rikthimit nga 90 në 25 minuta brenda 18 muajsh.
+
+= 5. Put them where they count
+5. Vendosi aty ku vlejnë
+
+= <1>Experience bullets</1> — first choice always. A keyword inside a sentence about work you did is evidenced. The same word in a list is a claim.
+<1>Pikat e përvojës</1> — gjithmonë zgjedhja e parë. Një fjalë kyçe brenda një fjalie për punë që e ke bërë është e dëshmuar. E njëjta fjalë në një listë është vetëm pretendim.
+
+= <1>Skills section</1> — second. Group it, and only include what you can defend.
+<1>Seksioni i aftësive</1> — i dyti. Grupoje dhe përfshi vetëm atë që mund ta mbrosh.
+
+= <1>Summary</1> — two or three, no more.
+<1>Përmbledhja</1> — dy a tri, jo më shumë.
+
+= <1>Job titles</1> — if your internal title was unusual, the common equivalent in brackets is fair: "Delivery Lead (Engineering Manager)".
+<1>Titujt e punës</1> — nëse titulli yt i brendshëm ishte i pazakontë, është e drejtë të shënosh në kllapa atë të zakonshëm: "Drejtues dorëzimi (Menaxher inxhinierie)".
+
+= 6. Handle acronyms once
+6. Shkurtesat vetëm një herë
+
+= Spell it out with the abbreviation once — "Search Engine Optimisation (SEO)" — then use whichever form the posting uses. That covers both matches without repeating yourself.
+Shkruaje një herë të plotë bashkë me shkurtesën — "Optimizim për motorët e kërkimit (SEO)" — pastaj përdor formën që përdor shpallja. Kështu i mbulon të dyja pa u përsëritur.
+
+= <1>No keyword block.</1> A grey list at the bottom is visible to every human reader and signals that you optimised rather than wrote.
+<1>Asnjë bllok fjalësh kyçe.</1> Një listë gri në fund e sheh çdo lexues dhe tregon se ke optimizuar në vend që të shkruash.
+
+= <1>No white text.</1> Paste any PDF as plain text and it appears immediately. This is one of the few things that gets a candidate remembered rather than just rejected.
+<1>Asnjë tekst i bardhë.</1> Ngjite çdo PDF si tekst të thjeshtë dhe shfaqet menjëherë. Është nga të paktat gjëra që e bëjnë një kandidat të mbahet mend për keq, jo thjesht të refuzohet.
+
+= <1>Do not copy responsibility sentences.</1> Lifting "Responsible for developing and executing the regional marketing strategy" from the posting describes their vacancy, not your record. Reviewers who wrote the posting recognise their own sentences.
+<1>Mos kopjo fjali detyrash.</1> Nëse merr nga shpallja "Përgjegjës për hartimin dhe zbatimin e strategjisë rajonale të marketingut", përshkruan vendin e tyre të lirë dhe jo historikun tënd. Ata që e shkruan shpalljen i njohin fjalitë e veta.
+
+= <1>Do not tailor everything.</1> Rewriting a whole resume per application is not sustainable and does not pay. The summary, the skills order and two or three bullets is enough.
+<1>Mos përshtat gjithçka.</1> Rishkrimi i gjithë CV-së për çdo aplikim nuk mbahet dot dhe nuk ia vlen. Mjaftojnë përmbledhja, radha e aftësive dhe dy a tri pika.
+
+= Posting extract:
+Pjesë nga shpallja:
+
+= Looking for a Revenue Operations Manager to own our Salesforce instance, improve forecast accuracy and partner with Sales and Finance on quota planning. Experience with dbt and a BI tool required.
+Kërkojmë një menaxher të operacioneve të të ardhurave (Revenue Operations) që të administrojë Salesforce-in tonë, të përmirësojë saktësinë e parashikimeve dhe të bashkëpunojë me Shitjet dhe Financën për planifikimin e kuotave. Kërkohet përvojë me dbt dhe një mjet BI.
+
+= Marked up: <1>revenue operations</1>, <2>Salesforce</2>, <3>forecast accuracy</3>, <4>quota planning</4>, <5>dbt</5>, <6>BI tool</6>. Repeated concept: forecasting.
+Të shënuara: <1>operacione të ardhurash</1>, <2>Salesforce</2>, <3>saktësia e parashikimeve</3>, <4>planifikimi i kuotave</4>, <5>dbt</5>, <6>mjet BI</6>. Koncepti që përsëritet: parashikimi.
+
+= Before:
+Para:
+
+= Sales support analyst. Maintained the CRM, built reports for the sales team and helped with the annual targets process.
+Analist i mbështetjes së shitjeve. Mirëmbajta CRM-në, përgatita raporte për ekipin e shitjeve dhe ndihmova me procesin e objektivave vjetorë.
+
+= After:
+Pas:
+
+= Revenue operations analyst. Owned the Salesforce instance for 60 sellers and rebuilt the forecasting model in dbt, lifting quarterly forecast accuracy from 71% to 89%. Partnered with Finance on annual quota planning across 3 regions; reporting in Looker.
+Analist i operacioneve të të ardhurave. Administrova Salesforce-in për 60 shitës dhe rindërtova modelin e parashikimit në dbt, duke e ngritur saktësinë tremujore nga 71% në 89%. Bashkëpunova me Financën për planifikimin vjetor të kuotave në 3 rajone; raportim në Looker.
+
+= Every marked term is there, all of it is true, and it now reads as the same job the posting describes. Note also that "helped with" is gone — see <1>action verbs</1>.
+Çdo term i shënuar është aty, gjithçka është e vërtetë dhe tani lexohet si e njëjta punë që përshkruan shpallja. Vëre edhe se "ndihmova me" është zhdukur: shiko <1>foljet e veprimit</1>.
+
+= Vocabulary matching gets you into consideration for a role you can genuinely do. It does not compensate for a real mismatch, and it does not beat two things that matter more:
+Përputhja e fjalorit të fut në shqyrtim për një rol që mund ta bësh vërtet. Nuk e mbulon një mospërputhje të vërtetë dhe nuk fiton ndaj dy gjërave që vlejnë më shumë:
+
+= <1>Applying early.</1> Recruiters read from the top of a list and stop when they have enough. Week one substantially beats week three.
+<1>Aplikimi herët.</1> Rekrutuesit lexojnë nga maja e listës dhe ndalen kur kanë mjaft. Java e parë fiton dukshëm ndaj së tretës.
+
+= <1>A referral.</1> It usually skips the queue entirely.
+<1>Një rekomandim.</1> Zakonisht e kapërcen krejt radhën.
+
+= Ten minutes of mirroring per application is a good use of time. An hour of keyword engineering is not.
+Dhjetë minuta pasqyrim për aplikim janë kohë e shfrytëzuar mirë. Një orë inxhinieri fjalësh kyçe jo.
+
+= Tailor without retyping
+Përshtate pa rishkruar
+
+= Reorder skills, edit the summary and switch template in one place.
+Rendit aftësitë, ndrysho përmbledhjen dhe shabllonin në një vend të vetëm.
+
+= 180 Resume Action Verbs, Grouped | ResumeElite
+180 folje veprimi për CV, të grupuara | ResumeElite
+
+= A grouped list of 180 resume action verbs by what they signal, plus the sentence structure that makes them work and the four verbs to stop using.
+Listë e grupuar me 180 folje veprimi për CV sipas asaj që tregojnë, struktura e fjalisë që i bën të punojnë dhe shprehjet që duhen lënë.
+
+= What are the best action verbs for a resume?
+Cilat janë foljet më të mira të veprimit për CV?
+
+= The ones that accurately describe what you did. Built, led, cut, launched and negotiated are strong because they are specific about the kind of work, not because they sound impressive.
+Ato që përshkruajnë saktë çfarë ke bërë. Ndërtova, drejtova, ula, nisa dhe negociova janë të forta sepse tregojnë qartë llojin e punës, jo sepse tingëllojnë bukur.
+
+= Should every bullet point start with a verb?
+A duhet të nisë çdo pikë me folje?
+
+= Almost every one, yes. It puts the action in the first two words, which is where a skimming reader is guaranteed to look. The exception is when you lead with the result instead, which is stronger still.
+Pothuajse çdo pikë, po. E vë veprimin te dy fjalët e para, ku shikon me siguri kushdo që lexon shpejt. Përjashtim është kur nis me rezultatin, gjë që është edhe më e fortë.
+
+= Should I use past or present tense?
+Të përdor kohën e shkuar apo të tashmen?
+
+= Present tense for your current role, past tense for everything before it. Be consistent inside each entry -- mixing tenses within one job is the most commonly noticed grammar error on resumes.
+Të tashmen për rolin aktual, të shkuarën për gjithçka para tij. Mbaje të njëjtë brenda çdo zëri: përzierja e kohëve brenda një pune është gabimi gjuhësor që vihet re më shpesh në CV.
+
+= How many different action verbs should I use?
+Sa folje të ndryshme duhet të përdor?
+
+= Enough that you are not repeating one three times in the same entry. Reusing 'managed' for every bullet flattens genuinely different work into one shape.
+Aq sa të mos përsërisësh njërën tri herë në të njëjtin zë. Kur përdor 'menaxhova' për çdo pikë, punë vërtet të ndryshme duken njësoj.
+
+= The structure
+Struktura
+
+= Verbs grouped by what they signal
+Foljet, të grupuara sipas asaj që tregojnë
+
+= The verbs to stop using
+Shprehjet që duhen lënë
+
+= Tense and consistency
+Koha e foljes dhe njëtrajtshmëria
+
+= Do not repeat the same verb
+Mos e përsërit të njëjtën folje
+
+= Where the numbers come from
+Nga vijnë numrat
+
+= A quick pass over your existing resume
+Një kalim i shpejtë mbi CV-në tënde
+
+= Verb lists are the most-shared resume advice and among the least useful, because swapping one word rarely fixes a bullet. "Spearheaded the onboarding project" is not better than "worked on the onboarding project" — it is the same non-information in a louder register.
+Listat e foljeve janë këshilla më e shpërndarë për CV-në dhe ndër më pak të dobishmet, sepse ndryshimi i një fjale rrallë e rregullon një pikë. "Udhëhoqa me vendosmëri projektin e pritjes së klientëve" nuk është më mirë se "punova në projektin e pritjes së klientëve": është i njëjti mosinformacion me zë më të lartë.
+
+= The verb matters once the sentence has something in it. So: the structure first, then the list.
+Folja ka rëndësi sapo fjalia ka diçka brenda. Prandaj: së pari struktura, pastaj lista.
+
+= Verb, object, scope, result.
+Folje, objekt, shtrirje, rezultat.
+
+= Rebuilt the first-run onboarding flow for 40k monthly signups, cutting drop-off 34%.
+Rindërtova hyrjen e parë për 40 mijë regjistrime në muaj, duke ulur braktisjen me 34%.
+
+= <1>Rebuilt</1> — the verb, and specific about what kind of work it was
+<1>Rindërtova</1> — folja, që tregon qartë çfarë lloj pune ishte
+
+= <1>the first-run onboarding flow</1> — the object
+<1>hyrjen e parë</1> — objekti
+
+= <1>for 40k monthly signups</1> — scope, which gives the reader scale
+<1>për 40 mijë regjistrime në muaj</1> — shtrirja, që i jep lexuesit përmasën
+
+= <1>cutting drop-off 34%</1> — the result
+<1>duke ulur braktisjen me 34%</1> — rezultati
+
+= Drop any element and it weakens. Drop the result and you have a job description.
+Hiq cilindo element dhe dobësohet. Hiq rezultatin dhe të mbetet një përshkrim pune.
+
+= An even stronger variant leads with the outcome, because the first words carry most:
+Një variant edhe më i fortë nis me rezultatin, sepse fjalët e para peshojnë më shumë:
+
+= Cut onboarding drop-off 34% by rebuilding the first-run flow for 40k monthly signups.
+Ula braktisjen me 34% duke rindërtuar hyrjen e parë për 40 mijë regjistrime në muaj.
+
+= Use that when the number is genuinely good. Use verb-first when it is not.
+Përdore kur numri është vërtet i mirë. Kur nuk është, nis me foljen.
+
+= Pick from the group that matches what you actually did. That is the whole method — these are not synonyms for each other.
+Zgjidh nga grupi që i përgjigjet asaj që ke bërë vërtet. Kjo është gjithë metoda: këto nuk janë sinonime të njëra-tjetrës.
+
+= You built or created something
+Ndërtove ose krijove diçka
+
+= built, designed, developed, engineered, created, launched, shipped, prototyped, architected, authored, established, founded, introduced, produced, assembled, implemented, deployed, released, published, drafted, formulated, initiated
+ndërtova, dizajnova, zhvillova, projektova, krijova, nisa, lansova, prototipova, konceptova, autorova, themelova, ngrita, prezantova, prodhova, montova, zbatova, vura në punë, nxora në treg, botova, hartova, formulova, iniciova
+
+= You improved something that existed
+Përmirësove diçka që ekzistonte
+
+= improved, streamlined, optimised, refined, redesigned, rebuilt, upgraded, modernised, simplified, consolidated, restructured, reworked, accelerated, tightened, standardised, automated, refactored, migrated, replaced, reorganised
+përmirësova, thjeshtova, optimizova, rafinova, ridizajnova, rindërtova, përditësova, modernizova, lehtësova, konsolidova, ristrukturova, ripunova, përshpejtova, forcova, standardizova, automatizova, rifaktorizova, migrova, zëvendësova, riorganizova
+
+= You reduced or removed something
+Ule ose hoqe diçka
+
+= reduced, cut, eliminated, decreased, lowered, minimised, halved, resolved, removed, deprecated, retired, prevented, contained, mitigated, offset
+ula, shkurtova, eliminova, pakësova, zbrita, minimizova, përgjysmova, zgjidha, hoqa, mbylla, tërhoqa, parandalova, frenova, zbuta, kompensova
+
+= You increased or grew something
+Rrite diçka
+
+= grew, increased, raised, doubled, tripled, expanded, scaled, boosted, extended, strengthened, accelerated, generated, drove, lifted, multiplied
+rrita, shtova, ngrita, dyfishova, trefishova, zgjerova, shkallëzova, nxita, shtriva, fuqizova, përshpejtova, gjenerova, solla, lartësova, shumëfishova
+
+= You led people
+Drejtove njerëz
+
+= led, managed, directed, supervised, coached, mentored, trained, hired, onboarded, built (a team), developed (people), delegated, chaired, headed, coordinated, motivated, retained, promoted
+drejtova, menaxhova, udhëhoqa, mbikëqyra, trajnova, mentorova, përgatita, punësova, integrova, ngrita (një ekip), zhvillova (njerëz), delegova, kryesova, prija, koordinova, motivova, mbajta, ngrita në detyrë
+
+= You owned a process or programme
+Përgjigjeshe për një proces ose program
+
+= owned, ran, oversaw, administered, maintained, operated, governed, scheduled, budgeted, forecast, planned, prioritised, sequenced, tracked, monitored, controlled
+mbaja përgjegjësinë, zhvillova, mbikëqyra, administrova, mirëmbajta, operova, qeverisa, planifikova orarin, buxhetova, parashikova, planifikova, përcaktova prioritetet, renda hapat, ndoqa, monitorova, kontrollova
+
+= You worked across boundaries
+Punove mes ekipeve
+
+= partnered, collaborated, aligned, negotiated, brokered, liaised, consulted, briefed, influenced, persuaded, mediated, unblocked, escalated, facilitated
+bashkëpunova, partneritova, harmonizova, negociova, ndërmjetësova, lidha, konsultova, informova, ndikova, binda, pajtova, zhbllokova, përshkallëzova, lehtësova
+
+= You analysed or investigated
+Analizove ose hetove
+
+= analysed, evaluated, assessed, investigated, audited, diagnosed, measured, modelled, forecast, quantified, benchmarked, tested, validated, researched, surveyed, mapped, segmented, reconciled
+analizova, vlerësova, shqyrtova, hetova, auditova, diagnostikova, mata, modelova, parashikova, kuantifikova, krahasova, testova, vërtetova, kërkova, anketova, hartëzova, segmentova, rakordova
+
+= You sold or won something
+Shite ose fitove diçka
+
+= won, closed, secured, sourced, acquired, retained, upsold, renewed, pitched, converted, prospected, negotiated, signed, landed
+fitova, mbylla, sigurova, gjeta, përvetësova, mbajta, shtova shitje, rinova, prezantova ofertën, ktheva në klientë, kërkova klientë, negociova, nënshkrova, solla
+
+= You taught or communicated
+Mësove ose komunikove
+
+= trained, taught, presented, briefed, documented, explained, published, demonstrated, onboarded, wrote, edited, translated, facilitated
+trajnova, mësova, prezantova, informova, dokumentova, shpjegova, botova, demonstrova, integrova, shkrova, redaktova, përktheva, moderova
+
+= You fixed or rescued something
+Rregullove ose shpëtove diçka
+
+= resolved, repaired, recovered, salvaged, turned around, stabilised, remediated, debugged, restored, corrected, unblocked
+zgjidha, riparova, riktheva, shpëtova, ktheva mbarë, stabilizova, korrigjova, pastrova gabimet, rivendosa, ndreqa, zhbllokova
+
+= <1>"Responsible for"</1> is not a verb and it removes you from your own sentence. Compare:
+<1>"Përgjegjës për"</1> nuk është folje dhe të nxjerr nga fjalia jote. Krahaso:
+
+= Responsible for the monthly close process.
+Përgjegjës për procesin e mbylljes mujore.
+
+= Ran the monthly close for 4 entities, cutting the cycle from 9 days to 5.
+Drejtova mbylljen mujore për 4 njësi, duke e shkurtuar ciklin nga 9 në 5 ditë.
+
+= <1>"Helped"</1> and <2>"assisted with"</2> volunteer that you were not the one who did it. If you genuinely contributed to someone else's project, name your part: "Wrote the migration scripts for a platform move led by the infrastructure team."
+<1>"Ndihmova"</1> dhe <2>"asistova në"</2> pranojnë vetë se nuk ishe ti ai që e bëri. Nëse ke kontribuar vërtet në projektin e dikujt tjetër, emërto pjesën tënde: "Shkrova skriptet e migrimit për një kalim platforme të drejtuar nga ekipi i infrastrukturës."
+
+= <1>"Utilised"</1> is "used" with extra syllables. Use "used", or better, cut it — the tool usually belongs at the end of the sentence, not in the verb.
+<1>"Shfrytëzova"</1> është "përdora" me më shumë rrokje. Shkruaj "përdora", ose më mirë hiqe: mjeti zakonisht shkon në fund të fjalisë dhe jo te folja.
+
+= <1>"Spearheaded"</1>, <2>"orchestrated"</2> and <3>"championed"</3> are load-bearing only when the sentence has nothing in it. Led, ran and built say the same thing without announcing themselves.
+<1>"Udhëhoqa me vendosmëri"</1>, <2>"orkestrova"</2> dhe <3>"kampionova"</3> duhen vetëm kur fjalia nuk ka asgjë brenda. Drejtova, zhvillova dhe ndërtova thonë të njëjtën gjë pa bujë.
+
+= Present tense for the role you are in now, past tense for everything else. Keep it consistent inside each entry — switching between "manage" and "managed" inside one job is the error people notice most.
+Koha e tashme për rolin që ke tani, e shkuara për gjithçka tjetër. Mbaje njësoj brenda çdo zëri: kalimi mes "menaxhoj" dhe "menaxhova" brenda një pune është gabimi që vihet re më shumë.
+
+= Three bullets starting with "Managed" flattens three different pieces of work into one shape. If you have genuinely managed three things, vary what you say about them:
+Tri pika që nisin me "Menaxhova" i bëjnë tri punë të ndryshme të duken njësoj. Nëse ke menaxhuar vërtet tri gjëra, ndryshoje atë që thua për to:
+
+= Ran the annual planning cycle for 4 business units. Owned a GBP 40m cost centre with a 2% variance to budget. Rebuilt the forecasting model, cutting the close from 9 days to 5.
+Drejtova ciklin vjetor të planifikimit për 4 njësi biznesi. Përgjigjesha për një qendër kostoje prej 40 milionë paundësh me shmangie 2% nga buxheti. Rindërtova modelin e parashikimit, duke e shkurtuar mbylljen nga 9 në 5 ditë.
+
+= Same job, three different kinds of work now visible.
+E njëjta punë, tani duken tri lloje të ndryshme.
+
+= Every verb above wants a number after it. If you think you have none:
+Çdo folje më sipër do një numër pas saj. Nëse mendon se nuk ke:
+
+= <1>Volume</1> — tickets, users, accounts, transactions, patients, articles, covers
+<1>Vëllimi</1> — kërkesa, përdorues, llogari, transaksione, pacientë, artikuj, klientë të shërbyer
+
+= <1>Money</1> — budget, revenue, savings, contract value
+<1>Paratë</1> — buxhet, të ardhura, kursime, vlerë kontratash
+
+= <1>Time</1> — how long before, how long after
+<1>Koha</1> — sa zgjaste para, sa pas
+
+= <1>People</1> — team size, trained, stakeholders
+<1>Njerëzit</1> — madhësia e ekipit, të trajnuar, palë të përfshira
+
+= <1>Change</1> — any percentage, either direction
+<1>Ndryshimi</1> — çdo përqindje, në cilindo drejtim
+
+= Confidential? Give the shape: "a seven-figure budget", "a team of eleven", "roughly a third". Relative change is almost never sensitive.
+Konfidenciale? Jep përmasën: "një buxhet shtatëshifror", "një ekip prej njëmbëdhjetë vetash", "rreth një e treta". Ndryshimi relativ nuk është pothuajse kurrë i ndjeshëm.
+
+= Ten minutes, in this order:
+Dhjetë minuta, me këtë radhë:
+
+= Delete every "Responsible for".
+Fshi çdo "Përgjegjës për".
+
+= Delete every "helped" and "assisted with" — rewrite to say what you did.
+Fshi çdo "ndihmova" dhe "asistova në"; rishkruaj çfarë bëre ti.
+
+= Find bullets with no number and add one, or cut them.
+Gjej pikat pa numër dhe shtoji një, ose hiqi.
+
+= Find a verb used more than twice and change two of them.
+Gjej një folje të përdorur më shumë se dy herë dhe ndrysho dy prej tyre.
+
+= Move the strongest number in each entry into the first bullet.
+Sille numrin më të fortë të çdo zëri te pika e parë.
+
+= That pass improves most resumes more than changing the template does.
+Ky kalim i përmirëson shumicën e CV-ve më shumë se ndërrimi i shabllonit.
+
+= Rewrite your bullets now
+Rishkruaji pikat tani
+
+= Live preview means you can see immediately whether a rewritten bullet still fits the page.
+Me pamjen e drejtpërdrejtë sheh menjëherë nëse pika e rishkruar hyn ende në faqe.
+
+= Open the Impact template
+Hap shabllonin Impact
+
+= Professional Summary Examples | ResumeElite
+Shembuj të përmbledhjes profesionale për CV | ResumeElite
+
+= How to write a resume summary worth reading, with before-and-after examples for graduates, career changers, engineers, managers and returners.
+Si të shkruash një përmbledhje që ia vlen të lexohet, me shembuj para dhe pas për të diplomuar, ndërrim karriere, inxhinierë, menaxherë dhe rikthime.
+
+= Do I need a professional summary on my resume?
+A më duhet një përmbledhje profesionale në CV?
+
+= It earns its space when your job titles do not describe your actual work, when you are changing direction, or when you are senior enough that positioning matters. Otherwise you can leave it out and lose nothing.
+E meriton vendin kur titujt e punës nuk e përshkruajnë punën tënde të vërtetë, kur ndryshon drejtim, ose kur je aq lart sa pozicionimi ka rëndësi. Përndryshe mund ta lësh jashtë pa humbur asgjë.
+
+= How long should a resume summary be?
+Sa e gjatë duhet të jetë përmbledhja?
+
+= Three or four lines. Longer and it stops being a summary; shorter and it usually says nothing specific enough to matter.
+Tre a katër rreshta. Më e gjatë nuk është më përmbledhje; më e shkurtër zakonisht nuk thotë asgjë mjaft konkrete.
+
+= Should I write a summary or an objective?
+Të shkruaj përmbledhje apo objektiv?
+
+= A summary. An objective describes what you want, which the reader has not yet decided to care about. A summary describes what you bring, which is the thing being assessed.
+Përmbledhje. Objektivi tregon çfarë do ti, gjë që lexuesit ende nuk i intereson. Përmbledhja tregon çfarë sjell, dhe pikërisht kjo vlerësohet.
+
+= Should a resume summary be in the first person?
+A duhet të jetë përmbledhja në vetën e parë?
+
+= Neither first person nor third. Drop the pronoun entirely: 'Product manager with nine years in B2B analytics' rather than 'I am a product manager'.
+As në të parën, as në të tretën. Hiqe fare vetën: 'Menaxher produkti me nëntë vjet në analitikë B2B' dhe jo 'Unë jam menaxher produkti'.
+
+= When to include one
+Kur ta përfshish
+
+= The four things a good summary contains
+Katër gjërat që ka një përmbledhje e mirë
+
+= Before and after
+Para dhe pas
+
+= Words to delete
+Fjalë për t'u fshirë
+
+= Tailoring in ten minutes
+Përshtatja në dhjetë minuta
+
+= Formatting
+Formatimi
+
+= Read enough resumes and the summaries blur into one paragraph:
+Lexo mjaft CV dhe përmbledhjet shkrihen në një paragraf të vetëm:
+
+= Motivated and results-driven professional with excellent communication skills and a proven track record of success in fast-paced environments. Passionate about delivering value and exceeding expectations.
+Profesionist i motivuar dhe i orientuar drejt rezultateve, me aftësi të shkëlqyera komunikimi dhe histori të dëshmuar suksesi në mjedise dinamike. I pasionuar për të sjellë vlerë dhe për të tejkaluar pritshmëritë.
+
+= Nothing in that is checkable, and nothing in it is only true of one person. It costs you four lines at the most valuable point on the page.
+Asgjë aty nuk kontrollohet dot, dhe asgjë nuk vlen vetëm për një person. Të kushton katër rreshta në vendin më të vlefshëm të faqes.
+
+= A summary is worth space in three situations:
+Një përmbledhje e meriton vendin në tri raste:
+
+= <1>Your titles do not describe your work.</1> "Operations Analyst" could mean six different jobs. One line of positioning saves the reader guessing.
+<1>Titujt nuk e përshkruajnë punën.</1> "Analist operacionesh" mund të jetë gjashtë punë të ndryshme. Një rresht pozicionimi e kursen lexuesin nga hamendja.
+
+= <1>You are changing direction.</1> Your history points one way, the application points another. The summary is where you explain that, before it reads as a mismatch.
+<1>Po ndryshon drejtim.</1> Historiku tregon nga një anë, aplikimi nga një tjetër. Përmbledhja është vendi ku e shpjegon, para se të duket si mospërputhje.
+
+= <1>You are senior.</1> At that level the framing is part of the assessment.
+<1>Je në nivel të lartë.</1> Aty paraqitja është pjesë e vlerësimit.
+
+= If none apply — a straightforward career with self-explanatory titles — skip it. Two extra bullets on your current role do more.
+Nëse asnjëra nuk vlen — karrierë e drejtpërdrejtë me tituj të qartë — kapërceje. Dy pika më shumë te roli aktual bëjnë më tepër.
+
+= <1>What you are,</1> in the vocabulary of the field you are applying to
+<1>Çfarë je,</1> me fjalorin e fushës ku aplikon
+
+= <1>How much,</1> in years or scope
+<1>Sa,</1> në vite ose shtrirje
+
+= <1>One piece of specific evidence</1> — a number, a named thing, a scale
+<1>Një provë konkrete</1> — një numër, një gjë me emër, një përmasë
+
+= <1>What you are pointed at next,</1> if it is not obvious
+<1>Nga po shkon,</1> nëse nuk është e qartë
+
+= Three or four lines, no pronouns, no adjectives you cannot evidence.
+Tre a katër rreshta, pa përemra, pa mbiemra që nuk i provon dot.
+
+= Senior product manager
+Menaxher i lartë produkti
+
+= Experienced and passionate product leader with a proven track record of driving growth and delivering results in fast-paced, dynamic environments.
+Drejtues produkti me përvojë dhe pasion, me histori të dëshmuar në nxitjen e rritjes dhe arritjen e rezultateve në mjedise dinamike.
+
+= Product manager, nine years in data-heavy B2B. Took two products from zero to eight figures of ARR and rebuilt a reporting platform used by 40k people daily, cutting time-to-first-insight 62%. Looking for a platform role where the hard part is the data model rather than the roadmap.
+Menaxher produkti, nëntë vjet në B2B me shumë të dhëna. Çova dy produkte nga zeroja në të ardhura vjetore tetëshifrore dhe rindërtova një platformë raportimi që e përdorin 40 mijë veta në ditë, duke ulur kohën deri te përfundimi i parë me 62%. Kërkoj një rol platforme ku pjesa e vështirë është modeli i të dhënave dhe jo plani.
+
+= The second one has a field, a scale, two numbers and a stated preference. A hiring manager can decide something from it.
+I dyti ka fushë, përmasë, dy numra dhe një preferencë të shprehur. Një menaxher mund të vendosë diçka prej tij.
+
+= Recent graduate
+I sapodiplomuar
+
+= Recent graduate seeking an entry-level position where I can utilise my skills and grow within a reputable organisation.
+I sapodiplomuar në kërkim të një pozicioni fillestar ku mund t'i përdor aftësitë e mia dhe të rritem brenda një organizate me emër.
+
+= Economics graduate (2:1, Manchester) focused on applied data work. Dissertation used 12 years of transport data to test a policy claim and found timetable padding explained 60% of the reported improvement. Python and SQL, looking for an analyst role where the output is a decision rather than a dashboard.
+I diplomuar në ekonomi (Manchester, me notë të lartë), i fokusuar te të dhënat. Tema përdori 12 vjet të dhëna transporti për të provuar një pretendim politikash dhe gjeti se zgjatja e orareve shpjegonte 60% të përmirësimit të raportuar. Python dhe SQL; kërkoj një rol analisti ku rezultati është vendim dhe jo panel.
+
+= Evidence instead of aspiration. More on this in <1>writing a resume with no experience</1>.
+Prova në vend të dëshirave. Më shumë te <1>CV pa përvojë pune</1>.
+
+= Career changer, teaching to instructional design
+Ndërrim karriere, nga mësimdhënia te dizajni i mësimit
+
+= Dedicated professional looking to transition into instructional design, bringing transferable skills from a background in education.
+Profesionist i përkushtuar që kërkon të kalojë te dizajni i mësimit, me aftësi të transferueshme nga fusha e arsimit.
+
+= Secondary teacher of eleven years moving into instructional design. Rebuilt a department's Key Stage 4 scheme of work for 6 staff and 240 students, lifting pass rates from 61% to 78% over two cohorts. Certified in Articulate Storyline; three portfolio modules built for adult learners.
+Mësues i shkollës së mesme prej njëmbëdhjetë vjetësh, duke kaluar te dizajni i mësimit. Rindërtova programin e lëndës për 6 mësues dhe 240 nxënës, duke e ngritur kalueshmërinë nga 61% në 78% brenda dy gjeneratash. I certifikuar në Articulate Storyline; tri module portofoli për të rritur.
+
+= "Transferable skills" is a claim. Curriculum design for 240 students plus a named tool plus portfolio work is the evidence.
+"Aftësi të transferueshme" është pretendim. Hartimi i programit për 240 nxënës, një mjet me emër dhe punët e portofolit janë prova.
+
+= Software engineer
+Inxhinier softueri
+
+= Full-stack developer with experience in a wide range of modern technologies and a passion for clean code.
+Zhvillues full-stack me përvojë në një gamë të gjerë teknologjish moderne dhe pasion për kodin e pastër.
+
+= Backend engineer, six years, mostly Go and Postgres at payments scale. Moved payments out of a Rails monolith into a service handling 4k req/s with a zero-downtime cutover across 11 regions, cutting p99 from 900ms to 210ms. Interested in systems where correctness matters more than throughput.
+Inxhinier backend, gjashtë vjet, kryesisht Go dhe Postgres në përmasa pagesash. Nxora pagesat nga një monolit Rails në një shërbim me 4 mijë kërkesa në sekondë, pa ndërprerje në 11 rajone, duke ulur p99 nga 900ms në 210ms. Më interesojnë sistemet ku saktësia vlen më shumë se shpejtësia.
+
+= Note what is absent: no list of every framework. That belongs in the skills section.
+Vëre çfarë mungon: asnjë listë me çdo framework. Ajo shkon te seksioni i aftësive.
+
+= Returning after a career break
+Rikthim pas një ndërprerjeje
+
+= Motivated professional returning to work after a career break, eager to contribute to a dynamic team.
+Profesionist i motivuar që i rikthehet punës pas një ndërprerjeje, i gatshëm të kontribuojë në një ekip dinamik.
+
+= Finance manager, eight years in FMCG, returning after two years of full-time caring. Previously owned a GBP 40m cost centre and ran the annual planning cycle for 4 business units. Refreshed on the current stack — NetSuite, Power BI — and looking for a controller role in a mid-size business.
+Menaxher financiar, tetë vjet në mallra konsumi, duke u rikthyer pas dy vjetësh kujdes familjar me kohë të plotë. Më parë përgjigjesha për një qendër kostoje prej 40 milionë paundësh dhe drejtova planifikimin vjetor për 4 njësi biznesi. I përditësuar me mjetet e sotme — NetSuite, Power BI — kërkoj rol kontrollori në një biznes të mesëm.
+
+= State the break plainly, then move to evidence. An unexplained gap invites a worse assumption than the truth.
+Thuaje ndërprerjen thjesht, pastaj kalo te provat. Një boshllëk pa shpjegim ngjall një hamendje më të keqe se e vërteta.
+
+= Operations, ambiguous title
+Operacione, titull i paqartë
+
+= Operations professional with a strong background in process improvement and stakeholder management.
+Profesionist i operacioneve me përvojë të fortë në përmirësimin e proceseve dhe menaxhimin e palëve të interesit.
+
+= Operations lead in third-party logistics — warehouse, transport and supplier performance across 3 sites and 140 staff. Cut cost-to-serve 14% in two years by renegotiating carrier mix and rebuilding the pick-path. Comfortable owning a P&L and a union relationship.
+Drejtues operacionesh në logjistikë: magazinë, transport dhe performancë e furnitorëve në 3 vende me 140 punonjës. Ula koston e shërbimit me 14% në dy vjet duke rinegociuar transportuesit dhe duke rindërtuar rrugën e mbledhjes së porosive. I mësuar të mbaj një buxhet fitim-humbje dhe marrëdhënien me sindikatën.
+
+= Every one of these can be removed without losing information:
+Secila prej këtyre hiqet pa humbur informacion:
+
+= motivated, passionate, dedicated, hardworking, results-driven, detail-oriented, dynamic, proven track record, team player, self-starter, go-getter, thinks outside the box, wears many hats, excellent communication skills, seeking a challenging opportunity
+i motivuar, i pasionuar, i përkushtuar, punëtor, i orientuar drejt rezultateve, i vëmendshëm ndaj hollësive, dinamik, histori e dëshmuar suksesi, lojtar ekipi, me iniciativë, ambicioz, mendon ndryshe, i gjithanshëm, aftësi të shkëlqyera komunikimi, në kërkim të një mundësie sfiduese
+
+= Everyone claims them, nobody can check them, and they are the words a reader's eye skips.
+Të gjithë i pretendojnë, askush nuk i kontrollon dot, dhe janë fjalët që syri i lexuesit i kapërcen.
+
+= You do not need a new summary per application. Write one strong base version, then per posting:
+Nuk të duhet përmbledhje e re për çdo aplikim. Shkruaj një version bazë të fortë, pastaj për çdo shpallje:
+
+= Swap the field noun to match the posting — "platform" versus "growth", "controller" versus "finance manager".
+Ndrysho emrin e fushës sipas shpalljes: "platformë" ose "rritje", "kontrollor" ose "menaxher financiar".
+
+= Swap the one piece of evidence for whichever of your numbers is closest to what they are hiring for.
+Zëvendëso provën me atë numër tëndin që i afrohet më shumë asaj që kërkojnë.
+
+= Adjust the final clause to point at the role.
+Përshtate fjalinë e fundit që të tregojë nga roli.
+
+= Ninety seconds, and it reads as written for them.
+Nëntëdhjetë sekonda, dhe duket e shkruar për ta.
+
+= Three or four lines as a single paragraph. Not bullets — bullets are for the experience section, and a bulleted summary reads as a second skills list.
+Tre a katër rreshta në një paragraf të vetëm. Jo pika: pikat janë për përvojën, dhe një përmbledhje me pika duket si listë e dytë aftësish.
+
+= Every template here has a summary block at the top; it is called Professional Summary by default and you can rename it to Profile or About if you prefer. It also lands differently by layout: <1>Impact</1> puts it in a tinted box with an accent bar, which is worth using if the summary is the strongest thing you have written.
+Çdo shabllon këtu ka një bllok përmbledhjeje në krye; quhet Përmbledhje profesionale dhe mund ta riemërosh Profili ose Rreth meje. Duket edhe ndryshe sipas pamjes: <1>Impact</1> e vendos në një kuti me ngjyrë dhe vijë theksuese, gjë që ia vlen nëse përmbledhja është pjesa më e fortë që ke shkruar.
+
+= Write yours in the editor
+Shkruaje tënden në editor
+
+= The summary sits at the top of every template and updates live as you type.
+Përmbledhja qëndron në krye të çdo shablloni dhe përditësohet ndërsa shkruan.
+
+= How to Write a Resume in 2026 | ResumeElite
+Si të shkruash një CV në vitin 2026 | ResumeElite
+
+= A step-by-step guide to writing a resume that gets read: structure, section order, how to write bullets that land, what to cut, and how to check it before you send.
+Udhëzues hap pas hapi për një CV që lexohet: struktura, radha e seksioneve, pika që bindin, çfarë të heqësh dhe si ta kontrollosh para dërgimit.
+
+= How long should it take to write a resume?
+Sa kohë duhet për të shkruar një CV?
+
+= Two to three hours for a first version if you write the content before you think about design. Most of that time goes on turning duties into results, which is the part that changes whether you get called.
+Dy a tri orë për versionin e parë, nëse e shkruan përmbajtjen para se të mendosh për dizajnin. Shumica e kohës shkon për t'i kthyer detyrat në rezultate, dhe kjo është pjesa që vendos nëse do të të thërrasin.
+
+= Should I write a new resume for every application?
+A duhet të shkruaj CV të re për çdo aplikim?
+
+= Write one strong base resume, then spend ten minutes per application adjusting the summary, reordering skills, and matching two or three phrases to the posting. A full rewrite each time is not sustainable and not necessary.
+Shkruaj një CV bazë të fortë, pastaj kalo dhjetë minuta për aplikim duke përshtatur përmbledhjen, radhën e aftësive dhe dy a tri fraza sipas shpalljes. Rishkrimi i plotë çdo herë nuk mbahet dot dhe nuk duhet.
+
+= Do I need a cover letter as well?
+A më duhet edhe letër motivuese?
+
+= Send one when there is a form field for it or when you have something specific to explain -- a career change, a gap, a personal connection to the company. A generic cover letter adds nothing.
+Dërgoje kur ka një fushë për të në formular ose kur ke diçka konkrete për të shpjeguar: ndërrim karriere, një boshllëk, një lidhje personale me kompaninë. Një letër e përgjithshme nuk shton asgjë.
+
+= What is the most common resume mistake?
+Cili është gabimi më i zakonshëm në CV?
+
+= Describing duties instead of results. Almost every weak resume is a list of what the job involved rather than what the person achieved, and that single change improves most resumes more than any formatting decision.
+Përshkrimi i detyrave në vend të rezultateve. Pothuajse çdo CV e dobët është një listë e asaj që kërkonte puna dhe jo e asaj që arriti personi, dhe ky ndryshim i vetëm i përmirëson shumicën e CV-ve më shumë se çdo vendim formatimi.
+
+= Write the content before you pick a design
+Shkruaje përmbajtjen para se të zgjedhësh dizajnin
+
+= Get the contact block right
+Rregullo mirë kontaktet
+
+= Choose the section order by what is strongest
+Zgjidh radhën e seksioneve sipas asaj që është më e fortë
+
+= Write the experience section properly
+Shkruaje si duhet përvojën
+
+= Then the summary
+Pastaj përmbledhjen
+
+= Skills: group them, and be honest
+Aftësitë: grupoji dhe ji i sinqertë
+
+= Match the posting, without stuffing
+Përputhu me shpalljen, pa mbushje
+
+= Now pick the format
+Tani zgjidh formatin
+
+= Check it before you send
+Kontrolloje para se ta dërgosh
+
+= What does not matter as much as you think
+Çfarë nuk ka aq rëndësi sa mendon
+
+= Most resume advice is about formatting. Formatting matters far less than people think. What decides whether you get a call is whether a stranger, skimming for about seven seconds, can tell what you have done and how well.
+Shumica e këshillave për CV-në janë për formatimin. Formatimi ka shumë më pak rëndësi sesa mendohet. Vendos fakti nëse një i panjohur, që hedh një sy rreth shtatë sekonda, e kupton çfarë ke bërë dhe sa mirë.
+
+= This is the order to work in.
+Kjo është radha e punës.
+
+= The temptation is to choose a template first, because it feels like progress. Do it the other way round: get the words into a plain document, then pick a layout that fits the amount you have. Choosing the design first quietly pushes you to pad thin sections to fill the space, or to cut good material because it does not fit.
+Tundohesh të zgjedhësh së pari shabllonin, sepse duket si përparim. Bëje së prapthi: hidhi fjalët në një dokument të thjeshtë, pastaj zgjidh pamjen që i përshtatet sasisë që ke. Kur zgjedh dizajnin i pari, shtyhesh pa e kuptuar të mbushësh seksione të holla ose të heqësh material të mirë sepse nuk hyn.
+
+= You need five things:
+Të duhen pesë gjëra:
+
+= Contact details
+Kontaktet
+
+= A short summary (optional, but useful more often than not)
+Një përmbledhje e shkurtër (sipas dëshirës, por më shpesh e dobishme)
+
+= Work experience
+Përvoja e punës
+
+= Skills
+Aftësitë
+
+= Everything else — projects, certifications, languages, volunteering, publications — is added only when it earns its space.
+Gjithçka tjetër — projekte, certifikime, gjuhë, vullnetarizëm, botime — shtohet vetëm kur e meriton vendin.
+
+= More applications die here than anywhere else, because a typo in an email address is invisible to you and fatal.
+Këtu humbasin më shumë aplikime se kudo tjetër, sepse një gabim shtypi në email për ty është i padukshëm dhe për aplikimin vdekjeprurës.
+
+= Name, then city and country. No full street address; nobody posts letters, and it is a privacy risk on a document you email to strangers.
+Emri, pastaj qyteti dhe shteti. Pa adresë të plotë: askush nuk dërgon letra, dhe është rrezik privatësie në një dokument që ua dërgon të panjohurve.
+
+= A phone number with a country code if you are applying internationally.
+Numër telefoni me prefiksin e shtetit nëse aplikon jashtë.
+
+= A professional email address. <1>firstname.lastname@</1> at any provider is fine. An address you made when you were fifteen is not.
+Një email profesional. <1>emri.mbiemri@</1> te çdo ofrues është në rregull. Një adresë që e hape në moshën pesëmbëdhjetëvjeçare jo.
+
+= A LinkedIn URL, if the profile is current and matches your resume.
+Lidhja e LinkedIn, nëse profili është i përditësuar dhe përputhet me CV-në.
+
+= A portfolio or GitHub link if the work is public and worth opening.
+Lidhja e portofolit ose GitHub, nëse puna është publike dhe ia vlen të hapet.
+
+= Leave out date of birth, marital status, gender and a photo for US, UK, Canadian and Australian applications. In much of continental Europe, Latin America and Asia a photo is normal — there is a country-by-country breakdown in <1>should you put a photo on your resume</1>.
+Për aplikime në SHBA, Mbretëri të Bashkuar, Kanada dhe Australi lëri jashtë datëlindjen, gjendjen civile, gjininë dhe foton. Në një pjesë të madhe të Evropës kontinentale, Amerikës Latine dhe Azisë fotoja është normale; ka një ndarje sipas vendeve te <1>a duhet të vendosësh foto në CV</1>.
+
+= The default is reverse-chronological: experience first, most recent at the top. Use it unless you have a reason not to.
+Zgjedhja e zakonshme është kronologjike e kundërt: përvoja në krye, më e reja e para. Përdore përveç kur ke arsye për të mos e bërë.
+
+= Reasons not to:
+Arsyet për të mos e bërë:
+
+= <1>You just graduated.</1> Education first, then projects. See <2>writing a resume with no experience</2>.
+<1>Sapo je diplomuar.</1> Arsimi i pari, pastaj projektet. Shiko <2>CV pa përvojë pune</2>.
+
+= <1>You are changing field.</1> A grouped skills section before employment lets a reader see relevant capability before they see irrelevant job titles. The Functional template is built for this.
+<1>Po ndryshon fushë.</1> Një seksion aftësish i grupuar para punësimit e lejon lexuesin të shohë aftësitë e duhura para titujve pa lidhje. Shablloni Funksional është bërë për këtë.
+
+= <1>You are applying academically.</1> A CV is a different document — see <2>resume vs CV</2>.
+<1>Po aplikon në akademi.</1> CV-ja akademike është dokument tjetër: shiko <2>resume apo CV</2>.
+
+= This is the section that decides the outcome, and it is where almost everyone writes a job description instead of a record of what they did.
+Ky seksion e vendos rezultatin, dhe këtu pothuajse të gjithë shkruajnë një përshkrim pune në vend të asaj që kanë bërë.
+
+= The shape of a good bullet
+Forma e një pike të mirë
+
+= <1>Result, action, scope.</1> The outcome comes first because the first four or five words are all a skimming reader is guaranteed to see.
+<1>Rezultat, veprim, shtrirje.</1> Rezultati vjen i pari, sepse kush lexon shpejt sheh me siguri vetëm katër a pesë fjalët e para.
+
+= Compare:
+Krahaso:
+
+= Responsible for managing the company's social media accounts and creating content.
+Përgjegjës për menaxhimin e rrjeteve sociale të kompanisë dhe krijimin e përmbajtjes.
+
+= Grew Instagram from 4k to 31k followers in 14 months by shifting to short-form video, which became the second-largest source of trial signups.
+Rrita Instagramin nga 4 mijë në 31 mijë ndjekës për 14 muaj duke kaluar te videot e shkurtra, që u bënë burimi i dytë më i madh i regjistrimeve provë.
+
+= Same job. The first tells you the duties, which the reader could have guessed from the job title. The second tells you what happened, how much, over what period, and why it mattered commercially.
+E njëjta punë. E para tregon detyrat, që lexuesi mund t'i merrte me mend nga titulli. E dyta tregon çfarë ndodhi, sa, për sa kohë dhe pse kishte rëndësi për biznesin.
+
+= "I do not have numbers" is almost always untrue. You have:
+"Nuk kam numra" është pothuajse gjithmonë e pavërtetë. Ti ke:
+
+= <1>Volume</1> — tickets, calls, accounts, users, transactions, articles, patients.
+<1>Vëllimin</1> — kërkesa, telefonata, llogari, përdorues, transaksione, artikuj, pacientë.
+
+= <1>Money</1> — budget, revenue influenced, cost saved, contract values.
+<1>Paratë</1> — buxhet, të ardhura të ndikuara, kosto të kursyer, vlerë kontratash.
+
+= <1>Time</1> — how long something took before and after you changed it.
+<1>Kohën</1> — sa zgjaste diçka para dhe pasi e ndryshove.
+
+= <1>People</1> — team size, people trained, stakeholders coordinated.
+<1>Njerëzit</1> — madhësia e ekipit, njerëz të trajnuar, palë të koordinuara.
+
+= <1>Change</1> — any percentage, in either direction, that you moved.
+<1>Ndryshimin</1> — çdo përqindje, në cilindo drejtim, që e lëvize ti.
+
+= If the exact figure is confidential, give the shape instead: "a seven-figure budget", "a team of eleven", "roughly a 30% reduction". Relative change is almost never sensitive.
+Nëse shifra e saktë është konfidenciale, jep përmasën: "një buxhet shtatëshifror", "një ekip prej njëmbëdhjetë vetash", "rreth 30% ulje". Ndryshimi relativ nuk është pothuajse kurrë i ndjeshëm.
+
+= How much per role
+Sa për çdo rol
+
+= Three to five bullets on your current role. Two or three on the one before. One or two on anything more than five or six years old. Nobody has been rejected for saying less about a job they left in 2016.
+Tri deri në pesë pika për rolin aktual. Dy a tri për atë para tij. Një a dy për çdo gjë mbi pesë a gjashtë vjet të vjetër. Askush nuk është refuzuar pse tha më pak për një punë të lënë në 2016.
+
+= If you did the same job at three companies, do not repeat the same bullets. Say the common part once, then what was different each time.
+Nëse ke bërë të njëjtën punë në tri kompani, mos i përsërit pikat. Thuaje pjesën e përbashkët një herë, pastaj çfarë ndryshoi çdo herë.
+
+= Write it last, when you know what the resume says. Three or four lines, and it should do one of three jobs:
+Shkruaje të fundit, kur e di çfarë thotë CV-ja. Tre a katër rreshta, dhe duhet të bëjë një nga tri punët:
+
+= <1>Position you</1> when your job titles do not describe your actual work.
+<1>Të të pozicionojë</1> kur titujt nuk e përshkruajnë punën tënde të vërtetë.
+
+= <1>Explain a transition</1> when your history points one way and you are applying another.
+<1>Të shpjegojë një kalim</1> kur historiku tregon nga një anë dhe ti aplikon në një tjetër.
+
+= <1>Set level</1> when you are senior enough that the framing matters.
+<1>Të caktojë nivelin</1> kur je aq lart sa paraqitja ka rëndësi.
+
+= If none of those apply, you can leave it out and lose nothing.
+Nëse asnjëra nuk vlen, lëre jashtë dhe nuk humbet asgjë.
+
+= What it must not be: a list of adjectives. "Motivated, detail-oriented team player with excellent communication skills" describes nobody, so it describes you no better than anyone else. There are worked examples in <1>professional summary examples</1>.
+Çfarë nuk duhet të jetë: një listë mbiemrash. "Lojtar ekipi i motivuar, i vëmendshëm, me aftësi të shkëlqyera komunikimi" nuk përshkruan askënd, pra as ty. Ka shembuj të punuar te <1>shembujt e përmbledhjes profesionale</1>.
+
+= One long list of thirty items makes the reader guess what you are actually good at. Group into three or four categories and put the strongest first.
+Një listë e gjatë me tridhjetë zëra e lë lexuesin ta marrë me mend në çfarë je i mirë. Grupoji në tri a katër kategori dhe vër në krye më të fortën.
+
+= Two rules:
+Dy rregulla:
+
+= <1>Only list what you would be happy to be interviewed on.</1> Everything in that section is an invitation.
+<1>Shkruaj vetëm atë për të cilën do të doje të të pyesnin.</1> Çdo gjë në atë seksion është ftesë.
+
+= <1>No self-ratings.</1> Four stars out of five at Excel is unverifiable and slightly odd. Name the tool.
+<1>Pa i dhënë nota vetes.</1> Katër yje nga pesë në Excel nuk verifikohen dhe duken pak çuditshëm. Emërto mjetin.
+
+= Once you have a few years of work, this is three lines: degree, institution, dates. Drop your grade unless it is strong or you are early career. Drop secondary school entirely once you have a degree.
+Pasi të kesh disa vjet punë, ky seksion është tre rreshta: diploma, institucioni, datat. Hiqe notën, përveç kur është e lartë ose je në fillim. Hiqe krejt shkollën e mesme sapo të kesh diplomë.
+
+= Early career it does more work: relevant modules, dissertation title with a result, a cohort rank if it is good.
+Në fillim të karrierës bën më shumë punë: lëndë përkatëse, titulli i temës me një rezultat, renditja nëse është e mirë.
+
+= Read the posting and note the exact phrases it uses for the things you have done. If it says "stakeholder management", use that, not "worked with people across the business". Both parsing software and human readers match on vocabulary.
+Lexo shpalljen dhe shëno frazat e sakta që përdor për gjërat që i ke bërë. Nëse thotë "menaxhim i palëve të interesit", përdore atë dhe jo "punova me njerëz nga gjithë kompania". Si sistemet ashtu edhe njerëzit krahasojnë fjalorin.
+
+= Spell out an acronym once — "Search Engine Optimisation (SEO)" — then use whichever form the posting uses.
+Shkruaje shkurtesën një herë të plotë — "Optimizim për motorët e kërkimit (SEO)" — pastaj përdor formën e shpalljes.
+
+= What not to do: paste a keyword list at the bottom, or hide white text. Both are detectable and both end the application when a person looks. More on this in <1>resume keywords</1>.
+Çfarë të mos bësh: të ngjitësh një listë fjalësh kyçe në fund ose të fshehësh tekst të bardhë. Të dyja zbulohen dhe e mbyllin aplikimin kur e sheh një njeri. Më shumë te <1>fjalët kyçe në CV</1>.
+
+= With the content written you know how much you have, so the choice is easy.
+Me përmbajtjen e shkruar e di sa material ke, ndaj zgjedhja është e lehtë.
+
+= <1>A person will read it first</1> — an agency, a studio, a startup, a referral. Use a designed layout; it buys you goodwill. See the <2>modern</2> and <3>creative</3> collections.
+<1>E lexon i pari një njeri</1> — agjenci, studio, startup, rekomandim. Përdor një pamje të dizajnuar; të sjell simpati. Shiko koleksionet <2>moderne</2> dhe <3>kreative</3>.
+
+= <1>Software screens first</1> — a large-company portal, a high-volume graduate scheme. Use a single column and standard headings. See <2>ATS resume templates</2>.
+<1>E shqyrton i pari një softuer</1> — portali i një kompanie të madhe, program për të diplomuar me shumë aplikime. Përdor një kolonë dhe tituj standardë. Shiko <2>shabllonet ATS</2>.
+
+= <1>You cannot tell.</1> Send the plain one. It costs you a little and risks nothing.
+<1>Nuk e di.</1> Dërgo të thjeshtën. Të kushton pak dhe nuk rrezikon asgjë.
+
+= Since your content is stored separately from the design in the builder, keeping both versions is a single click rather than two documents to maintain.
+Meqë këtu përmbajtja ruhet veçmas nga dizajni, t'i mbash të dy versionet është një klik dhe jo dy dokumente për t'u mirëmbajtur.
+
+= One page early career and for most industry roles. Two once you have several roles worth real detail. Longer only for academic CVs and federal applications.
+Një faqe në fillim të karrierës dhe për shumicën e roleve. Dy kur ke disa role që meritojnë hollësi. Më gjatë vetëm për CV akademike dhe aplikime federale.
+
+= The failure is not length, it is what fills it. A second page of quantified work is fine; a second page of skills lists, hobbies and "references available on request" is worse than a tight single page. More in <1>how long should a resume be</1>.
+Problemi nuk është gjatësia, por çfarë e mbush. Një faqe e dytë me punë të matshme është në rregull; një faqe e dytë me lista aftësish, hobe dhe "referencat sipas kërkesës" është më keq se një faqe e ngjeshur. Më shumë te <1>sa e gjatë duhet të jetë CV-ja</1>.
+
+= Six things, in this order. It takes about five minutes.
+Gjashtë gjëra, me këtë radhë. Zgjat rreth pesë minuta.
+
+= <1>Read it out loud.</1> You will hear the awkward phrasing you cannot see.
+<1>Lexoje me zë.</1> Do t'i dëgjosh fjalitë e ngathëta që nuk i sheh.
+
+= <1>Check every date.</1> Overlaps and gaps you did not intend are the most commonly spotted error.
+<1>Kontrollo çdo datë.</1> Mbivendosjet dhe boshllëqet e paqëllimta janë gabimi që vihet re më shpesh.
+
+= <1>Check the company names.</1> Sending a resume that still mentions tailoring for a different employer is a real and common way to lose an application.
+<1>Kontrollo emrat e kompanive.</1> Dërgimi i një CV-je që përmend ende një punëdhënës tjetër është mënyrë e vërtetë dhe e shpeshtë për ta humbur aplikimin.
+
+= <1>Do the paste test.</1> Copy the whole PDF, paste it into a plain text editor, read the order. That is roughly what a parser sees.
+<1>Bëj provën e ngjitjes.</1> Kopjo gjithë PDF-në, ngjite në një redaktues teksti të thjeshtë, lexo radhën. Përafërsisht kjo është ajo që sheh sistemi.
+
+= <1>Name the file properly.</1> <2>firstname-lastname-resume.pdf</2>. That filename is what sits in a recruiter's inbox.
+<1>Emërtoje si duhet skedarin.</1> <2>emri-mbiemri-cv.pdf</2>. Ky emër qëndron në postën e rekrutuesit.
+
+= <1>Have someone else read it.</1> Ideally someone who does not know your work, because they will find the assumptions you cannot see.
+<1>Jepja dikujt tjetër ta lexojë.</1> Më mirë dikujt që nuk e njeh punën tënde, sepse do t'i gjejë supozimet që ti nuk i sheh.
+
+= To be blunt about where not to spend your time:
+Ta themi troç ku të mos e harxhosh kohën:
+
+= <1>The font.</1> Any common, readable typeface is fine.
+<1>Fonti.</1> Çdo shkronjë e zakonshme dhe e lexueshme është në rregull.
+
+= <1>Whether it says "Work Experience" or "Professional Experience".</1> Both are standard.
+<1>Nëse shkruan "Përvoja e punës" apo "Përvoja profesionale".</1> Të dyja janë standarde.
+
+= <1>A single line over one page.</1> Cut a word from a bullet and move on.
+<1>Një rresht i vetëm mbi një faqe.</1> Hiq një fjalë nga një pikë dhe vazhdo.
+
+= <1>Fancy PDF metadata.</1> Nobody looks.
+<1>Metadata të bukura në PDF.</1> Askush nuk i shikon.
+
+= <1>Your address.</1> Nobody posts letters.
+<1>Adresa jote.</1> Askush nuk dërgon letra.
+
+= Spend the time you save on turning duties into results. That change improves a resume more than every formatting decision combined.
+Kohën që kursen përdore për t'i kthyer detyrat në rezultate. Ky ndryshim e përmirëson CV-në më shumë se të gjitha vendimet e formatimit bashkë.
+
+= Skip the blank page
+Kapërceje faqen bosh
+
+= Eighty templates with the structure already set. Fill it in, watch it update, download the PDF.
+Tetëdhjetë shabllone me strukturë të gatshme. Plotësoje, shihe si përditësohet, shkarko PDF-në.
+
+= How ATS Software Actually Reads Your Resume | ResumeElite
+Si e lexon vërtet një ATS CV-në tënde | ResumeElite
+
+= What an applicant tracking system really does with your resume, which formatting choices break parsing, and the twenty-second test that catches almost every problem.
+Çfarë bën vërtet një sistem ATS me CV-në tënde, cilat zgjedhje formatimi e prishin leximin dhe prova njëzetsekondëshe që kap pothuajse çdo problem.
+
+= Do ATS systems automatically reject resumes?
+A i refuzojnë sistemet ATS CV-të automatikisht?
+
+= Almost never automatically. Most systems parse and rank, and a human decides. Knockout questions on the application form -- work authorisation, a required licence -- do auto-reject, but those are form answers rather than anything in your resume.
+Pothuajse kurrë automatikisht. Shumica lexojnë dhe renditin, dhe vendos një njeri. Pyetjet përjashtuese në formular — leja e punës, një licencë e kërkuar — refuzojnë vetë, por ato janë përgjigje në formular dhe jo diçka në CV.
+
+= What percentage of resumes get rejected by ATS?
+Sa përqind e CV-ve refuzohen nga ATS?
+
+= The widely repeated 75% figure has no reliable source. What is well documented is that most applications are never read closely, because recruiters skim a ranked list and stop when they have enough candidates.
+Shifra 75% që përsëritet kudo nuk ka burim të besueshëm. E dokumentuar mirë është se shumica e aplikimeve nuk lexohen kurrë me kujdes, sepse rekrutuesit hedhin një sy mbi një listë të renditur dhe ndalen kur kanë mjaft kandidatë.
+
+= Does an ATS read PDFs?
+A i lexon ATS-ja skedarët PDF?
+
+= Yes. Every mainstream system parses PDF text reliably. The old advice to always send Word is out of date. What does fail is a PDF that contains an image of text rather than text.
+Po. Çdo sistem i njohur e lexon mirë tekstin e PDF-së. Këshilla e vjetër për të dërguar gjithmonë Word ka kaluar. Dështon një PDF që përmban figurën e tekstit në vend të tekstit.
+
+= Should I put keywords in white text to beat the ATS?
+A duhet të vendos fjalë kyçe me tekst të bardhë për ta mundur ATS-në?
+
+= No. It is trivially detectable by pasting the document as plain text, and when a recruiter finds it the application ends. It is one of the few things that gets a candidate blacklisted.
+Jo. Zbulohet menjëherë duke e ngjitur dokumentin si tekst të thjeshtë, dhe kur rekrutuesi e gjen, aplikimi mbaron. Është nga të paktat gjëra që e fut një kandidat në listën e zezë.
+
+= What an ATS is
+Çfarë është një ATS
+
+= The five stages
+Pesë fazat
+
+= Where parsing actually breaks
+Ku prishet vërtet leximi
+
+= What does not break it
+Çfarë nuk e prish
+
+= The twenty-second test
+Prova njëzetsekondëshe
+
+= About keyword scoring
+Për pikëzimin e fjalëve kyçe
+
+= What actually gets you through
+Çfarë të çon vërtet përpara
+
+= Practical setup
+Organizimi praktik
+
+= Applicant tracking systems have a reputation as robot gatekeepers rejecting three quarters of applicants on a technicality. That is mostly wrong, and the wrongness matters — because it sends people optimising for the wrong thing.
+Sistemet ATS kanë namin e robotëve rojtarë që refuzojnë tre të katërtat e aplikantëve për një hollësi teknike. Kjo është kryesisht e gabuar, dhe gabimi ka rëndësi, sepse i çon njerëzit të optimizojnë gjënë e gabuar.
+
+= Here is what actually happens.
+Ja çfarë ndodh vërtet.
+
+= It is a database with a workflow attached. Its main job is not filtering you out; it is stopping a company from losing track of two thousand applications. It stores candidates, records who reviewed what, sends the templated emails, and keeps an audit trail so the company can prove it recruited lawfully.
+Është një bazë të dhënash me një rrjedhë pune. Puna kryesore nuk është të të filtrojë ty, por të mos e lërë kompaninë të humbasë fillin e dy mijë aplikimeve. Ruan kandidatët, regjistron kush shqyrtoi çfarë, dërgon emailet e gatshme dhe mban gjurmë që kompania të provojë se rekrutoi sipas ligjit.
+
+= Parsing your resume into structured fields is one feature of that, and ranking is another. Neither is usually the thing that decides your application.
+Leximi i CV-së në fusha të strukturuara është një funksion i kësaj, dhe renditja një tjetër. Zakonisht asnjëra nuk e vendos aplikimin tënd.
+
+= The systems you will actually encounter: Workday, Taleo (Oracle), Greenhouse, Lever, iCIMS, SuccessFactors (SAP), Ashby, BambooHR. They differ enormously in parsing quality.
+Sistemet që do të takosh vërtet: Workday, Taleo (Oracle), Greenhouse, Lever, iCIMS, SuccessFactors (SAP), Ashby, BambooHR. Cilësia e leximit ndryshon jashtëzakonisht mes tyre.
+
+= <1>1. Upload and text extraction.</1> The system pulls a plain text layer out of your file. A normal PDF has one. A scanned or image-based PDF does not, and this is where resumes genuinely disappear.
+<1>1. Ngarkimi dhe nxjerrja e tekstit.</1> Sistemi nxjerr nga skedari një shtresë teksti të thjeshtë. Një PDF normale e ka. Një PDF e skanuar ose si figurë nuk e ka, dhe këtu CV-të vërtet zhduken.
+
+= <1>2. Parsing into fields.</1> It tries to work out which text is your name, which is an employer, which is a date range. It does this with a mix of pattern matching and section-heading detection. This is the fragile step.
+<1>2. Ndarja në fusha.</1> Përpiqet të kuptojë cili tekst është emri yt, cili punëdhënësi, cila periudha. E bën duke përzier modele dhe njohje të titujve të seksioneve. Ky është hapi i brishtë.
+
+= <1>3. Deduplication.</1> It checks whether you have applied before, and often surfaces your previous application to the recruiter. Applying to the same company with two different job titles for the same role is visible.
+<1>3. Gjetja e dyfishimeve.</1> Kontrollon nëse ke aplikuar më parë dhe shpesh ia tregon rekrutuesit aplikimin e vjetër. Nëse aplikon te e njëjta kompani me dy tituj të ndryshëm për të njëjtin rol, duket.
+
+= <1>4. Ranking or scoring.</1> Some systems score against the requisition. Many do not, or the employer has not configured it. Where it exists it is usually keyword overlap plus years of experience, not an assessment of quality.
+<1>4. Renditja ose pikëzimi.</1> Disa sisteme japin pikë sipas shpalljes. Shumë nuk japin, ose punëdhënësi nuk e ka konfiguruar. Kur ekziston, zakonisht është përputhje fjalësh kyçe plus vite përvojë, jo vlerësim cilësie.
+
+= <1>5. A human opens a list.</1> This is the actual gate. A recruiter sees a sortable list and starts reading from the top. They stop when they have enough people to call.
+<1>5. Një njeri hap një listë.</1> Kjo është porta e vërtetë. Rekrutuesi sheh një listë që renditet dhe nis të lexojë nga maja. Ndalet kur ka mjaft njerëz për të thirrur.
+
+= That last point is the one worth internalising. You are usually not fighting an algorithm. You are fighting for position in a list that a tired person reads the top of.
+Kjo pikë e fundit ia vlen të mbahet mend. Zakonisht nuk po lufton me një algoritëm. Po lufton për një vend në një listë, majën e së cilës e lexon një njeri i lodhur.
+
+= Not fonts. Not the word "Résumé" with an accent. These:
+Jo fontet. Jo fjala "Résumé" me theks. Këto:
+
+= Multi-column layouts
+Pamjet me shumë kolona
+
+= The big one. A parser reading a two-column page has to work out whether text flows down column one then down column two, or across each visual line. Good parsers get it right. Weak ones read across, so a skills sidebar interleaves into your job history:
+Më e madhja. Kur lexon një faqe me dy kolona, sistemi duhet të kuptojë nëse teksti zbret te kolona e parë e pastaj te e dyta, apo kalon tërthor çdo rreshti. Sistemet e mira ia dalin. Të dobëtat lexojnë tërthor, dhe një kolonë anësore me aftësi përzihet me përvojën:
+
+= Python Senior Engineer SQL Northwind Analytics Docker 2021 - Present
+Python Inxhinier i lartë SQL Northwind Analytics Docker 2021 - Tani
+
+= comes out as:
+del kështu:
+
+= Your employer and your skills are now the same sentence. Nothing here is recoverable — the ATS has no way to know it went wrong.
+Punëdhënësi dhe aftësitë janë tani e njëjta fjali. Këtu nuk shpëton asgjë: ATS-ja nuk ka si ta dijë se gaboi.
+
+= Text inside images
+Tekst brenda figurave
+
+= Your name as a logo, a skills chart, a headshot with your title baked in. The parser sees an image and moves on. If your name is only in an image, you are a nameless record.
+Emri yt si logo, një grafik aftësish, një foto me titullin e shkruar brenda. Sistemi sheh një figurë dhe vazhdon. Nëse emri është vetëm në figurë, je një regjistrim pa emër.
+
+= Layout tables
+Tabela për faqosje
+
+= A table used to align dates and titles often parses row-first, which separates a role from its employer. Visually identical to a properly laid out block, and completely different underneath.
+Një tabelë që përdoret për të rreshtuar datat dhe titujt shpesh lexohet sipas rreshtave, gjë që e ndan rolin nga punëdhënësi. Nga pamja njësoj si një bllok i rregullt, por krejt ndryshe nën të.
+
+= Headers and footers
+Koka dhe fundi i faqes
+
+= Many parsers skip them. If your phone number lives only in the document header, it may be the one thing that never gets captured.
+Shumë sisteme i kapërcejnë. Nëse telefoni është vetëm te koka e dokumentit, mund të jetë e vetmja gjë që nuk regjistrohet kurrë.
+
+= Non-standard section headings
+Tituj jostandardë seksionesh
+
+= "Where I've Been" instead of "Work Experience" means the parser cannot classify the block underneath. It might guess. It might not.
+"Ku kam qenë" në vend të "Përvoja e punës" do të thotë se sistemi nuk e klasifikon dot bllokun poshtë. Mund ta gjejë me hamendje. Mund edhe jo.
+
+= Dates in inconsistent formats
+Data me formate të përziera
+
+= <1>Jan 2018 - Mar 2021</1> in one entry and <2>2021-Present</2> in the next makes it harder to compute total experience, which is exactly the field a ranking filter uses.
+<1>Jan 2018 - Mar 2021</1> te një zë dhe <2>2021-Tani</2> te tjetri e vështirëson llogaritjen e përvojës gjithsej, dhe pikërisht këtë fushë përdor filtri i renditjes.
+
+= Worth saying explicitly, because a lot of advice is superstition:
+Ia vlen të thuhet hapur, sepse shumë këshilla janë bestytni:
+
