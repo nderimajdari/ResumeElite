@@ -8014,12 +8014,18 @@ body.lp .lp-arrow:hover { background: var(--lp-ink); color: #fff; }
 body.lp .lp-shelf {
   display: grid;
   grid-auto-flow: column;
-  grid-auto-columns: minmax(230px, 260px);
+  grid-auto-columns: calc((100% - 54px) / 4);
   gap: 18px;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   padding: 6px 2px 18px;
-  scrollbar-width: thin;
+  scrollbar-width: none;   /* the arrows (or a swipe) move the shelf */
+}
+
+body.lp .lp-shelf::-webkit-scrollbar { display: none; }
+
+@media (max-width: 1024px) {
+  body.lp .lp-shelf { grid-auto-columns: calc((100% - 36px) / 3); }
 }
 
 body.lp .lp-card {
@@ -8039,7 +8045,7 @@ body.lp .lp-card-thumb {
   position: relative;
   display: block;
   overflow: hidden;
-  aspect-ratio: 794 / 1122;
+  aspect-ratio: 794 / 980;
   background: #eef0f7;
   border-bottom: 1px solid var(--lp-line);
 }
@@ -8275,7 +8281,7 @@ body.lp .lp-final-card .lp-final-note { margin: 18px auto 0; font-size: .9rem; c
 .form-group.is-field-off .field-switch-text::after { content: " (off)"; }
 
 /* Pre-rendered template previews (build/render_thumbs.py) */
-.template-preview > img.thumb-static {
+[data-live-thumb] > img.thumb-static {
   display: block;
   width: 100%;
   height: auto;
@@ -8283,7 +8289,7 @@ body.lp .lp-final-card .lp-final-note { margin: 18px auto 0; font-size: .9rem; c
   object-fit: cover;
   object-position: top;
 }
-.template-preview.thumb-img-failed > img.thumb-static { display: none; }
+[data-live-thumb].thumb-img-failed > img.thumb-static { display: none; }
 .template-name > a { color: inherit; text-decoration: none; }
 .template-name > a:hover, .template-name > a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 
